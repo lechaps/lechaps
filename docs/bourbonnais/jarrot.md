@@ -6,7 +6,7 @@
 
 *Tu vois bien qu't'es totalement jarrot !*
 
-> « Il paraît désormais incontestable que votre esprit a rompu toute relation diplomatique avec la prudence, la raison et plusieurs principes élémentaires de conservation personnelle. »
+> « Il paraît désormais incontestable que votre esprit a rompu toute relation subtil avec la prudence, la raison et plusieurs principes élémentaires de conservation personnelle. »
 
 ## On dit aussi
 

@@ -1,6 +1,6 @@
 # Jau
 
-Le **jau**, c'est le coq, le vrai, celui qui a échappé au sort de chapon et qui tient à le faire savoir dès les premières lueurs, parfois même avant, parce que l'exactitude n'a jamais été la qualité première des réveils à plumes. Il règne sur la basse-cour avec son jabot de général, ses ergots, sa crête rouge et cette démarche de propriétaire terrien dont le seul titre de propriété consiste à déféquer partout. Le mot vient de loin, du vieux fonds de la langue, mais il sonne encore très juste : bref, fier, sonore, presque aussi sec que le cocorico lancé au petit matin.
+Le **jau**, c'est le coq, le vrai, celui qui a échappé au sort de chapon et qui tient à le faire savoir dès les premières lueurs, parfois même avant, parce que l'exactitude n'a jamais été la qualité première des réveils à plumes. Il règne sur la basse-cour avec son jabot de général, ses ergots, sa crête rouge et cette démarche de propriétaire terrien dont le seul titre de propriété consiste à déféquer partout. Le mot vient de loin, du vieux fonds de la langue, mais il sonne encore très juste : bref, fier, sonore, presque aussi sec que le cocorico lancé au point du jour.
 
 ## Exemple
 

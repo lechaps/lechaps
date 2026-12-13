@@ -1,6 +1,6 @@
 # Fluches
 
-Les **fluches**, ce sont ces petites bouloches, peluches et poussières de tissu qui s'accrochent aux vêtements avec la fidélité têtue des gens qu'on n'a pourtant jamais invités. Elles se logent sur les chandails, les manteaux, les pantalons noirs (surtout les pantalons noirs, parce que la fluche possède un sens très sûr du contraste et de l'humiliation publique !). On les retire du bout des doigts, une par une, puis on s'aperçoit qu'il en reste cinquante, tapies dans la laine comme une colonie de minuscules moutons sans propriétaire.
+Les **fluches**, ce sont ces bouloches, peluches et poussières de tissu qui s'accrochent aux vêtements avec la fidélité têtue des gens qu'on n'a pourtant jamais invités. Elles se logent sur les chandails, les manteaux, les pantalons noirs (surtout les pantalons noirs, parce que la fluche possède un sens très sûr du contraste et de l'humiliation publique !). On les retire du bout des doigts, une par une, puis on s'aperçoit qu'il en reste cinquante, tapies dans la laine comme une colonie de minuscules moutons sans propriétaire.
 
 ## Exemple
 

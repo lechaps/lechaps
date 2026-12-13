@@ -8,7 +8,7 @@
 
 > « C'est un artisan de haute volée, doué d'une dextérité si souveraine que, sous ses doigts, la matière elle-même paraît consentir à l'obéissance. »
 
-*La petite, regarde-moi ça, elle est déjà adrette avec son aiguille.*
+*La gâte, regarde-moi ça, elle est déjà adrette avec son aiguille.*
 
 > « Cette jeune enfant manifeste déjà une dextérité textile tout à fait admirable, digne des plus nobles ateliers de couture. »
 

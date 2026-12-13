@@ -1,6 +1,6 @@
 # Qui que
 
-**Qui que**, c'est que dis-tu , qu'est-ce que tu dis, et parfois simplement quoi lorsque l'oreille n'a pas suivi ou que la phrase entendue paraît mériter confirmation. Ce n'est pas nécessairement qu'on soit sourd : on peut avoir très bien entendu et demander tout de même **qui que te dis ?**, histoire de laisser à l'autre une dernière chance de retirer sa sottise avant qu'elle ne devienne officielle. Trois petits mots, un sourcil levé, et la conversation se retrouve sommée de comparaître.
+**Qui que**, c'est que dis-tu , qu'est-ce que tu dis, et parfois simplement quoi lorsque l'oreille n'a pas suivi ou que la phrase entendue paraît mériter confirmation. Ce n'est pas nécessairement qu'on soit sourd : on peut avoir très bien entendu et demander tout de même **qui que te dis ?**, histoire de laisser à l'autre une dernière chance de retirer sa sottise avant qu'elle ne devienne officielle. Quelques syllabes, un sourcil levé, et la conversation se retrouve sommée de comparaître.
 
 ## Exemple
 

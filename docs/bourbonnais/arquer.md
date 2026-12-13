@@ -1,6 +1,10 @@
 # Arquer
 
-**Arquer**, ça commence souvent par une histoire de dos. Pas le dos sculptural des statues grecques, non… le vrai dos des gens qui ont porté des sacs, ramassé des patates, poussé des brouettes récalcitrantes sous une pluie fine capable de traverser jusqu'aux os. Le corps arque comme une vieille branche chargée de neige. Ça se courbe, ça se raidit, ça négocie chaque mouvement avec les lombaires comme un diplomate fatigué au congrès de Vienne. Et puis un jour on entend : « J'peux plus arquer. » Ce n'est pas seulement une plainte. C'est presque un bulletin météorologique du corps humain.
+**Arquer**, ça se voit d'abord de dos. Pas le dos sculptural des statues grecques, non… le vrai dos des gens qui ont porté des sacs, ramassé des patates, poussé des brouettes récalcitrantes sous une pluie fine capable de descendre jusqu'aux os. Ça se courbe comme une vieille branche chargée de neige, et ça finit par négocier chaque mouvement avec les lombaires comme un syndic devant un plafond qui s'affaisse : tout est négociable, sauf l'effondrement.
+
+Car **arquer**, c'est aussi marcher, besogner, tenir debout sa journée. Le mot a pris le chemin du dos : à force de plier sous la charge, on a fini par appeler **arquer** tout ce qui demande qu'on se courbe sans se plaindre.
+
+Alors, un jour, on entend : « J'peux plus arquer. » Ce n'est pas une plainte, presque un faire-part. C'est le bulletin météo du corps humain, et ça n'a jamais été démenti, contrairement à celui de la télé.
 
 ## Exemple
 

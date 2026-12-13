@@ -1,6 +1,6 @@
 # Marche
 
-**Marche**, ici, ce n'est pas une invitation à mettre un pied devant l'autre, encore que ça puisse finir comme ça, surtout si la discussion tourne au vinaigre. C'est une façon de dire : je n'oublie rien, je range ça dans un coin, et le temps fera le reste. Une menace sans calendrier, un petit crédit de rancune accordé sans intérêts (enfin, sans intérêts, faut voir) avec la certitude tranquille que les comptes, même griffonnés au dos d'une enveloppe déchiquetée, finissent toujours par se régler.
+**Marche**, ici, ce n'est pas une invitation à mettre un pied devant l'autre, encore que ça puisse finir comme ça, surtout si la discussion tourne au vinaigre. C'est une façon de dire : je n'oublie rien, je range ça dans un coin, et le temps fera le reste. Une menace sans calendrier, un crédit de rancune accordé sans intérêts (enfin, sans intérêts, faut voir) avec la certitude tranquille que les comptes, même griffonnés au dos d'une enveloppe déchiquetée, finissent toujours par se régler.
 
 ## Exemple
 

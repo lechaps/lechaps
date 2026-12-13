@@ -1,12 +1,12 @@
 # Margoulette
 
-La **margoulette**, c'est la bouche, la mâchoire, puis, par générosité populaire, toute la figure. Cette devanture humaine qu'on présente au monde avec plus ou moins de prestance selon l'heure, le vin et l'état du chemin. **Se casser la margoulette**, c'est tomber rudement, embrasser le sol sans lui avoir été présenté et se relever, quand on peut, avec de la terre aux genoux et l'amour-propre rangé de travers.
+La **margoulette**, c'est la bouche, la mâchoire, puis, par générosité commune, toute la figure. Cette devanture humaine qu'on présente au monde avec plus ou moins de prestance selon l'heure, le vin et l'état du chemin. **Se casser la margoulette**, c'est tomber rudement, embrasser le sol sans lui avoir été présenté et se relever, quand on peut, avec de la terre aux genoux et l'amour-propre rangé de travers.
 
 ## Exemple
 
 *Fais donc attention dans la descente, tu vas t'casser la margoulette !*
 
-> « Je vous conjure de modérer cette progression hasardeuse, faute de quoi votre personne tout entière risque d'entrer en relation brutale avec le sol, au détriment manifeste de votre visage, de votre maintien et du peu de majesté qu'il vous reste. »
+> « Je vous conjure de modérer cette progression hasardeuse, faute de quoi votre personne tout entière risque d'entrer en relation brutale avec le sol, au détriment manifeste de votre visage, de votre maintien et du peu de dignité qu'il vous reste. »
 
 ## On dit aussi
 

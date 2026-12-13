@@ -1,6 +1,6 @@
 # Fusil à mouche
 
-Le **fusil à mouche**, c'est la tapette à mouche, cette petite arme domestique avec laquelle on défend la cuisine contre l'aviation ennemie. Un manche, une palette ajourée, un poignet décidé, et voilà le père de famille transformé en chasseur d'élite, tapi derrière le buffet, l'œil fixe, la respiration courte, prêt à livrer bataille pour une trace de confiture. Le nom lui donne une importance militaire parfaitement disproportionnée, mais c'est tout son charme : avec le fusil à mouche, on ne chasse pas seulement un insecte, on rétablit l'ordre public entre le sucrier et la fenêtre.
+Le **fusil à mouche**, c'est la tapette à mouche, cette arme domestique avec laquelle on défend la cuisine contre l'aviation ennemie. Un manche, une palette ajourée, un poignet décidé, et voilà le père de famille transformé en chasseur d'élite, tapi derrière le buffet, l'œil fixe, la respiration courte, prêt à livrer bataille pour une trace de confiture. Le nom lui donne une importance militaire parfaitement disproportionnée, mais c'est tout son charme : avec le fusil à mouche, on ne chasse pas seulement un insecte, on rétablit l'ordre public entre le sucrier et la fenêtre.
 
 ## Exemple
 

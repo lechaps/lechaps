@@ -1,6 +1,6 @@
 # Gigougner
 
-**Gigougner**, c'est gigoter, remuer sans cesse, agiter les jambes, les bras, le derrière et parfois toute la chaise avec, comme si le corps avait reçu des ordres contradictoires. On gigougne d'impatience, d'ennui, de froid, ou simplement parce qu'on est enfant et que rester tranquille plus de trente secondes constitue déjà une atteinte grave aux libertés fondamentales. Le mot lui-même se tortille : il a du genou, du coude et un petit ressort caché dans le ventre.
+**Gigougner**, c'est gigoter, remuer sans cesse, agiter les jambes, les bras, le derrière et parfois toute la chaise avec, comme si le corps avait reçu des ordres contradictoires. On gigougne d'impatience, d'ennui, de froid, ou simplement parce qu'on est enfant et que rester tranquille plus de trente secondes constitue déjà une atteinte grave aux libertés fondamentales. Le mot lui-même se tortille : il a du genou, du coude et un ressort caché dans le ventre.
 
 ## Exemple
 

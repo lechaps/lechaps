@@ -1,6 +1,6 @@
 # Veurpille
 
-La **veurpille**, c'est la vipère, le serpent qu'on redoutait bien avant de l'avoir vu, tapi sous une pierre chaude, roulé dans les herbes ou simplement installé dans l'imagination des enfants. Le mot lui-même rampe un peu dans la bouche : il porte la méfiance ancienne des gens de la campagne devant cette bête discrète, venimeuse et beaucoup moins empressée de nous mordre que les histoires ne le prétendaient. Mais allez donc expliquer la mesure et la zoologie à quelqu'un qui vient d'apercevoir une corde bouger toute seule dans les haricots.
+La **veurpille**, c'est la vipère, le serpent qu'on redoutait bien avant de l'avoir vu, tapi sous une pierre chaude, roulé dans les herbes ou simplement installé dans l'imagination des enfants. Le mot lui-même rampe un peu dans la bouche : il porte la méfiance des jardiniers devant cette bête discrète, venimeuse et beaucoup moins empressée de nous mordre que les histoires ne le prétendaient. Mais allez donc expliquer la mesure et la zoologie à quelqu'un qui vient d'apercevoir une corde bouger toute seule dans les haricots.
 
 ## Exemple
 

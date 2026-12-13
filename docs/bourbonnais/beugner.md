@@ -1,6 +1,6 @@
 # Beugner
 
-**Beugner**, c'est ce petit malheur brutal et stupide qui arrive toujours au mauvais moment : le front contre une poutre trop basse, la voiture contre le grillage, la hanche contre le coin de table qui attendait ça depuis des années avec une patience de prédateur. Ça cogne, ça cabosse, ça abîme un peu les objets et beaucoup l'amour-propre. Dans le parler d'ici, on ne se contentait pas d'heurter quelque chose : on le beugnait, avec tout ce que le mot contient de colère rentrée, de maladresse humaine et de juron avalé entre les dents. Parce qu'après avoir beugné la bagnole, hein, y a toujours ce silence de trois secondes où l'homme regarde les dégâts comme Napoléon contemplant Waterloo… mais avec un rétro qui pend.
+**Beugner**, c'est ce pépin brutal et stupide qui arrive toujours au mauvais moment : le front contre une poutre trop basse, la voiture contre le grillage, la hanche contre le coin de table qui attendait ça depuis des années avec une patience de prédateur. Ça cogne, ça cabosse, ça abîme un peu les objets et beaucoup l'amour-propre. Et le mot, lui, ne s'y trompe pas, on ne se contente pas d'heurter quelque chose : on le beugne, avec tout ce que le mot contient de colère rentrée, de maladresse humaine et de juron avalé entre les dents. Parce qu'après avoir beugné la bagnole, hein, y a toujours ce silence de trois secondes où l'homme regarde les dégâts comme un joueur de belote qui vient de couper le roi de son partenaire… mais avec un rétro qui pend.
 
 ## Exemple
 

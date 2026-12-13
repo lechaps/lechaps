@@ -6,7 +6,7 @@ Le **chiassoux**, c'est ce drôle d'individu qui serre son porte-monnaie comme d
 
 *Ils sont chiassoux là-bas, t'auras pas un canon si t'es pas du village.*
 
-> « L'accueil réservé aux étrangers dans cette contrée semble régi par une économie affective d'une rigueur telle qu'un simple verre de vin y relève presque du privilège diplomatique. »
+> « L'accueil réservé aux étrangers dans cette contrée semble régi par une économie affective d'une rectitude telle qu'un simple verre de vin y relève presque du privilège diplomatique. »
 
 ## On dit aussi
 

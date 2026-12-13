@@ -1,6 +1,6 @@
 # Bzizi
 
-« Tout, tout, tout, vous saurez tout sur le **bzizi** ! » Vous devez être bouche bouche bée, pour parler du rémouleur ambulant, celui qui passait autrefois dans les campagnes pour redonner du mordant aux couteaux, aux ciseaux, aux lames fatiguées et à tout ce qui, dans une maison, avait fini par couper à peu près aussi bien qu'une cuillère en bois.
+« Tout, tout, tout, vous saurez tout sur le **bzizi** ! » Vous devez être bouche bouche bée, pour parler du rémouleur ambulant, celui qui faisait autrefois la tournée des bourgs et des hameaux pour redonner du mordant aux couteaux, aux ciseaux, aux lames fatiguées et à tout ce qui, dans une maison, avait fini par couper à peu près aussi bien qu'une cuillère en bois.
 
 Il arrivait avec sa meule, son attirail, parfois une carriole ou une machine brinquebalante, et surtout avec cette musique particulière des métiers de passage : un appel lancé fort, un peu chanté, impossible à confondre avec celui du facteur ou du marchand de chiffon. On lui apportait les couteaux de cuisine, les outils, les vieux ciseaux qu'on gardait parce qu'« ils sont encore bons », formule familiale signifiant généralement qu'ils avaient déjà servi sous trois Républiques.
 

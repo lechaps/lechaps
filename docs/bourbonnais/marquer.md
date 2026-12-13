@@ -1,6 +1,6 @@
 # Marquer bien ou mal
 
-**Marquer bien**, c'est donner bonne impression, tenir son rang, ne pas faire honte à la nappe propre ni aux gens qui vous ont invité. **Marquer mal**, au contraire, c'est produire ce petit désastre social qui fait baisser les yeux, toussoter les convives et soudain passionner l'assemblée pour le motif du papier peint. On peut être malade, maladroit ou simplement né sous une mauvaise étoile digestive : devant le monde, pourtant, ça marque mal, et le monde, cette vieille commère, ne perd jamais une miette.
+**Marquer bien**, c'est donner bonne impression, tenir son rang, ne pas faire honte à la nappe propre ni aux gens qui vous ont invité. **Marquer mal**, au contraire, c'est produire ce fiasco mondain qui fait baisser les yeux, toussoter les convives et soudain passionner l'assemblée pour le motif du papier peint. On peut être malade, maladroit ou simplement né sous une mauvaise étoile digestive : devant le monde, pourtant, ça marque mal, et le monde, cette vieille commère, ne perd jamais une miette.
 
 ## Exemple
 

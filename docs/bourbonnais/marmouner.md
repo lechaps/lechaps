@@ -6,7 +6,7 @@
 
 *Qu'est-ce t'as à marmouner encore dans ton coin ?*
 
-> « Auriez-vous l'obligeance d'articuler publiquement le sombre réquisitoire que vous semblez actuellement confier à votre moustache, afin que l'assemblée puisse en apprécier toute la profondeur diplomatique ? »
+> « Auriez-vous l'obligeance d'articuler publiquement le sombre réquisitoire que vous semblez actuellement confier à votre moustache, afin que l'assemblée puisse en apprécier toute la profondeur ingénieuse ? »
 
 ## On dit aussi
 

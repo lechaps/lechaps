@@ -14,7 +14,7 @@ Clafoutis
 
 ## Souvenir
 
-Je me souviens du millat posé au milieu de la table, encore tiède, avec ses greutes qui perçaient la pâte comme de petits boutons rouges. On nous répétait de faire attention aux noyaux, puis les adultes mordaient dedans en parlant, preuve que les conseils sont surtout destinés aux enfants. La pâte avait pris le jus des cerises, un peu aigre, un peu sucré, et collait légèrement aux dents. Il n'en restait jamais pour le lendemain ; la tradition a parfois bon dos, mais elle a surtout bon appétit.
+Je me souviens du millat posé au milieu de la table, encore tiède, avec ses greutes qui perçaient la pâte comme des perles rouges. On nous répétait de faire attention aux noyaux, puis les adultes mordaient dedans en parlant, preuve que les conseils sont surtout destinés aux enfants. La pâte avait pris le jus des cerises, un peu aigre, un peu sucré, et collait légèrement aux dents. Il n'en restait jamais pour le lendemain ; la tradition a parfois bon dos, mais elle a surtout bon appétit.
 
 ### Recette
 

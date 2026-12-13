@@ -1,10 +1,10 @@
 # Drouille ou Drille
 
-La **drouille**, ou la **drille**, c'est la diarrhée, la grande débâcle intestinale, l'orage dans les boyaux, le petit malheur qui vous transforme un homme solide en poète pâle cherchant des toilettes avec cette démarche à petits pas qui, chez le héron, passe pour de l'élégance.
+La **drouille**, ou la **drille**, c'est la diarrhée, la grande débâcle intestinale, l'orage dans les boyaux, la tuile qui vous transforme un homme solide en poète pâle cherchant des toilettes avec cette démarche à pas menus qui, chez le héron, passe pour de l'élégance.
 
 Ça vient souvent quand il fait chaud, quand la mayonnaise a pris des libertés, quand le melon avait l'air honnête mais ne l'était pas, quand le ventre décide, par un bel après-midi sans vent (le temps vous laisse cet honneur), de vous jouer les grandes eaux de Versailles dans un bermuda.
 
-Le mot ne fait pas de manières. Il dit la misère telle qu'elle est, avec le ventre qui gargouille, les jambes prudentes et l'âme soudainement très attachée à la proximité de son petit trône de faïence.
+Le mot ne fait pas de manières. Il dit la misère telle qu'elle est, avec le ventre qui gargouille, les jambes prudentes et l'âme soudainement très attachée à la proximité de son précieux trône de faïence.
 
 ## Exemple
 

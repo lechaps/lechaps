@@ -1,6 +1,6 @@
 # Beugueuyou
 
-Le **beugueuyou**, c'est celui qui parle comme d'autres respirent : sans même s'en rendre compte, et surtout sans jamais envisager l'idée merveilleuse du silence. Ça jacasse, ça détaille, ça repart sur une anecdote avant même d'avoir terminé la précédente. Avec un beugueuyou, une simple question sur la météo peut finir en récit complet de la vidange du tracteur, des rhumatismes de sa belle-sœur et du prix scandaleux des melons depuis 1987. Le plus étonnant, c'est que ces gens-là ne sont pas forcément ennuyeux. Épuisants, oui. Mais souvent attachants. Ils mettent des mots partout pour éviter les blancs, parce que certains silences leur font l'effet d'un grenier vide un soir d'hiver.
+Le **beugueuyou**, c'est celui qui parle comme d'autres respirent : sans même s'en rendre compte, et surtout sans jamais envisager l'idée merveilleuse du silence. Ça jacasse, ça détaille, ça repart sur une anecdote avant même d'avoir terminé la précédente. Avec un **beugueuyou**, une simple question sur la météo peut finir en récit complet de la vidange du tracteur, des rhumatismes de sa belle-sœur et du prix scandaleux des melons depuis 1987. Le plus étonnant, c'est que ces gens-là ne sont pas forcément ennuyeux. Épuisants, oui. Mais souvent attachants. Ils mettent des mots partout pour éviter les blancs, parce que certains silences leur font l'effet d'un grenier vide un soir d'hiver.
 
 ## Exemple
 
@@ -10,4 +10,4 @@ Le **beugueuyou**, c'est celui qui parle comme d'autres respirent : sans même s
 
 ## On dit aussi
 
-Bavard, moulin à paroles, pipelette, jacasseur
+Bavard, [barbita](./barbita.md), moulin à paroles, pipelette, jacasseur

@@ -1,6 +1,6 @@
 # Faire le peutou ou le pouter
 
-**Faire le peutou** et **faire le pouter**, cela veut dire dans les deux cas que **le visage parle avant la bouche**. On se ferme un peu, on avance les lèvres, on baisse les yeux, on prend cet air chiffonné qui dit qu'on n'est pas bien fier, pas bien content, ou pas bien à son aise. C'est toute une petite grammaire du museau, sans conjugaison mais avec beaucoup d'expression.
+**Faire le peutou** et **faire le pouter**, cela veut dire dans les deux cas que **le visage parle avant la bouche**. On se ferme un peu, on avance les lèvres, on baisse les yeux, on prend cet air chiffonné qui dit qu'on n'est pas bien fier, pas bien content, ou pas bien à son aise. C'est toute une grammaire du museau, sans conjugaison mais avec beaucoup d'expression.
 
 **Faire le pouter**, c'est surtout **faire la moue avec la bouche** : les lèvres se poussent en avant, se pincent, protestent en silence. C'est la contrariété visible, l'enfant qui boude, l'adulte qui prétend ne pas bouder mais dont la bouche vient de déposer un recours en cassation.
 

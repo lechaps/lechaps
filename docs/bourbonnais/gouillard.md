@@ -1,6 +1,6 @@
 # Gouillard
 
-Le **gouillard**, c'est une faucille, un croissant de fer emmanché, l'outil qu'on prenait pour couper l'herbe, les tiges, les ronces ou ce qui résistait encore au bord du champ. Il avait la lame courbe, le manche usé par les paumes et cette allure de petit sabre paysan qui ne faisait pas de discours : il tranchait. C'était, en somme, le couteau de la moisson, moins glorieux qu'une épée mais autrement plus utile quand il fallait nourrir les bêtes avant la tombée du jour.
+Le **gouillard**, c'est une faucille, un croissant de fer emmanché, l'outil qu'on prenait pour couper l'herbe, les tiges, les ronces ou ce qui résistait encore au bord du champ. Il avait la lame courbe, le manche usé par les paumes et cette allure de sabre paysan qui ne faisait pas de discours : il tranchait. C'était, en somme, le couteau de la moisson, moins glorieux qu'une épée mais autrement plus utile quand il fallait nourrir les bêtes avant la tombée du jour.
 
 ## Exemple
 

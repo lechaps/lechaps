@@ -1,6 +1,6 @@
 # Mare ou marre
 
-La **mare**, ou **marre**, ce n'est pas ici le petit étang où les grenouilles tiennent conseil jusqu'à des heures indues.  
+La **mare**, ou **marre**, ce n'est pas ici la pièce d'eau où les grenouilles tiennent conseil jusqu'à des heures indues.  
 C'est aussi une houe, large, solide, un outil de terre fait pour biner, retourner les mottes, déchausser les pommes de terre et rappeler au jardin que l'homme entend encore lui imposer sa volonté, avec des résultats variables, surtout dans l'argile.
 
 ## Exemple

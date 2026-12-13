@@ -1,6 +1,6 @@
 # Barbillon
 
-Petit poisson d'eau douce, commun dans les rivières et les étangs. Le nom désigne généralement une jeune tanche ou un jeune barbeau, reconnaissable à ses petites excroissances charnues autour de la bouche. Bref, de quoi lui donner l'air sévère, ce qui est ambitieux pour un poisson de friture. On le retrouvait volontiers à table, poêlé ou frit, surtout les jours où l'on avait décidé qu'un poisson sorti de l'étang méritait mieux que d'y retourner.
+Poisson d'eau douce de taille modeste, commun dans les rivières et les étangs. Le nom désigne généralement une jeune tanche ou un jeune barbeau, reconnaissable à ses petites excroissances charnues autour de la bouche. Bref, de quoi lui donner l'air sévère, ce qui est ambitieux pour un poisson de friture. On le retrouvait volontiers à table, poêlé ou frit, surtout les jours où l'on avait décidé qu'un poisson sorti de l'étang méritait mieux que d'y retourner.
 
 ## Exemple
 
@@ -20,8 +20,10 @@ Barbeau, tanche
 
 ## Souvenir
 
-Je me souviens d'un après-midi où mon grand-père m'a emmené à la pêche. Ça a commencé dans le pré, par la chasse à la sauterelle. J'ai passé un bon moment accroupi dans l'herbe à rabattre mes paumes sur des endroits d'où les sauterelles venaient précisément de partir. Quand enfin j'en tenais une, elle me chatouillait si fort le creux de la main que le plus dur était encore de la garder. Mon grand-père soulevait le couvercle du petit bocal juste assez pour que j'y glisse ma prise. On avait déjà bien pêché avant même d'avoir vu l'eau.
+Il m'est resté un après-midi de pêche, de ceux qui commencent bien avant la rivière. Cela commençait dans le pré, par la chasse à la sauterelle. Accroupi dans l'herbe haute, je rabattais mes paumes sur des places que les sauterelles venaient tout juste de quitter, avec l'obstination de ceux qui croient qu'à force d'arriver trop tard, on finira par arriver à l'heure. Quand j'en tenais une enfin, elle me chatouillait si fort le creux de la main que le plus difficile était de ne pas la rendre au ciel. Mon grand-père soulevait le couvercle du bocal d'un doigt, juste assez pour que j'y glisse ma prise. Nous avions déjà beaucoup pêché avant d'avoir vu l'eau.
 
-Puis on est descendus à la rivière avec nos cannes en bambou. Mon grand-père a déroulé les lignes, choisi une sauterelle et garni l'hameçon. Dans la première minute, on avait un poisson. Je le revois encore battre l'herbe de la queue, et moi, penché dessus, en train de calculer tout ce qu'on allait rapporter à la maison à raison d'un poisson par minute. Dans mes calculs, j'avais oublié le fil. Il a cassé au lancer suivant.
+Puis nous sommes descendus vers la rivière, les cannes de bambou sur l'épaule, dans l'odeur de vase tiède et de fleurs sauvages. Mon grand-père a déroulé les lignes, choisi une sauterelle et l'a piquée à l'hameçon avec une délicatesse d'horloger. Il n'y avait pas une minute que nous étions là qu'un poisson battait déjà l'herbe de la queue, et moi, penché sur lui, je faisais le compte de notre fortune : une minute, un poisson, nous allions rentrer chargés comme des mules. J'avais oublié le fil. Il a cassé au lancer suivant.
 
-Le reste de l'après-midi, on l'a passé à renouer le fil qui cassait pour un rien et à rafistoler notre vieux matériel. Comme on n'avait pas de permis, on a eu droit à une partie de cache-cache avec les gardes-pêche. De temps en temps, on surveillait le chemin pour ne pas être vus. Le soir, on est remontés avec notre unique poisson, celui de la première minute. De quelle espèce il était, je serais bien en peine de le dire. Ce jour-là, j'ai surtout appris à faire des nœuds.
+Le reste de l'après-midi s'est passé à renouer le fil qui cassait pour un rien et à rafistoler notre vieux matériel, sous l'œil placide de mon grand-père, qui ne perdait jamais patience, ou ne le montrait pas. Nous n'avions pas de permis, et les gardes-pêche faisaient peser sur l'après-midi une menace délicieuse : on guettait le chemin, le cœur au bord des lèvres, à jouer à cache-cache avec eux.
+
+Le soir, nous sommes remontés avec notre unique poisson, celui de la première minute. De quelle espèce, je serais bien en peine de le dire. Ce jour-là, j'ai surtout appris à faire des nœuds.

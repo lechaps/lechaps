@@ -14,4 +14,4 @@ Lâcher une vesse, vessir, lâcher une silencieuse, péter en douce
 
 ## Souvenir
 
-Je me souviens surtout de mon grand-père, qui résumait toute la question avec cette sentence : **« Mieux vaut un pet bruyant qui sort avec éclat qu'une vesse qui vous trahit tout bas. »** Il disait cela avec le sérieux d'un homme transmettant une règle essentielle de morale publique, puis son œil se mettait à rire avant sa bouche C'était sa façon de transformer une petite misère du corps en sagesse de grand-père. Une sagesse qui ne sentait pas toujours la rose, mais qui faisait rire tout le monde.
+Je me souviens surtout de mon grand-père, qui résumait toute la question avec cette sentence : **« Mieux vaut un pet bruyant qui sort avec éclat qu'une vesse qui vous trahit tout bas. »** Il disait cela avec le sérieux d'un homme transmettant une règle essentielle de morale publique, puis son œil se mettait à rire avant sa bouche C'était sa façon de transformer un embarras du corps en sagesse de grand-père. Une sagesse qui ne sentait pas toujours la rose, mais qui faisait rire tout le monde.

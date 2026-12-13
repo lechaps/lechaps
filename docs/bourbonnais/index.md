@@ -1,6 +1,6 @@
 # Mon dictionnaire amoureux du patois bourbonnais
 
-Ce petit dictionnaire rassemble les mots qui accompagnent ma vie depuis l'enfance. Des mots entendus auprès de mes grands-parents et de mes parents, employés en famille ou plus largement dans le Bourbonnais.
+Ce dictionnaire rassemble les mots qui accompagnent ma vie depuis l'enfance. Des mots entendus auprès de mes grands-parents et de mes parents, employés en famille ou plus largement dans le Bourbonnais.
 
 Ils résonnaient pendant les repas de famille, les travaux aux champs, les journées à la ferme ou les promenades dans la nature. Certains appartiennent au patois bourbonnais ; d'autres sont peut-être nés de l'imagination vive et malicieuse de ceux qui les employaient.
 

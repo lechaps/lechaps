@@ -6,9 +6,9 @@ L'expression se lance, sans méchanceté véritable, avec cette délicatesse qui
 
 ## Exemple
 
-*Agadon l'allure qu'il a, avec ses cannes de serin !*
+*Agadon l'allure qu'il a, avec ses bradillons et ses cannes de serin !*
 
-> « Je vous invite à considérer avec toute l'attention requise cette silhouette singulière, dont les membres inférieurs, d'une gracilité presque ornithologique, semblent défier à la fois les lois de l'anatomie, de la pesanteur et, pour tout dire, du bon sens vestimentaire. »
+> « Je vous invite à considérer avec toute l'attention requise cette silhouette singulière, dont les membres inférieurs et supérieurs, d'une gracilité presque ornithologique, semblent défier à la fois les lois de l'anatomie, de la pesanteur et, pour tout dire, du bon sens vestimentaire. »
 
 ## On dit aussi
 

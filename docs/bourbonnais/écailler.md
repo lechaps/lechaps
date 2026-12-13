@@ -1,8 +1,8 @@
 # Échailler
 
-Un **échailler**, c'est cette petite échelle placée contre une haie ou une clôture pour passer d'un pré à l'autre sans avoir à ouvrir une barrière (quand il y en avait une) ni à tenter le grand saut par-dessus les ronces avec l'élégance approximative d'un sanglier en robe de mariée. Quelques barreaux, un appui de chaque côté, et l'on franchissait la limite proprement, du moins tant que la botte ne restait pas accrochée au dernier échelon.
+Un **échailler**, c'est cette échelle basse placée contre une haie ou une clôture pour passer d'un pré à l'autre sans avoir à ouvrir une barrière (quand il y en avait une) ni à tenter le grand saut par-dessus les ronces avec l'élégance approximative d'un sanglier en robe de mariée. Quelques barreaux, un appui de chaque côté, et l'on franchissait la limite proprement, du moins tant que la botte ne restait pas accrochée au dernier échelon.
 
-L'échailler appartenait à cette géographie minuscule des campagnes où chaque passage avait sa manière d'être franchi. La haie séparait les prés, mais pas les hommes ; alors on lui aménageait ce petit escalier rustique, juste assez commode pour les jambes humaines et suffisamment peu accueillant pour décourager les vaches d'aller vérifier si l'herbe était réellement plus verte de l'autre côté. Une frontière, donc, mais une frontière raisonnable : Schengen en bottes de caoutchouc.
+L'échailler appartenait à cette géographie minuscule du bocage où chaque passage avait sa manière d'être franchi. La haie séparait les prés, mais pas les hommes ; alors on lui aménageait cet escalier sommaire, juste assez commode pour les jambes humaines et suffisamment peu accueillant pour décourager les vaches d'aller vérifier si l'herbe était réellement plus verte de l'autre côté. Une frontière, donc, mais une frontière raisonnable : Schengen en bottes de caoutchouc.
 
 ## Exemple
 

@@ -1,6 +1,12 @@
 # Agadon
 
-**Agadon**, c'est le doigt qu'on pointe sans même prendre la peine de lever la main. Un coup de menton, parfois un regard, et voilà toute la tablée sommée de tourner la tête dans la même direction. Ça peut annoncer une catastrophe, une merveille, le voisin qui passe avec une voiture neuve (ce qui, selon le voisin, revient parfois au même) ou simplement un chien endormi devant la cuisinière. Le mot tombe sans préavis : « Agadon… » Deux ou trois syllabes, pas davantage. Une économie de langage propre aux gens qui ont longtemps travaillé dehors et savent qu'on peut parfaitement désigner le monde sans lui faire un discours. Et tout le monde regarde. Pas besoin d'explication. Dans le Bourbonnais, on sait depuis longtemps que les grands discours fatiguent les lèvres et, surtout, refroidissent la soupe.
+**Agadon**, le dictionnaire l'ignore, et c'est bien fait pour lui : l'Académie croit que le monde se désigne avec des majuscules, alors dans le Bourbonnais, il se désigne d'un coup de menton, d'un regard en biais, par économie, par pudeur, par flemme (disons par sagesse, c'est plus présentable).
+
+Le mot tombe sans préavis, comme la grêle sur les cerisiers : « Agadon… » Et toute la tablée pivote d'un bloc, fourchettes en suspens, comme un troupeau de charolaises quand claque la barrière du pré, pour découvrir, au bout du compte, un chien endormi devant la cuisinière. Car ça peut être un chien, une catastrophe, une merveille, ou le voisin dans sa voiture neuve, ce qui, selon le voisin, revient au même.
+
+Personne ne demande « quoi ? ». Ces gens qui ont longtemps travaillé dehors savent qu'on peut désigner l'univers sans lui faire un discours, ce que n'ont jamais compris ni Cicéron, ni les députés, ni les marchands de bonnes paroles. Le grand discours refroidit la soupe, voilà tout.
+
+Puis le mot s'éteint, chacun reprend sa cuillère, et il reste le plaisir très ancien d'avoir regardé ensemble, une seconde, dans la même direction. Pas besoin de plus pour se sentir moins seul.
 
 ## Exemple
 

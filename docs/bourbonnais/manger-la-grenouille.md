@@ -1,6 +1,6 @@
 # Manger la grenouille
 
-**Manger la grenouille**, c'est vider la caisse, dilapider l'argent de l'affaire et finir par mettre la clé sous la porte. La grenouille, ici, c'est la petite réserve, le magot, ce qui devait permettre au commerce de tenir debout quand les jours devenaient maigres. Mais quand elle est mangée, plus de trésorerie, plus de boutique, plus rien qu'un rideau baissé et des créanciers qui regardent la devanture avec des idées peu chrétiennes.
+**Manger la grenouille**, c'est vider la caisse, dilapider l'argent de l'affaire et finir par mettre la clé sous la porte. La grenouille, ici, c'est le bas de laine, le magot, ce qui devait permettre au commerce de tenir debout quand les jours devenaient maigres. Mais quand elle est mangée, plus de trésorerie, plus de boutique, plus rien qu'un rideau baissé et des créanciers qui regardent la devanture avec des idées peu chrétiennes.
 
 ## Exemple
 

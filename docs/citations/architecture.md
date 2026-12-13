@@ -1,14 +1,74 @@
 # Architecture
 
+> Architecture represents the significant design decisions that shape the form and function of a system, where significant is measured by the cost of change
+
+Grady Booch
+
+---
+
+> The form is the solution to the problem; the context defines the problem.
+
+Christopher Alexander
+
+---
+
+> Architecture is about the important stuff. Whatever that is.
+
+Martin Fowler
+
+---
+
+> Les principes qui guident l'urbanisme et la modélisation sont pertinence, cohérence et sobriété.
+
+Michel Volle
+
+---
+
+> One of the hardest things to track during the life of a project is the motivation behind certain decision
+
+Michael Nygard
+
+--
+
+> I think that one of an architect's most important tasks is to remove architecture by finding ways to eliminate irreversibility in software designs
+
+Martin Fowler
+
+---
+
 > Everyone has a plan until they get punched in the mouth
 
 Mike Tyson
 
 ---
 
+> Decentralization without structure is chaos
+
+John A. Zachman
+
+---
+
+> Everything in software architecture is a trade-off.
+
+Mark Richards et Neal Ford
+
+---
+
+> In order to work out rational, integrated information system, it is essential that information requirements of all levels of organization be considered.
+
+Marshall K. Evans et Lou R. Hague
+
+---
+
 > If you don't take change by the hand, it will take you by the throat
 
 Winston Churchill
+
+---
+
+> Draw, don't talk.
+
+Mies van der Rohe
 
 ---
 
@@ -30,6 +90,24 @@ Bill Watterson
 
 ---
 
+> The greatest leverage in system architecting is at the interfaces. The greatest dangers are also at the interfaces.
+
+Mark W. Maier et Eberhardt Rechtin
+
+---
+
+> A good architect maximizes the number of decisions not made
+
+Robert C. Martin (« Uncle Bob »)
+
+---
+
+> Conceptual integrity is the most important consideration in system design
+
+Frederick P. Brooks Jr.
+
+---
+
 > La peur n'est pas une vision du monde
 
 Générale Kurt von Hammerstein-Equord
@@ -39,6 +117,12 @@ Générale Kurt von Hammerstein-Equord
 > Il vaut mieux penser le changement que changer le pansement
 
 Pierre Dac
+
+---
+
+> The enterprise architecture is the organizing logic for business processes and IT infrastructure, reflecting the integration and standardization requirements of the company's operating model.
+
+Jeanne W. Ross, Peter Weill et David C. Robertson
 
 ---
 
@@ -67,3 +151,9 @@ Donella Meadows (citation attribuée)
 > Nous ne pouvons pas arrêter les vagues mais nous pouvons apprendre à surfer
 
 Joseph Goldstein
+
+---
+
+> it should be possible to make drastic changes to one module without a need to change others
+
+David L. Parnas

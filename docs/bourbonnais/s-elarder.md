@@ -6,7 +6,7 @@
 
 *Il s'est élardé en s'accatouflant.*
 
-> « En tentant d'abaisser sa personne avec une désinvolture excessive, le malheureux perdit tout accord diplomatique avec la pesanteur et se retrouva déployé sur le sol dans une posture dont l'ampleur ne parvint malheureusement pas à compenser l'absence totale d'élégance. »
+> « En tentant d'abaisser sa personne avec une désinvolture excessive, le malheureux perdit tout accord habile avec la pesanteur et se retrouva déployé sur le sol dans une posture dont l'ampleur ne parvint malheureusement pas à compenser l'absence totale d'élégance. »
 
 ## On dit aussi
 
