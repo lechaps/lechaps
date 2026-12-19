@@ -12,6 +12,24 @@ Christopher Alexander
 
 ---
 
+> Design-by-buzzword is a common occurrence.
+
+Roy T. Fielding
+
+---
+
+> Unobserved system lead to unknown costs.
+
+Werner Vogels
+
+---
+
+> Simplicity is prerequisite for reliability.
+
+Edsger W. Dijkstra
+
+---
+
 > Architecture is about the important stuff. Whatever that is.
 
 Martin Fowler
