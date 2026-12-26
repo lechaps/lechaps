@@ -18,6 +18,18 @@ Roy T. Fielding
 
 ---
 
+> A new system must allow existing systems to be linked together without requiring any central control or coordination.
+
+Tim Berners-Lee
+
+---
+
+> Je tiens impossible de connaître les parties sans connaître le tout, non plus que de connaître le tout sans connaître particulièrement les parties.
+
+Blaise Pascal
+
+---
+
 > Unobserved system lead to unknown costs.
 
 Werner Vogels
@@ -27,6 +39,12 @@ Werner Vogels
 > Simplicity is prerequisite for reliability.
 
 Edsger W. Dijkstra
+
+---
+
+> When systems are constructed from many components, the organization of the overall system—the software architecture—presents a new set of design problems.
+
+David Garlan et Mary Shaw
 
 ---
 
