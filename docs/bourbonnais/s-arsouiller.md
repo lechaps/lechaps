@@ -2,7 +2,7 @@
 
 **S'arsouiller**, c'est boire plus que de raison, à coups de rouge, de gnôle et de tournées généreuses. On commence par un verre pour trinquer, on poursuit pour tenir compagnie, et l'on finit par tenir surtout au bord de la table.
 
-Le mot a quelque chose de joyeux et de peu glorieux à la fois : la langue se délie, les histoires s'allongent, et les jambes deviennent moins sûres à mesure que les opinions se raffermissent. L'arsouillé a encore beaucoup de choses à expliquer, mais déjà quelques difficultés à retrouver sa veste.
+Le mot a la gaieté du premier verre et la dignité toute relative du dernier. La langue se délie, les histoires s'allongent, et les jambes deviennent moins sûres à mesure que les opinions se raffermissent. L'arsouillé vient de résoudre en moins d'un quart d'heure la crise agricole, le chômage et le conflit au Proche-Orient. Il lui reste maintenant à se redresser lui-même.
 
 À ne pas confondre avec se rassouiller : là, c'est la pluie qui vous imbibe, vous colle les vêtements à la piau et vous remplit les souliers. On peut toutefois s'arsouiller au comptoir et se rassouiller en rentrant.
 

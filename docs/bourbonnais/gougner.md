@@ -1,6 +1,6 @@
 # Gougner
 
-**Gougner**, c'est remuer, travailler, tourmenter de l'intérieur, avec cette insistance sourde des douleurs qui ne savent pas se présenter poliment. Ça peut gougner dans le ventre après un repas douteux, dans une dent, dans les reins, ou partout à la fois les jours où le corps semble avoir convoqué une réunion sans prévenir son propriétaire. Ce n'est pas forcément une grande maladie ; c'est quelque chose qui tiraille, qui brasse, qui fait souffrir et vous met de méchante humeur avant même le café.
+**Gougner**, c'est remuer, travailler, tourmenter de l'intérieur, avec cette insistance sourde des douleurs qui ne savent pas se présenter poliment. Ça peut gougner dans le ventre après un repas douteux, dans une dent, dans les reins, ou partout à la fois les jours où le corps semble avoir convoqué une réunion sans prévenir son propriétaire. Ce n'est pas forcément une grande maladie ; c'est un mal sournois qui tiraille, qui brasse, qui fait souffrir et vous met de méchante humeur avant même le café.
 
 ## Exemple
 

@@ -1,8 +1,8 @@
 # Picassé(e)
 
-Être **picassé**, c'est avoir la peau semée de taches de rousseur, ces minuscules éclaboussures de soleil qui s'installent sur le nez, les joues, parfois les épaules, comme si l'été avait piqué un pinceau à Picasso et qu'il avait travaillé sans lunettes. On dit ça sans méchanceté, avec cette manière ancienne de constater les choses sans convoquer trois psychologues et un dermatologue : le ch'ti ou la gâte est **piquassé**, voilà tout. Et souvent, ma foi, ça lui va très bien.
+Être **picassé**, c'est avoir la peau semée de taches de rousseur, ces minuscules éclaboussures de soleil qui s'installent sur le nez, les joues, parfois les épaules, comme si l'été avait piqué un pinceau à Picasso et qu'il avait travaillé sans lunettes. On dit ça sans méchanceté, avec cette manière ancienne de constater sans convoquer trois psychologues et un dermatologue : le ch'ti ou la gâte est **piquassé**, voilà tout. Et souvent, ma foi, ça lui va très bien.
 
-Et puis il y a là-dedans quelque chose qui se transmet, mine de rien. On peut être **piquassé** comme son père, sa grand-mère, un ancêtre dont on a oublié la voix mais pas le visage ; les mêmes marques reviennent d'une génération à l'autre, comme si la famille avait conservé sa propre ponctuation sur la peau. Alors les taches de rousseur cessent d'être seulement des taches : elles deviennent une façon minuscule, obstinée et jolie, de se ressembler encore.
+Et puis il y a des héritages qui se règlent sans notaire, directement sur le bout du nez. On peut être **piquassé** comme son père, sa grand-mère ou un arrière-grand-père qu'on n'a jamais connu et qu'on vous sort un dimanche, en costume de marié, d'une vieille boîte à biscuits, pour vous en apporter la preuve. Les mêmes marques reviennent d'une génération à l'autre, comme si la famille avait conservé sa propre ponctuation sur la peau. Alors les taches de rousseur cessent d'être seulement des taches : elles deviennent une façon minuscule, obstinée et jolie, de se ressembler encore.
 
 ## Exemple
 

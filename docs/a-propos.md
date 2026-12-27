@@ -26,7 +26,7 @@ Ces carnets en portent naturellement la trace : parfois sérieux, souvent joueur
 
 Je n'écris pas pour avoir le dernier mot.
 
-J'écris pour mettre des choses en lumière, partager ce que j'ai compris, donner quelques repères et parfois ouvrir une autre manière de regarder.
+J'écris pour mettre en lumièrece nous relie, partager ce que j'ai compris, donner quelques repères et parfois ouvrir une autre manière de regarder.
 
 Certaines idées méritent d'être approfondies. D'autres simplement conservées. Quelques-unes transmises avant qu'elles ne disparaissent.
 

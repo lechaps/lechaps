@@ -1,6 +1,6 @@
 # Neu(ve)
 
-**Neu**, au masculin, **neuve** au féminin : c'est tout simplement neuf, mais débarrassé de son *f* final, laissé quelque part au bord du chemin comme un bouton de biaude après la moisson. On dit une veste neuve ou un couteau tout neu. Ces choses qu'on regarde avec plaisir, qu'on ménage trois jours, puis qu'on salit consciencieusement pour leur apprendre la vie.
+**Neu**, au masculin, **neuve** au féminin : c'est tout simplement neuf, mais débarrassé de son *f* final, laissé quelque part au bord du chemin comme un bouton de biaude après la moisson. On dit une veste neuve ou un couteau tout **neu**. De ces modestes trésors qu'on regarde avec plaisir, qu'on ménage trois jours, puis qu'on salit consciencieusement pour leur apprendre la vie.
 
 ## Exemple
 

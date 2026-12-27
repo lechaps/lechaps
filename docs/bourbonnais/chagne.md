@@ -4,7 +4,7 @@ Le **chagne**, c'est le chêne, le vrai, le solide, celui qui prend son temps, q
 
 Parce qu'un **chagne** sans glands, ça ferait tout de même désordre. À l'automne, ils tombent partout, roulent sous les semelles, nourrissent les cochons et fournissent aux enfants un matériel inépuisable pour fabriquer des bonshommes, des sifflets ou des projectiles dont l'usage n'a jamais été officiellement homologué. Et lorsqu'un ancien disait : « Y a des glands sous le chagne », il parlait évidemment des fruits. Enfin, la plupart du temps.
 
-Le **chagne**, c'est donc un arbre respectable qui a eu la malchance lexicale de produire quelque chose dont le nom fait rire depuis plusieurs siècles. Lui n'y est pour rien : il continue de pousser droit, massif, impassible, comme tous ceux qui ont compris qu'il valait mieux laisser les glands tomber tout seuls.
+Le **chagne**, c'est donc un arbre respectable qui a eu la malchance lexicale de produire un fruit dont le nom fait rire depuis plusieurs siècles. Lui n'y est pour rien : il continue de pousser droit, massif, impassible, comme tous ceux qui ont compris qu'il valait mieux laisser les glands tomber tout seuls.
 
 ## Exemple
 

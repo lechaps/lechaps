@@ -6,9 +6,7 @@ On peut s'éboueller soi-même : tomber de tout son poids, se retrouver par terr
 
 Mais le mot ne s'arrête pas à l'homme. Un mur peut s'éboueller, une grange peut s'éboueller, une armoire, une pile de caisses, un vieux buffet ou tout autre gros objet ayant vécu jusque-là dans l'illusion raisonnable qu'il était solide. Il suffit qu'un ensemble qui se tenait encore à peu près décide soudain de ne plus collaborer.
 
-Il y a dans éboueller quelque chose de plus mou que s'écrouler et de plus désordonné que tomber. Ce qui s'ébouelle ne chute pas seulement : ça se défait en tombant. Ça perd sa forme, ses principes et parfois quelques morceaux.
-
-Le mot convient donc particulièrement aux choses lourdes, volumineuses ou fatiguées, ainsi qu'aux hommes qui, pour une raison ou une autre, viennent momentanément rejoindre cette catégorie.
+À côté d'**éboueller**, « s'écrouler » conserve encore une certaine raideur et « tomber » fait preuve d'une discipline exemplaire. Ce qui s'ébouelle ne chute pas seulement : ça se défait en tombant. Ça perd sa forme, ses principes et parfois quelques morceaux. Le mot convient donc particulièrement à tout ce qui est lourd, volumineux ou fatigué. Il arrive qu'un homme, le dimanche en sortant de table, réunisse à lui seul les trois conditions.
 
 ## Exemple
 

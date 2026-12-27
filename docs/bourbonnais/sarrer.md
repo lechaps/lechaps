@@ -1,6 +1,8 @@
 # Sarrer
 
-**Sarrer**, c'est fermer, clore, mettre à l'abri une porte, un volet, une armoire, mais surtout les poules lorsque le soir tombe et que le renard commence sa tournée d'inspection sans carte professionnelle. **Sarrer les poules**, ce n'est pas simplement pousser un verrou : c'est compter les pensionnaires, attendre la retardataire qui gratte encore sous le poirier, puis condamner la porte du poulailler avec le sérieux d'un gouverneur fermant les remparts. Le mot peut aussi vouloir dire ranger, serrer quelque chose dans un meuble ; bref, on sarre ce qu'on ne veut ni perdre, ni laisser dehors, ni retrouver au matin dans l'estomac d'une fouine.
+**Sarrer**, c'est fermer, clore, mettre à l'abri. On sarre une porte, un volet, une armoire, mais surtout les poules lorsque le soir tombe et que le renard commence sa tournée d'inspection sans carte professionnelle. **Sarrer les poules**, ce n'est pas simplement pousser un verrou. C'est compter les pensionnaires, attendre la retardataire qui gratte encore sous le poirier, puis condamner la porte du poulailler avec la gravité d'un gouverneur de citadelle à la veille d'un siège.
+
+On **sarre** aussi dans le buffet les économies du ménage, les biscuits du dimanche et la bouteille de gnôle, chacun de ces trésors ayant ses prédateurs attitrés. Bref, on **sarre** ce à quoi l'on tient, le renard et la fouine étant loin d'être les seuls mammifères à profiter d'une porte mal fermée.
 
 ## Exemple
 

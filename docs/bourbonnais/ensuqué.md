@@ -1,6 +1,6 @@
 # Ensuqué(e)
 
-Être **ensuqué**, c'est être endormi, encore englué dans le sommeil, avec les yeux à moitié ouverts, l'esprit resté sous l'édredon et le corps qui avance par pure habitude monacale. On n'est pas forcément couché : on peut très bien être ensuqué devant son café, assis au bord du lit, debout dans la cuisine, la tartine à la main et l'âme quelque part entre deux doux rêves. Le mot a quelque chose de mou, de chaud, de cotonneux ; il dit cette minute délicieuse et misérable où l'on est déjà réveillé pour les autres, mais pas encore pour soi.
+Être **ensuqué**, c'est être endormi, encore englué dans le sommeil, avec les yeux à moitié ouverts, l'esprit resté sous l'édredon et le corps qui avance par pure habitude monacale. On n'est pas forcément couché : on peut très bien être ensuqué devant son café, assis au bord du lit, debout dans la cuisine, la tartine à la main et l'âme quelque part entre deux doux rêves. Le mot a encore la marque de l'oreiller sur la joue et quelques différends à régler avec le jour qui se lève ; il dit ces instants délicieux et misérables où l'on est déjà réveillé pour les autres, mais pas encore pour soi.
 
 ## Exemple
 

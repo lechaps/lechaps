@@ -1,6 +1,6 @@
 # Perlouse
 
-Une **perlouse**, c'est un pet, mais nommé avec assez de dentelle pour donner au désastre intestinal des airs de bijou de famille. Elle peut être sonore, furtive, traîtresse ou franchement criminelle ; dans tous les cas, elle rappelle que le corps humain, malgré ses prétentions, reste une plomberie susceptible. Le mot a presque quelque chose de tendre, ce qui est beaucoup demander à une chose capable de vider une pièce avant le café.
+Une **perlouse**, c'est un pet, mais nommé avec assez de dentelle pour donner au désastre intestinal des airs de bijou de famille. Elle peut être sonore, furtive, traîtresse ou franchement criminelle. Dans tous les cas, elle rappelle que le corps humain, malgré ses prétentions, reste une plomberie susceptible. Le mot a la tendresse d'un petit nom pour sa bien-aimée, à condition toutefois de ne pas lui en offrir une sous la couverture.
 
 ## Exemple
 

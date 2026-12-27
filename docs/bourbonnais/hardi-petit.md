@@ -4,7 +4,7 @@
 
 ## Exemple
 
-*Quand t'as fini d'un côté, hardi petit ! Y a autre chose à faire.*
+*Quand t'as fini d'un côté, hardi petit ! Y'a d'l'autre coté à faire.*
 
 > « Dès que vous aurez achevé cette première tâche, je vous invite à mobiliser sans délai l'ensemble de votre courage, car le vaste programme du labeur domestique demeure, hélas, loin d'être épuisé. »
 
