@@ -1,6 +1,10 @@
 # Comédien(ne)
 
-Le **comédien**, la **comédienne**, ce n'est pas seulement celui (ou celle) qui monte sur les planches avec un pourpoint, trois tirades et l'envie de mourir au quatrième acte. C'est surtout celui (ou celle) qui joue sa vie comme une pièce, qui se compose une douleur, une surprise, une indignation, une innocence de première communion, selon l'heure, le public et la nécessité de ne pas sortir le portefeuille. C'est celui (ou celle) qu'on regarde faire avec un mélange d'agacement et d'admiration, parce qu'il faut tout de même du métier pour transformer une contrariété ordinaire en naufrage grec avec violons, mouchoir et témoin à charge. Le mot peut aussi traîner du côté des gens de passage, des baladins, des bohèmes, de ceux qui vivaient un peu hors du rang, entre fascination et méfiance.
+Le **comédien**, la **comédienne**, ce sont d'abord les gens de théâtre, les baladins, les artistes de passage qu'on regarde avec un mélange de fascination et de méfiance. Mais inutile de monter sur les planches avec un pourpoint, trois tirades et l'envie de mourir au quatrième acte pour exercer le métier.
+
+Il suffit de savoir se composer une douleur, une indignation ou une innocence de première communion, selon l'heure, le public et la nécessité de ne pas sortir le portefeuille. Certains transforment une contrariété ordinaire en tragédie grecque avec un talent qui force l'admiration.
+
+On leur décerne généralement un « Arrête donc tes conneries », distinction relativement courante dans le théâtre bourbonnais.
 
 ## Exemple
 

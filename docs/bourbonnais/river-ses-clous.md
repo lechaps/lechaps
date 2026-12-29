@@ -1,7 +1,8 @@
 # River ses clous
 
-**River ses clous à quelqu'un**, ça veut dire je vais le faire taire, lui rabattre le caquet, remettre ses paroles dans leur boîte et refermer le couvercle à coups d'arguments bien posés. Rien de véritablement ferronnier là-dedans : on ne sort ni marteau ni enclume, seulement une réplique assez sèche pour fixer le bavard sur place et lui faire perdre l'envie de recommencer. On ne parle pas forcément de violence : il s'agit surtout d'en finir avec la discussion, de remettre l'autre à sa place, de lui fermer le caquet avec un argument sans réplique. C'est la promesse d'une correction verbale, une manière de dire que le prochain mot sera le dernier, et de préférence pas le sien.  
-La forme française courante est « river son clou à quelqu'un » ; ici, cette expression se met volontiers au pluriel, sans doute parce qu'un seul semble insuffisant pour fixer certains bavards.
+**River ses clous** à quelqu'un, c'est lui rabattre le caquet, remettre ses paroles dans leur boîte et refermer le couvercle à grands coups de bon sens. Rien de véritablement ferronnier là-dedans. On ne sort ni marteau ni enclume, seulement une réplique assez sèche pour faire perdre au bavard l'envie de poursuivre.
+
+L'opération réclame du métier. Il faut attendre que le bougre reprenne son souffle, intervalle parfois très bref, et frapper juste. Une excellente répartie trouvée le soir dans son lit présente assez peu d'intérêt pour une dispute qui se déroule le matin. Le dictionnaire recommande de lui *river son clou*. Le Bourbonnais préfère lui river **ses** clous. Il sait, pour avoir réparé suffisamment de barrières, qu'avec un seul clou, ça tourne encore.
 
 ## Exemple
 

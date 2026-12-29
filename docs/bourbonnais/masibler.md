@@ -1,6 +1,8 @@
 # Masibler
 
-**Masibler**, c'est abîmer, casser, esquinter un objet jusqu'à lui ôter l'air honnête qu'il avait en sortant de chez le marchand. On peut masibler un outil, une bicyclette, un meuble, voire ses propres genoux lorsqu'on possède ce talent particulier pour rencontrer les obstacles avant même de les avoir vus. Ce n'est pas toujours détruit, non ; c'est seulement arrangé de telle manière que personne ne veut plus en prendre la responsabilité.
+**Masibler**, c'est abîmer, casser, esquinter un objet jusqu'à lui ôter l'air honnête qu'il avait en sortant de chez le marchand. On peut **masibler** un outil, une bicyclette, un meuble, voire ses propres genoux lorsqu'on possède ce talent particulier pour rencontrer les obstacles avant même de les avoir vus. Une bicyclette masiblée, par exemple, roule encore, moyennant quelques précautions, un certain courage et la collaboration bienveillante de la chaussée.
+
+Le plus extraordinaire reste la quantité d'objets masiblés qu'on rencontre dans les familles où, renseignements pris, personne ne touche jamais à rien.
 
 ## Exemple
 

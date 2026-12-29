@@ -1,8 +1,8 @@
 # Canne de serin
 
-Avoir des **cannes de serin**, c'est posséder les jambes fines, maigriottes, presque trop légères pour le reste du bonhomme : deux brindilles sorties du pantalon, avec, au milieu, des genoux pareils à deux petits nœuds dans la ficelle, histoire que la jambe sache tout de même où se plier.
+Avoir des **cannes de serin**, c'est avoir les jambes fines, maigriottes, presque trop légères pour le reste du bonhomme. Deux bouts de ficelle qui dépassent du pantalon, avec un petit nœud au milieu de chacun, histoire que la jambe sache tout de même où se plier. L'hiver, sous le velours côtelé, le phénomène peut passer inaperçu. C'est généralement aux premiers beaux jours, avec le retour des culottes courtes, que les familles se découvrent des compétences en ornithologie.
 
-L'expression se lance, sans méchanceté véritable, avec cette délicatesse qui consiste à constater vos disgrâces avant même que vous ayez eu l'imprudence de les remarquer vous-même. En quelques mots, vous étiez décrit, pesé, empaqueté, et prié vous débrouiller avec votre amour-propre. Le serin, cette pauvre bête, n'avait naturellement rien demandé; mais à force de lui emprunter ses pattes, on finit par les lui casser sans même le toucher.
+Les anciens avaient cette délicatesse de vous signaler les disgrâces dont vous auriez pu, sans leur intervention, traverser l'existence parfaitement heureux. Vous étiez sorti de la maison avec deux jambes tout à fait convenables. Vous rentriez avec un complexe et des pattes d'oiseau. Il fallait ensuite attendre le mois d'octobre pour que le pantalon long rétablisse le secret médical.
 
 ## Exemple
 

@@ -1,7 +1,12 @@
 # Corner
 
-**Corner**, c'est klaxonner, mais avec en mémoire qu'avant d'avoir des avertisseurs électriques et des boutons au volant, on savait déjà faire du vacarme avec une corne, un cornet acoustique, et beaucoup d'intention dans le souffle.  
-On ne corne pas comme on klaxonne : klaxonner, c'est administratif, presque urbain, ça sent le Code de la route et le rond-point mal manoeuvré ; **corner**, c'est sonore, franc, un peu paysan, comme si la voiture avait gardé quelque part, sous le capot, une vieille trompe de vacher. On corne deux coups à l'entrée d'un champ, devant une barrière, dans une cour, pour prévenir qu'on arrive, qu'on attend, qu'on s'impatiente, ou simplement qu'on existe.
+**Corner**, c'est klaxonner, avec dans le mot quelques siècles d'expérience humaine dans l'art de faire du bruit pour attirer l'attention de ses semblables. Avant les avertisseurs électriques et les boutons au volant, une corne, deux bons poumons et beaucoup d'intention dans le souffle suffisent déjà à renseigner le canton sur votre présence.
+
+On ne corne pas comme on klaxonne. *Klaxonner*, c'est administratif, presque urbain, ça sent le Code de la route, les embouteillages et l'imbécile de devant qui tarde de trois dixièmes de seconde à s'apercevoir que le feu est vert. **Corner**, c'est sonore, franc, un peu paysan, comme si l'automobile, malgré un siècle de perfectionnements techniques, conservait sous le capot une vieille trompe de vacher.
+
+On corne à l'entrée d'un champ, devant une barrière, au milieu de la cour. Un coup pour saluer, deux pour s'annoncer, trois pour manifester une impatience encore compatible avec les bonnes relations de voisinage. La pression continue relève déjà de la correspondance injurieuse.
+
+Et puis il existe entre les deux verbes une différence assez considérable. En ville, on klaxonne généralement quelqu'un pour qu'il se pousse. À la campagne, on lui corne pour qu'il vienne.
 
 ## Exemple
 

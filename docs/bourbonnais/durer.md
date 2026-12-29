@@ -1,6 +1,10 @@
 # Durer
 
-**Durer**, en bourbonnais, ce n'est pas seulement tenir dans le temps, comme une vieille armoire, une rancune de cousinage ou un confit oublié derrière les bocaux. C'est prendre patience, rester tranquille, se tenir un peu coi quand le corps voudrait courir partout, grimper aux murs, secouer les chaises et demander trois fois si c'est bientôt. On dit qu'un enfant ne peut pas **durer dans sa peau** quand il remue tant qu'on croirait son squelette monté sur ressorts, avec du feu dans les talons et des idées qui lui sortent par les coudes. Durer, ici, c'est supporter l'attente sans éclater ; vaste ambition, surtout quand on a six ans, un goûter en vue et l'univers entier qui démange.
+**Durer**, en bourbonnais, ce n'est pas seulement tenir dans le temps, comme une vieille armoire, un confit de canard ou une rancune de cousinage, cette dernière bénéficiant généralement des meilleures conditions de conservation. C'est aussi prendre patience, rester tranquille, cette occupation mystérieuse que les grandes personnes recommandent volontiers aux enfants sans jamais leur expliquer en quoi elle consiste.
+
+On dit d'un gamin qu'il ne peut pas « **durer** dans sa peau » quand il remue tant qu'on lui soupçonne un squelette monté sur ressorts, avec du feu dans les talons et des idées qui lui sortent par les coudes. Il se balance sur deux pieds de chaise, tortille le coin de la nappe, explore avec la langue l'emplacement d'une dent qui bouge et demande pour la quatrième fois si c'est bientôt. « Dans cinq minutes ! » Le plus déconcertant, à cet âge-là, c'est que les cinq minutes que votre mère réclame pour finir son ouvrage sont infiniment plus longues que celles qu'elle vous accorde pour continuer à jouer.
+
+Il faut tout de même avoir depuis longtemps oublié ses six ans pour imaginer qu'on peut **durer** tranquille dans sa peau quand on a deux jambes toutes neuves et l'univers entier qui démange.
 
 ## Exemple
 

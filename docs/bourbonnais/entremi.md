@@ -1,6 +1,8 @@
 # Entremi
 
-**Entremi**, c'est entre, parmi, au beau milieu, là où l'on glisse une salade entre deux rangs de pois, un mot entre deux silences ou une vérité gênante entre le fromage et le dessert. Le terme rapproche ce qui était séparé : il met de la présence dans l'intervalle, du monde dans le vide, du coude-à-coude dans la géométrie. Et dans l'expression **sur c't'entremi**, il prend le sens de « sur ces entrefaites », au moment même où l'affaire semblait suivre son cours et où quelqu'un vient, naturellement, y semer son grain de sel avec la précision d'une poule dans un jardin fraîchement ratissé.
+**Entremi**, c'est entre, parmi, au beau milieu, là où l'on glisse une salade entre deux rangs de pois, un mot entre deux silences ou une vérité gênante entre le fromage et le dessert. Le mot a cette charmante manie de peupler les intervalles, de mettre de la présence dans les espaces inoccupés, du monde dans le vide, du coude-à-coude dans la géométrie.
+
+Et puis, après avoir trouvé sa place entre les choses, le voilà qui se glisse entre les événements. **Sur c't'entremi**, c'est « sur ces entrefaites ». Le foin est sec, le ciel est bleu, la remorque attend dans le pré. Sur c't'entremi, il tombe de quoi remettre la Loire à flot. Il y a tout de même une certaine élégance à posséder un mot pour désigner cet instant minuscule où la vie, jusque-là occupée à suivre son cours, décide de changer d'idée.
 
 ## Exemple
 

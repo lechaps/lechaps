@@ -1,6 +1,8 @@
 # Marche
 
-**Marche**, ici, ce n'est pas une invitation à mettre un pied devant l'autre, encore que ça puisse finir comme ça, surtout si la discussion tourne au vinaigre. C'est une façon de dire : je n'oublie rien, je range ça dans un coin, et le temps fera le reste. Une menace sans calendrier, un crédit de rancune accordé sans intérêts (enfin, sans intérêts, faut voir) avec la certitude tranquille que les comptes, même griffonnés au dos d'une enveloppe déchiquetée, finissent toujours par se régler.
+**Marche**, ici, ce n'est pas une invitation à mettre un pied devant l'autre, encore que celui qui reçoit la recommandation ait parfois intérêt à prendre un peu de distance. C'est une façon de dire « Je n'oublie rien, je range ça dans un coin, et le temps fera le reste. » Une menace sans calendrier, un crédit de rancune dont le débiteur ignore généralement le taux, la durée et les modalités de remboursement.
+
+On inscrit l'offense dans un petit livre de comptes intérieur, à la rubrique des saloperies à rendre, avec une date, un nom et suffisamment de place pour les intérêts. **Marche**, c'est un peu l'équivalent de « Je te revaudrai ça », dans des circonstances où personne ne songe à répondre « De rien ».
 
 ## Exemple
 

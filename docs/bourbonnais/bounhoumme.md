@@ -1,8 +1,12 @@
 # Bounhoume
 
-Le **bounhoume**, c'est le paysan vu par la campagne elle-même : un homme de terre, de saisons, de fatigue, solide et de phrases courtes. Pas forcément un propriétaire richissime avec des hectares à perte de vue, non. Plutôt le type qui connaît la pluie à l'odeur, qui regarde le ciel avant de parler et qui possède davantage d'outils que de chemises élégantes. Le mot vient de « bonhomme », et ça lui va bien : il y a de la rudesse mais profondément humaine. Évidemment, selon le ton, on pouvait aussi s'en servir pour se moquer gentiment du côté rustique des gens du coin. Parce qu'un bounhoume, dans l'imaginaire collectif, ça mange solide, ça parle fort, ça se méfie des nouveautés et ça considère souvent les gens de la ville comme des créatures fragiles capables de mourir d'émotion devant une poule vivante.
+Le **bounhoume**, c'est le paysan vu par la campagne elle-même. Un homme de terre, de saisons et de fatigue, qui a les journées longues et les phrases courtes. Il y en a qui possèdent la terre, d'autres qui la louent, d'autres encore qui passent leur existence à travailler celle des autres. La terre, elle, leur fait à peu près le même dos.
 
-Mais derrière la plaisanterie, il y avait du respect. Un respect bourru, mal peigné, qui sentait la terre retournée et les mains crevassées.
+Le **bounhoume** connait la pluie à l'odeur, la qualité d'une terre à la manière dont elle colle aux godasses et celle d'un homme à la façon dont il tient un manche. Il possède davantage d'outils que de chemises du dimanche et se méfie des inventions destinées à lui simplifier la vie, surtout lorsqu'elles lui sont présentées par un type qui ne s'est jamais compliqué la sienne. Le mot vient de « bonhomme » et lui va plutôt bien. Il y a dans **bounhoume** une rudesse familière, celle d'un homme capable de vous expliquer pendant vingt minutes que vous avez fait une belle connerie et de consacrer ensuite tout son après-midi à vous aider à la réparer.
+
+Évidemment, selon le ton, le mot pouvait aussi servir à se foutre un peu de sa gueule. Le **bounhoume**, ça mange solide, ça parle fort et ça entretient à l'égard des gens de la ville une bienveillance inquiète, celle qu'on réserve aux créatures susceptibles de mourir d'émotion devant une poule vivante. Mais derrière la plaisanterie, il y a du respect. Un respect bourru, mal peigné, avec de la terre sous les ongles.
+
+On lui a longtemps expliqué, au bounhoume, qu'il fallait vivre avec son temps. Il a laissé dire, continué de planter ses patates, de nourrir ses poules et de surveiller ses nuages. Et puis un jour, « son temps » est revenu le voir. Fatigué, divorcé, sous anxiolytiques et en reconversion professionnelle. Il voulait apprendre à faire du fromage de chèvre.
 
 ## Exemple
 

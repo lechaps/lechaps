@@ -1,6 +1,8 @@
 # Hardi petit
 
-**Hardi petit !**, c'est l'exclamation qui remet du feu dans les jambes quand le travail menace de ralentir, que les bras commencent à négocier et que quelqu'un, forcément, vient rappeler que la journée n'a pas signé de congé. Ça veut dire allons, dépêche-toi, courage, on continue, avec moins de tendresse qu'une berceuse mais davantage d'élan qu'un ordre sec. Le *petit* ne désigne pas forcément un enfant : c'est une manière familière de pousser l'autre en avant, comme on encourage un cheval, un apprenti ou un cousin qui croyait naïvement avoir terminé.
+**Hardi, petit** ! C'est l'exclamation qui remet du feu dans les jambes quand les bras fatiguent, que la sueur vous descend dans les yeux et que la dernière remorque, annoncée depuis trois quarts d'heure, se révèle être l'avant-dernière. Ça veut dire *allons, courage, dépêche-toi, on continue*. Ça se lance à travers un pré, par-dessus une remorque de foin, avec cette voix de plein air qui dispense la campagne de sonorisation. Le petit, d'ailleurs, mesure parfois un mètre quatre-vingt-dix, chausse du quarante-six et vient de soulever un sac que son interlocuteur regarde depuis dix minutes avec beaucoup de respect.
+
+Il faut reconnaître que, de tous les travaux agricoles, l'encouragement reste celui qui ménage le mieux les reins.
 
 ## Exemple
 

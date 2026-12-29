@@ -1,6 +1,8 @@
 # Taloche
 
-La **taloche**, c'est la gifle qui part avant la réflexion, traverse la cuisine avec un bruit de torchon mouillé et laisse derrière elle une joue chaude, un silence énorme et, chez celui qui l'a donnée, cet arrière-goût de honte qu'on ne sait pas toujours nommer. Jadis, les adultes prétendaient qu'elle remettait les idées en place ; personne n'a jamais su lesquelles, ni dans quel ordre, mais la taloche jouissait alors d'une réputation pédagogique considérable. On lui prêtait le pouvoir de corriger les mauvaises manières, de redresser les caractères et, avec un peu d'élan, probablement de remettre la République sur ses rails. Bref, c'était moins une gifle qu'une méthode éducative à main levée.
+La **taloche**, c'est la gifle qui part avant la réflexion, traverse la cuisine avec un bruit de torchon mouillé et laisse derrière elle une joue chaude, un silence énorme et, chez celui qui l'a donnée, cet arrière-goût de honte qu'on ne sait pas toujours nommer. Les anciens prétendaient qu'elle remettait les idées en place. Personne n'a jamais su très exactement lesquelles, ni dans quel ordre. La taloche jouissait pourtant d'une réputation pédagogique considérable, fondée essentiellement sur les témoignages de ceux qui la distribuaient.
+
+On lui prêtait le pouvoir de corriger les mauvaises manières, de redresser les caractères et, avec un peu d'élan, probablement de remettre la République sur ses rails. Bref, c'était moins une gifle qu'une méthode éducative à main levée.
 
 ## Exemple
 
@@ -10,7 +12,7 @@ La **taloche**, c'est la gifle qui part avant la réflexion, traverse la cuisine
 
 ## On dit aussi
 
-Gifle, claque, baffe, calotte, tape, soufflet, [bigne](./bigne.md)
+Gifle, claque, baffe, calotte, tape, soufflet, [bigne](./bigne.md), [mournifle](./mournifle.md)
 
 ## Pour aller plus loin
 

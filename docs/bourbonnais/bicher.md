@@ -1,6 +1,10 @@
 # Bicher
 
-**Bicher**, c'est embrasser à la façon des gens simples : sans cérémonie, sans psychologie de magazine, sans demander la permission à la planète entière. On biche quelqu'un parce qu'on est content de le voir, parce qu'il revient du marché, d'un enterrement ou simplement du bout du jardin. Ça claque un peu sur les joues, ça sent parfois le tabac, le café ou l'eau de Cologne achetée en 1978. Et selon les familles, attention, la bichade peut être sportive : certaines personnes vous attrapent la tête avec une vigueur qui releve davantage de la clé de bras affectueuse que de la tendresse sociale. Mais bon… c'est leur manière d'aimer. Les sentiments, dans le bourbonnais, passent souvent par des gestes brusques et des plats en sauce.
+**Bicher**, c'est déposer sur la joue de son prochain une marque d'affection dont la durée de séchage varie considérablement d'une famille à l'autre. On biche les gens parce qu'on est content de les voir, parce qu'ils reviennent du marché, d'un enterrement ou simplement du bout du jardin, où ils avaient tout de même passé une bonne vingtaine de minutes. On biche aussi ceux qui repartent et quelquefois les mêmes, un quart d'heure plus tard, parce qu'ils ont oublié leur panier.
+
+Ça claque, ça mouille, ça râpe un peu quand la barbe a deux jours. Ça sent le café, le tabac gris ou cette eau de Cologne achetée en 1978 dont le flacon, malgré les baptêmes, les communions et les mariages, semble bénéficier du miracle de la multiplication des liquides.
+
+Dans certaines familles, la *bichade* tient de la lutte gréco-romaine. On vous saisit la tête à deux mains, on vous imprime un quart de tour à droite, un quart de tour à gauche et l'on vous restitue à peu près dans l'état où l'on vous avait trouvé. Et sitôt qu'on vous a rendu l'usage de votre cou, on vous demande si vous avez mangé. Les sentiments, dans le Bourbonnais, passent par des gestes brusques et des plats en sauce.
 
 ## Exemple
 

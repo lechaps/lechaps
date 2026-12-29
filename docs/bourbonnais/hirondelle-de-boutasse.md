@@ -1,6 +1,8 @@
 # Hirondelle de boutasse
 
-Une **hirondelle de boutasse**, c'est une bonne sœur, une religieuse ainsi rebaptisée par cette imagination qui voit des oiseaux jusque dans les habits d'Église. Avec sa robe noire, sa coiffe claire et son pas pressé, la sœur avait l'allure affairée d'une hirondelle rasant les eaux d'une boutasse (la mare du pays), légère, sombre, affairée, toujours en route vers une œuvre pieuse ou un enfant dont l'âme, les genoux ou l'orthographe réclamaient une intervention urgente. Le surnom se voulait surtout malicieux : un peu irrévérencieux sous la casquette, mais avec encore assez de respect pour baisser la voix quand la religieuse approchait.
+Une **hirondelle de boutasse**, c'est une bonne sœur, une religieuse que l'imagination paysanne, jamais tout à fait respectueuse des autorités terrestres ou célestes, rebaptise pour les besoins de l'ornithologie locale. Toute de noir vêtue, la coiffe claire et le pas menu, elle file au ras des murs comme l'hirondelle au ras des boutasses, ces mares du pays, avec cette précipitation particulière des gens qui disposent de l'éternité mais qui sont tout de même en retard. Toujours en route vers une œuvre pieuse ou un enfant dont l'âme, les genoux ou l'orthographe réclament une intervention urgente.
+
+Le surnom se prononce généralement à voix basse. On veut bien plaisanter avec le personnel du Bon Dieu, mais on ignore toujours dans quelle mesure il lui rapporte les conversations.
 
 ## Exemple
 

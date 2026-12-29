@@ -1,6 +1,8 @@
 # Gnole
 
-La **gnole**, c'est l'eau-de-vie, celle qui dormait dans une bouteille sans étiquette, au fond du buffet, entre les verres à liqueur et les papiers qu'on ne jetait jamais. Elle sentait la prune, la poire, parfois le feu de bois et souvent l'autorité. On en versait un doigt (mesure éminemment variable selon le doigt, l'humeur et le degré d'amitié) pour se réchauffer, digérer, désinfecter ou célébrer, car autrefois un même flacon pouvait servir la médecine, la diplomatie et les fins de repas.
+La **gnole**, c'est l'eau-de-vie, celle qui dort dans une bouteille sans étiquette, au fond du buffet, entre les verres à liqueur et les papiers qu'on ne jette jamais. Elle sent la prune, la poire, parfois le feu de bois et souvent l'autorité. On en verse un doigt, vieille mesure du pays qui présente sur le centilitre l'avantage considérable de pouvoir s'épaissir avec l'amitié. On en prend pour se réchauffer, digérer, désinfecter ou célébrer, car un même flacon peut servir la médecine, la diplomatie et les fins de repas.
+
+Celui qui la sert ne boit jamais tout de suite. Il attend. Il existe chez le propriétaire d'une bonne **gnole** un plaisir presque supérieur à celui de la boire, celui de regarder les autres la découvrir. Les connaisseurs y retrouvent la prune, la poire, la mirabelle. Le novice, lui, retrouve surtout la respiration. Il faut tout de même songer à la destinée extraordinaire de certains fruits et à tout ce qu'une poire, convenablement distillée, peut faire raconter à un homme qui ne parle jamais.
 
 ## Exemple
 

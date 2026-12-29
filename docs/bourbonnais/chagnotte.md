@@ -1,7 +1,10 @@
 # Chagnotte
 
-La **chagnotte**, c'est la dent. Pas la dent noble des dentistes en blouse blanche et salle d'attente qui sent le désinfectant. Non. La dent vécue. Celle qui manque parfois devant, celle qui croque le lard, casse les noisettes, tient la Gitane au coin de la bouche et fait souffrir toute une maison quand elle se met à battre la mesure en pleine nuit.  
-Dans le mot, on entend presque le claquement des mâchoires, les soupes trop chaudes, les vieux qui mâchent lentement en regardant tomber la pluie. Une chagnotte, ça appartient au visage comme les rides ou les jurons : c'est de la mécanique humaine, résistante et valeureuse.
+La **chagnotte**, c'est la dent. Pas celle des réclames pour le dentifrice, où trente-deux petites bourgeoises impeccablement alignées vous sourient avec l'assurance de n'avoir jamais eu à travailler. Non. La dent vécue. Celle qui manque parfois devant, celle qui croque le lard, casse les noisettes, tient la Gitane au coin de la bouche et fait souffrir toute une maison quand elle se met à battre la mesure en pleine nuit.
+
+Dans le mot, on entend presque le claquement des mâchoires, le craquement du pain rassis, l'aspiration prudente de la soupe trop chaude et le lent travail des vieux qui mâchent en regardant tomber la pluie. C'est aussi entre les **chagnottes** qu'on retient les jurons, avec des résultats de plus en plus médiocres à mesure que les effectifs diminuent.
+
+Les chagnottes ont d'ailleurs une conception assez personnelle de la fidélité. Elles vous font souffrir pour entrer dans votre existence, vous emmerdent régulièrement pendant leur séjour et vous quittent au moment précis où vous auriez enfin le temps de bien manger.
 
 ## Exemple
 

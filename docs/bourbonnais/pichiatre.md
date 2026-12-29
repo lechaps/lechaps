@@ -1,6 +1,8 @@
 # Pichiâtre
 
-Un **pichiâtre**, c'est un psychiatre passé par l'oreille du village, raccourci, cabossé, remis à la sauce locale jusqu'à devenir presque un personnage de comédie. On dit le mot avec un mélange de méfiance, de curiosité et cette pudeur ancienne qui préfére plaisanter sur les tourments de l'esprit plutôt que d'avouer qu'on en avait. Le pichiâtre, c'est celui qu'on va voir quand la tête faisait des siennes, autrement dit quand les chagrins, les peurs ou les idées deviennent trop lourds pour être rangés dans le buffet avec le reste.
+Un **pichiâtre**, c'est un psychiatre auquel le Bourbonnais fait subir une petite opération de simplification, estimant qu'un homme qui a déjà des emmerdements dans la tête ne mérite pas qu'on lui en ajoute dans la bouche. On prononce le mot avec un mélange de méfiance, de curiosité et cette pudeur ancienne des gens qui vous montrent volontiers une mauvaise plaie à la jambe, mais qui remettent leur chagrin dans leur poche dès que quelqu'un entre dans la cuisine.
+
+Le **pichiâtre**, c'est celui qu'on va voir quand la tête fait des siennes, quand les chagrins, les peurs ou les idées deviennent trop lourds pour être rangés dans le buffet avec le reste. Il arrive que les hommes les plus solides du pays aient eux aussi besoin qu'on leur donne un coup de main pour porter ce qui ne se voit pas.
 
 ## Exemple
 

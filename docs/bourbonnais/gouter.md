@@ -1,6 +1,8 @@
 # Goûter
 
-Le **goûter**, ce n'était pas la tartine de quatre heures avec son carré de chocolat et son air d'enfance bien peignée. C'était le repas de midi, celui qu'on prenait après la matinée de travail, quand les bras commençaient à tirer, que la soupe fumait sur la table et que chacun savait, sans consulter l'horloge, qu'il était temps de reprendre des forces. Le mot a depuis glissé vers les enfants et les biscuits ; autrefois, il avait du lard, du pain, du vin et une solide responsabilité dans la suite de la journée.
+Le **goûter**, ce n'est pas la tartine de quatre heures avec son carré de chocolat et son air d'enfance bien peignée. C'est le repas de midi, celui auquel on arrive avec un appétit que la matinée se charge d'entretenir depuis cinq heures du matin. On rentre des champs, les bras tirent, la soupe fume, le pain craque sous le couteau, le gras du lard devient transparent sur le bord de l'assiette et les conversations attendent sagement que les premières bouchées remettent un peu d'humanité dans les convives.
+
+Dans le Bourbonnais, le goûter a du lard, du pain, du vin et une solide responsabilité dans la suite de la journée. Passer du lard aux biscuits, du litre de rouge au verre de Banga et de la table des moissonneurs au cartable des écoliers, il y a tout de même des mots qui connaissent de singulières fins de carrière.
 
 ## Exemple
 

@@ -1,8 +1,8 @@
 # Nieu
 
-La **nieu**, c'est la nuit. Mais pas la nuit des poètes en chemise ouverte sous la lune, non : la vraie, celle qui tombe sur les chemins, avale les haies, refroidit l'air et fait comprendre qu'il serait peut-être temps de rentrer avant de finir dans un fossé avec ses belles intentions. Le mot est court, doux, presque étouffé ; il semble déjà venir de loin, comme une voix qu'on entend depuis la cour au moment où le jour commence à céder.
+La nieu, c'est la nuit. Mais pas la nuit des poètes en chemise ouverte sous la lune, non. La vraie, celle qui tombe sur les chemins, avale les haies, refroidit l'air et finit par réunir dans une même obscurité des parcelles que trois générations de voisins se disputent. Le mot est court, doux, presque étouffé. Il semble déjà venir de loin, comme une voix qu'on entend depuis la cour au moment où le jour commence à céder.
 
-Dire **la nieu vient**, ce n'est pas seulement constater que le soleil descend. C'est sentir que le temps presse un peu, qu'il faut finir la besogne, ranger les outils, rappeler les enfants, rentrer les bêtes. La **nieu** n'arrive jamais seule : elle apporte avec elle le frais, les silhouettes qui se brouillent et cette vieille prudence des gens des hameaux où l'on savait que l'obscurité n'était pas un décor, mais une heure qu'il fallait respecter.
+Dire « La nieu vient », c'est sentir que le temps presse un peu. Il faut terminer un rang, ranger les outils, rentrer les bêtes, *sarrer* les poules. L'humidité remonte des prés, les peupliers deviennent noirs par le bas et, du pas de la porte, les mères donnent aux prénoms de leurs enfants une portée acoustique considérable. La **nieu** commence véritablement à l'heure où on sait que l'obscurité n'est plus un décor, mais une heure qu'il faut respecter.
 
 ## Exemple
 
@@ -16,7 +16,7 @@ Nuit
 
 ## Souvenir
 
-Quelle belle expression dans la bouche de mon grand oncle, le parrain de ma mère : **« Dépêche-toi, la nieu vient vite. »** Il disait ça sans hausser la voix, comme une évidence que tout le monde était censé comprendre. Le jour baissait, l'air changeait, et soudain il fallait finir ce qu'on avait commencé.
+Mon grand-oncle avait cette belle façon de rappeler l'heure sans consulter de montre : « Dépêche-toi, la nieu vient vite. » Il disait ça sans hausser la voix, comme une évidence que tout le monde était censé comprendre. Le jour baissait, l'air changeait et soudain il fallait finir ce qu'on avait commencé.
 
 ## Pour aller plus loin
 

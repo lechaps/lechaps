@@ -1,8 +1,12 @@
 # Chesseresse
 
-La **sécheresse**, c'était le surnom donné, avec une ironie grosse comme une barrique, à un homme habité par une vieille soif joyeuse, un de ceux dont le gosier réclame du vin comme les fleurs réclament la pluie. Son verre restait rarement vide plus de deux minutes : il acceptait un canon, puis un second, puis celui qu'on sert « pour la route », alors que personne ne sait encore par quel chemin partir. On l'appelait la sécheresse, mais on l'avait jamais vu manquer d'arrosage. C'était même un territoire où la pluie tombait souvent rouge et en bouteille.
+La **chesseresse**, c'est la sécheresse, surnom donné, avec une ironie grosse comme une barrique, à un homme habité par une vieille soif joyeuse, un de ceux dont le gosier réclame du vin comme les fleurs réclament la pluie. Son verre connaît bien quelques périodes d'étiage, généralement entre le moment où il le repose et celui où le voisin s'aperçoit du malheur. Il accepte un canon, puis un second, puis celui qu'on sert « pour la route », alors que les difficultés commencent précisément à la retrouver.
 
-**Sécheresse** qui devient **chesseresse** (et les chaussettes de l'archiduchesse sont-elles sèches, archi-sèches ?), une faute de prononciation, avec les sons qui échangent leurs places comme deux habitués du comptoir pour se rapprocher du pichet. Le mot arrivait un peu de travers, mais il trouvait son homme sans hésiter. Cette chesseresse-là était plus familière, et plus tendre aussi : on entendait déjà le verre posé sur le zinc, le rire étouffé du voisin et la bouteille qu'on débouche parce qu'enfin, on va tout de même pas laisser les gens souffrir du climat.
+On l'appelle la sécheresse, mais personne ne le voit jamais manquer d'arrosage. C'est même un territoire privilégié où la pluie tombe rouge et en bouteille.
+
+Reste à savoir comment sécheresse devient **chesseresse**. Les linguistes appellent ça une métathèse, permutation de sons au sein d'un même mot. Les sons, eux, font comme deux habitués du comptoir : ils changent de place pour se rapprocher du pichet. Quant aux chaussettes de l'archiduchesse, elles sont vraisemblablement les seules à rester sèches dans cette histoire.
+
+Le mot arrive un peu de travers, mais il trouve son homme sans hésiter. Il y a dans cette **chesseresse** une familiarité presque tendre. On entend déjà le verre posé sur le zinc, le rire étouffé du voisin et la bouteille qu'on débouche parce qu'enfin, on va tout de même pas laisser les gens souffrir du climat.
 
 ## Exemple
 

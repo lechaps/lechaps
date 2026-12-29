@@ -1,8 +1,8 @@
 # Bachole ou bacholle
 
-La bachole, à l'origine, c'est l'auge à cochon : un récipient trapu, solide, toujours un peu gras sur les bords, qui sent le son mouillé, la soupe de légumes refroidie et le cochon lui-même, qui n'a jamais fait mystère de ses opinions sur la propreté.
+La **bachole**, à l'origine, c'est l'auge à cochon. Un récipient trapu, solide, toujours un peu gras sur les bords, qui sent le son mouillé, la soupe de légumes refroidie et le cochon lui-même, qui n'a jamais fait mystère de ses opinions sur la propreté.
 
-Puis, comme il arrive aux mots qui traînent dans les cours de ferme, elle est passée de l'étable au comptoir. Le raisonnement était sain : dans les deux cas, on la remplit, on y plonge le nez et on ne la quitte que vidée. Elle désigne désormais le verre qu'on vous tend. Pas le cristal des réceptions huppées : le canon honnête, celui qu'on remplit « juste pour goûter » et qui vous fait soudain parler de votre jeunesse avec des trémolos de sous-préfet à la retraite.
+Puis, comme il arrive aux mots qui traînent dans les cours de ferme, elle est passée de l'étable au comptoir. Le raisonnement était sain : dans les deux cas, on la remplit, on y plonge le nez et on ne la quitte que vidée. Elle désigne désormais le verre qu'on vous tend. Pas le cristal des réceptions huppées, le canon honnête, celui qu'on remplit « juste pour goûter » et qui vous fait évoquer votre jeunesse avec cette liberté qu'autorise la disparition progressive des témoins.
 
 C'est un mot qui a du ventre et des manières franchement porcine (dit avec tendresse, les cochons ayant souvent meilleure compagnie que bien des convives). Une bachole, ça ne se vide jamais seul, ni tristement.
 
@@ -29,7 +29,7 @@ C'est un mot qui a du ventre et des manières franchement porcine (dit avec tend
 
 Je revois encore le cantonnier, le sourire toujours prêt. Un homme d'une gentillesse rare, boute-en-train apprécié de tous, qui avait le rire facile, la plaisanterie jamais méchante et son clairon pour ajouter, quand l'envie lui en prenait, un peu de musique à la bonne humeur générale. Il appelait toujours son verre « sa bacholle », même lorsqu'il buvait dans un simple gobelet à moutarde. Mon grand-père, lui, disait « bachasse ».
 
-Deux mots pour un même usage, et voilà toute la diversité des parlers bourbonnais qui tient dans un verre ! D'un village à l'autre, les mots changent ; le plaisir de trinquer, lui, restait le même.
+Deux mots pour un même usage, et voilà toute la diversité des parlers bourbonnais qui tient dans un verre ! D'un village à l'autre, les mots changent ; le plaisir de trinquer, lui, reste le même.
 
 ## Pour aller plus loin
 

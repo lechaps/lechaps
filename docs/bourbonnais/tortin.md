@@ -1,6 +1,8 @@
 # Tortin
 
-Un **tortin**, c'est un retors, un malin, un têtu qui ne prend jamais le chemin droit quand il peut passer par la grange, contourner le puits et revenir par la cuisine avec l'air de n'avoir rien manigancé. Il comprend très bien, contrairement à ce qu'il laisse croire ; seulement, il comprend à sa manière, de biais, avec cette ruse tranquille qui se cache derrière un sourire d'innocent et vous fait douter jusqu'à votre propre date de naissance. Pas forcément méchant, non, mais tortueux comme une racine sous un vieux mur, et tout aussi difficile à déloger.
+Un **tortin**, c'est un malin, un retors, un entêté qui ne prend jamais le chemin droit quand il peut passer par la grange, contourner le puits et revenir par la cuisine avec l'air de n'avoir rien manigancé. Il comprend très bien, contrairement à ce qu'il laisse croire. Seulement, il comprend à sa manière, de biais, avec cette ruse tranquille qui se cache derrière un sourire d'innocent. Pas forcément méchant, non. Simplement tortueux comme une racine sous un vieux mur, et tout aussi difficile à déloger.
+
+On reconnaît le véritable **tortin** à ce qu'après une heure de discussion, on repart satisfait d'avoir obtenu exactement ce qu'il voulait.
 
 ## Exemple
 

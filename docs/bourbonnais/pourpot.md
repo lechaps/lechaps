@@ -1,6 +1,8 @@
 # Pourpot
 
-Le **pourpot**, c'est le pieu planté sur le char de foin, cette grande perche solide à laquelle on s'accroche quand la charge monte haut, que l'échelle s'en va et que le sol paraît soudain beaucoup plus loin qu'au départ. Il aide à retenir le foin, à donner de la tenue au chargement et, accessoirement, à sauver les os de celui qui se retrouve perché là-haut comme un roi de paille sans royaume ni garde-fou. Un pourpot, ça ne parle pas, ça ne bouge pas, mais au moment où le char branle dans une ornière, on lui découvre toutes les qualités d'un ami fidèle.
+Le **pourpot**, c'est le pieu planté sur le char de foin, cette grande perche solide à laquelle on s'accroche quand la charge monte haut, que l'échelle s'en va et que le sol paraît soudain beaucoup plus loin qu'au départ. Il aide à retenir le foin, à donner de la tenue au chargement et, accessoirement, à sauver les os de celui qui trône là-haut avec la majesté d'un monarque dont le royaume menace de foutre le camp au premier virage.
+
+Il suffit que le char prenne une ornière pour que l'homme, pourtant peu démonstratif de nature, embrasse un morceau de bois avec une ferveur que son épouse ne lui connaît plus depuis longtemps.
 
 ## Exemple
 

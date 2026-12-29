@@ -1,8 +1,8 @@
 # Grand poste
 
-Le **grand poste**, c'est le téléviseur, par opposition au **petit poste**, qui désigne la radio. Le premier montre le monde en reconstruction, en noir et blanc, dans un meuble lourd comme une armoire normande ; plus récemment, il montre notre monde parfait, en couleur, dans une planche aussi épaisse que la subtilité des publicités. Le **petit poste**, lui, se contente de raconter notre époque, ce qui laisse encore à l'imagination l'occasion de faire un peu de gymnastique.
+Le **grand poste**, c'est le téléviseur, par opposition au petit poste, qui désigne la radio. À ses débuts, le **grand poste** montre un monde en reconstruction, en noir et blanc, dans un meuble lourd comme une armoire normande. Il possède quarante centimètres de profondeur et seulement deux chaînes. Aujourd'hui, on dispose de plusieurs centaines de chaînes. La profondeur, elle, se mesure en millimètres. Le petit poste, lui, fournit les voix, les bruits, les silences et laisse à chacun le soin de fabriquer les images. Il arrive d'ailleurs qu'elles soient excellentes.
 
-On regarde le grand poste en famille, assis bien en face, avec le sérieux recueilli d'un conseil des ministres. Il y a toujours quelqu'un, généralement le même, chargé de se lever pour changer de chaîne. C'est une fonction modeste, mais qui exige du dévouement. Aujourd'hui, plus personne ne se lève : on cherche la télécommande dans le canapé. Le progrès consiste parfois à remplacer quelques pas par plusieurs minutes d'énervement.
+On regarde le **grand poste** en famille, assis bien en face, avec le sérieux recueilli d'un conseil des ministres. On désigne généralement le plus jeune pour changer de chaîne. Il se lève, traverse la pièce, appuie sur le bouton, revient s'asseoir et entend cette phrase qui prépare admirablement l'enfance aux grandes injustices de l'existence. « Remets donc où c'était. » On invente finalement la télécommande pour éviter à l'homme de parcourir trois mètres. Depuis, il retourne deux fauteuils, soulève quatre coussins et déplace le canapé pour retrouver cette saloperie.
 
 ## Exemple
 
@@ -16,4 +16,4 @@ Téléviseur, télévision, télé, poste de télévision
 
 ## Souvenir
 
-Je me souviens du grand poste installé dans un coin de la salle, posé sur ses pieds vernis comme un meuble qu'on aurait également chargé de raconter les nouvelles. Il fallait parfois taper doucement sur les touches pour remettre l'image d'aplomb, geste technique transmis sans diplôme mais avec beaucoup d'assurance. Mon grand-père s'asseyait toujours à la même place, tandis que le petit poste restait sur le buffet pour les informations du matin. Le grand poste montrait le monde ; le petit poste, lui, continuait de le faire entrer dans la cuisine.
+Je me souviens du grand poste installé dans un coin de la salle, posé sur ses pieds vernis, avec l'allure d'un meuble à part entière. Il fallait parfois lui donner quelques petites tapes pour remettre l'image d'aplomb, un geste technique transmis sans diplôme mais avec beaucoup d'assurance. Mon grand-père s'asseyait toujours à la même place, tandis que le petit poste restait sur le buffet pour les informations du matin. Le grand poste montrait le monde ; le petit poste, lui, continuait de le faire entrer dans la cuisine.

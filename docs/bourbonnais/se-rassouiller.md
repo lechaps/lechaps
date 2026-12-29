@@ -1,6 +1,8 @@
 # Se rassouiller
 
-**Se rassouiller**, c'est se faire tremper par la pluie, recevoir une de ces saucées qui traversent la veste, la chemise, la piau et jusqu'aux opinions les mieux arrêtées sur la météo. On part sous trois gouttes en disant que ça ne durera pas ; on revient dix minutes plus tard ruisselant comme une gargouille, les cheveux plaqués, les souliers pleins et le pantalon collé aux moltons avec une familiarité franchement déplacée. Le mot ne désigne pas une humidité de demoiselle : quand on s'est rassouillé, on n'a plus un fil de sec et l'on pourrait presque s'essorer au-dessus de l'évier.
+**Se rassouiller**, c'est se faire tremper par la pluie, recevoir une de ces *saucées* qui traversent la veste, la chemise, la *piau* et jusqu'aux opinions les mieux arrêtées sur la météo. On part sous trois gouttes en disant que ça ne durera pas. On revient dix minutes plus tard ruisselant comme une gargouille, les cheveux plaqués, les souliers pleins et le pantalon collé aux *moltons* avec une familiarité franchement déplacée.
+
+L'accueil familial est généralement à la hauteur du désastre. « Reste donc dehors, tu vas tout mouiller ! » Ce qui, précisément, est déjà fait.
 
 ## Exemple
 

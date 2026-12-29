@@ -1,6 +1,8 @@
 # Moi-moi
 
-**Moi-moi**, c'était le surnom donné à quelqu'un de si passionné par sa propre personne qu'il commençait ses phrases par **moi**, les poursuivait avec **moi** et les concluait, par souci de cohérence, avec encore un peu de **moi**. Dans les villages, on ne s'embarrasse pas de longues analyses psychologiques : on observe, on attend, puis on vous baptise en deux syllabes, et l'affaire est classée jusqu'au Jugement dernier. C'était cruel, sans doute, mais d'une précision chirurgicale : le caractère entier tenait dans le surnom, l'emballage, la ficelle et le nœud compris.
+Moi-moi, c'est le surnom qu'on donne à quelqu'un de si passionné par sa propre personne qu'il commence ses phrases par moi, les poursuit avec moi et les conclut, par souci de cohérence, avec encore un peu de moi. Dans les villages, on ne s'embarrasse guère de longues analyses psychologiques. On observe, on écoute, on laisse au patient quelques années pour confirmer le diagnostic, puis on le baptise. Le curé vous donne un prénom à la naissance. Les voisins se réservent le droit de le modifier ultérieurement, à la lumière de votre comportement.
+
+C'est parfois cruel, mais d'une remarquable précision. Tout le bonhomme tient dans deux syllabes, l'emballage, la ficelle et le nœud compris. Le plus extraordinaire, c'est qu'en son absence on continue de parler de lui. Le bougre finit donc par obtenir exactement ce qu'il souhaite.
 
 ## Exemple
 

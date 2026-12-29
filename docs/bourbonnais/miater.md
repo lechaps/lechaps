@@ -1,6 +1,8 @@
 # Miater
 
-**Miater**, c'est mâcher longtemps, sans se décider à avaler, comme si chaque bouchée devait obtenir le laissez-passer A38 avant le grand voyage vers le garganat. On tourne le morceau dans la bouche, on l'use, on le fatigue, on le réduit à l'état de souvenir alimentaire, mais rien ne descend. Les enfants miatent ce qu'ils n'aiment pas ; les anciens, parfois, ce que leurs dents ne veulent plus négocier.
+**Miater**, c'est mâcher longtemps, sans se décider à avaler, comme si chaque bouchée devait obtenir le laissez-passer A38 avant d'être admise dans le garganat. On tourne le morceau dans la bouche, on l'use, on le fatigue, on le réduit à l'état de souvenir alimentaire, mais rien ne descend. Les enfants miatent ce qu'ils n'aiment pas. Les anciens, parfois, ce qu'ils aiment encore mais dont leurs dents ne partagent plus l'enthousiasme.
+
+« Avale donc, tu vas finir par t'étouffer ! » Il faut reconnaître à certaines recommandations une logique qui échappe encore à la médecine.
 
 ## Exemple
 

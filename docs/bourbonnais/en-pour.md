@@ -1,6 +1,8 @@
 # En pour
 
-**En pour**, c'est en échange, en retour, la récompense promise après le service rendu. L'expression ne parle pas de salaire, de facture ni de contrat timbré par la sous-préfecture : elle appartient aux coups de main, aux paniers portés, aux fagots rentrés, aux commissions faites sans trop traîner les pieds. On aide d'abord, et l'on reçoit **en pour** : une pièce, des étrennes, une pomme, parfois seulement un merci bien appuyé, car la générosité des adultes connaissait elle aussi des années de sécheresse.
+**En pour**, c'est en échange, en retour, la petite récompense qui accompagne parfois un service rendu et qui le précède généralement dans l'esprit de celui qui le rend. L'expression appartient aux coups de main, aux paniers portés, aux fagots rentrés, aux commissions faites sans trop traîner les pieds. Une économie familiale longtemps pratiquée sans bulletin de salaire ni convention collective, avec, du côté de l'employeur, une remarquable liberté d'appréciation.
+
+Le travail terminé, le gamin demeure à portée de monnaie, les mains dans le dos, occupé à ne rien réclamer avec une insistance admirable. On surveille discrètement la main qui descend dans la poche. Il arrive qu'elle en ressorte un mouchoir. Les premières déconvenues de l'existence financière. On reçoit **en pour** une pièce, une pomme, quelques bonbons, parfois seulement un merci bien appuyé, car la générosité des adultes connaît, elle aussi, des années de sécheresse. « Un merci, ça coûte rien », disent volontiers les grandes personnes. Les enfants le savent bien. C'est précisément ce qu'ils lui reprochent.
 
 ## Exemple
 

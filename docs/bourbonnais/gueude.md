@@ -1,6 +1,8 @@
 # Gueude
 
-Être **gueude**, c'est être plein, repu, rassasié jusqu'au dernier bouton du pantalon, quand le ventre annonce qu'il ne recevra plus rien, pas même une bouchée « pour finir le plat ». Ce n'est pas avoir simplement bien mangé : c'est avoir atteint cette plénitude solide des repas de famille, après la soupe, le paté, la viande, le poisson, le fromage, le dessert et le café accompagné d'une douceur qu'on accepte uniquement par politesse (pieux mensonge). Quand on est gueude, on ne quitte pas la table : on s'en décolle avec précaution, en espérant que la digestion saura retrouver seule le chemin de la maison.
+Être **gueude**, c'est être plein, repu, rassasié au point que la seule perspective d'avaler un petit pois vous oblige à réfléchir à l'endroit où vous allez bien pouvoir le mettre. Ce n'est pas simplement avoir bien mangé. C'est atteindre cette plénitude solide des repas de famille, après la soupe, le pâté, le poisson, la viande, le fromage, le dessert et ce dernier morceau de gâteau qu'on accepte uniquement par politesse. Il existe dans certaines familles des hommes d'une courtoisie absolument dévastatrice.
+
+Quand on est **gueude**, on recule sa chaise, on pose les deux mains sur son ventre et, après avoir obstinément refusé trois fois de se resservir et consenti quatre fois à le faire, on reproche à ses hôtes de pousser à la consommation.
 
 ## Exemple
 

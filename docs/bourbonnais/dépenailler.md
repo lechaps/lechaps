@@ -1,12 +1,16 @@
 # Dépenailler
 
-**Dépenailler**, c'est mettre les vêtements en désordre, en lambeaux, en déroute complète, comme si la chemise, le pantalon et la veste avaient tenu conseil dans le dos de leur propriétaire avant de décider la mutinerie générale. On n'est pas seulement mal habillé ; on est sorti de l'armoire comme d'une haie, avec du tissu qui pend, du col qui bâille, du genou qui prend l'air et cette allure de naufragé domestique ayant combattu trois ronces, deux chiens et une porte de grange mal lunée. Le mot a du chiffon, de la fatigue et du vent dans les coutures : il ne condamne pas forcément l'homme, mais il constate que sa mise, elle, a perdu la guerre.
+**Dépenailler**, c'est mettre les vêtements en désordre, en déroute complète, comme si la chemise, le pantalon et la veste tenaient conseil dans le dos de leur propriétaire avant de décréter la mutinerie générale. Le col bâille, les chaussettes s'affaissent et le pantalon ne tient plus ses positions qu'avec le concours incertain d'une paire de bretelles.
+
+Il existe des prédispositions naturelles. Certains hommes traversent une haie sans perdre un bouton. D'autres se dépenaillent en descendant de voiture. Donnez à l'un de ces derniers un costume neuf, une chemise fraîchement repassée, une cravate convenablement nouée et dix minutes de solitude. Vous retrouvez un naufragé.
+
+À bien y regarder, la seule période de sa vie où ce bonhomme porte un costume parfaitement ajusté, c'est chez le tailleur, pendant qu'un autre homme le tient par les épaules.
 
 ## Exemple
 
-*R'garde-moi comme t'es dép'naillé, on dirait qu't'as dormi dans l'bûcher !*
+*R'garde-moi comme t'es dép'naillé, on dirait qu't'as dormi dans le tas de foin !*
 
-> « Considérez donc l'état préoccupant de votre tenue : elle semble avoir traversé une nuit entière au milieu du bois, des échardes et d'une certaine hostilité textile. »
+> « Contemplez donc le pitoyable état de votre mise ! À en juger par le délabrement de votre accoutrement, tout porte à croire que vous avez élu domicile, pour la nuit, au sein d'un amoncellement de fourrage, au mépris des plus élémentaires convenances vestimentaires. »
 
 ## On dit aussi
 

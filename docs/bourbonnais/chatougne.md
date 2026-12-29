@@ -1,6 +1,10 @@
 # Chatougne
 
-La **chatougne**, c'est surtout ce qu'on invoque quand on n'y voit strictement rien. *« J'y vois pas plus clair qu'une chatougne»*, voilà le vrai territoire du mot : la cuisine mal éclairée à six heures du matin, la cave humide, ou les lunettes qu'on cherche alors qu'on les a sur le nez depuis vingt minutes. Ce qui, avec l'âge, devient un sport régional plus pratiqué que la pétanque. L'expression possède ce coté merveilleusement inutile et précis à la fois, un peu comme le dahu. Personne ne sait vraiment à quoi ressemble cette pauvre bête, mais tout le monde comprend immédiatement le degré de brouillard dans lequel vous naviguez. Et puis le mot lui-même… **chatougne**… on dirait un animal fabriqué avec de la vase, du silence et un vieux juron de pêcheur.
+La **chatougne** est une pauvre bête dont on ignore à peu près tout, sauf qu'elle n'y voit que dalle. Encore cette information nous vient-elle essentiellement de gens qui, de leur propre aveu, n'y voient pas davantage. « J'y vois pas plus clair qu'une **chatougne** ! » Voilà le véritable territoire de l'animal. La cave humide, le poulailler à la nuit tombée, la cuisine à six heures du matin, quand on reconnaît les meubles davantage avec les tibias qu'avec les yeux.
+
+La **chatougne** semble appartenir à cette faune mystérieuse que le parler populaire entretient à peu de frais dans les recoins de la langue française. Le dahu, au moins, bénéficie d'une description anatomique, de quelques illustrations et de générations d'imbéciles lancés à sa poursuite. La **chatougne**, elle, manque cruellement de documentation. On lui reproche de n'y voir goutte. Encore faudrait-il savoir si elle ne nous voit réellement pas ou si, nous ayant vus, elle préfère en rester là.
+
+Et puis le mot lui-même… **chatougne**… On dirait un animal fabriqué avec de la vase, du silence et un vieux juron de pêcheur.
 
 ## Exemple
 

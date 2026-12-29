@@ -1,6 +1,12 @@
 # Coche
 
-La **coche**, c'est la truie, la vraie, la mère à groin, la matrone de la soue, celle qui gouverne ses gorets avec une autorité de cantinière napoléonienne. Dans les fermes, le mot pouvait même finir par désigner le cochon tout court, sans lui demander ses papiers, parce qu'à force de vivre avec les bêtes, on ne faisait pas toujours passer l'état civil avant la gamelle. Et puis il y a l'autre usage, plus laid, plus coupant, celui qu'on lançait pour parler d'une femme qu'on voulait rabaisser : mot de moquerie vulgaire, pas très charitable, avec de la boue dans les sabots et pas mal de méchanceté dans la langue. La coche, donc, c'est à la fois le cochon de famille et l'injure qu'il faut regarder de travers, parce que les mots aussi ont parfois le groin mal élevé.
+**La coche**, c'est la truie, la vraie, la mère à groin, la matrone de la soue, celle qui gouverne ses gorets avec l'autorité d'une cantinière napoléonienne. Elle s'allonge dans la paille, soupire, présente le flanc et laisse une douzaine de petits ventres roses se disputer ses mamelles avec une férocité qui laisse assez peu d'espoir quant à l'avenir de la fraternité universelle.
+
+Dans certaines fermes, **le coche** désigne également le cochon tout court, mâle ou femelle, l'état civil passant généralement après la gamelle.
+
+Il arrive enfin que le mot quitte la soue pour entrer dans le vocabulaire galant de quelques imbéciles qui s'en servent pour injurier les femmes.
+
+Il suffit parfois d'un mot pour que le groin change de propriétaire.
 
 ## Exemple
 

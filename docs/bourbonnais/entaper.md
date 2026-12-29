@@ -1,6 +1,8 @@
 # Entaper
 
-**Entaper**, c'est mettre en sol, enfouir la graine, le pois, le plant ou la pomme de terre sous juste ce qu'il faut de terre pour que la nature puisse travailler tranquille, sans qu'on vienne lui demander un rapport chaque matin. Mais attention : entaper n'est pas enterrer jusqu'au jugement dernier. Il faut couvrir sans étouffer, protéger sans ensevelir, car une graine mise trop profond peut passer toute la saison à chercher la sortie comme un paroissien enfermé dans la sacristie.
+**Entaper**, c'est mettre en terre la graine, le pois, le plant ou la pomme de terre germée dont les ambitions commencent à dépasser les limites du cageot. On ouvre un petit sillon, on dépose, on recouvre, on ramène du bout des doigts juste ce qu'il faut de terre. Le fameux « juste ce qu'il faut », unité de mesure paysanne d'une précision remarquable, à condition de savoir déjà combien ça fait.
+
+Car **entaper**, ce n'est pas enterrer jusqu'au Jugement dernier. Il faut couvrir sans étouffer, protéger sans ensevelir, laisser au haricot une chance raisonnable de revoir le ciel. Ensuite, on laisse la nature travailler tranquille, sans venir lui demander un rapport chaque matin. Le jardinier possède sur le curé cet avantage considérable qu'en matière de résurrection, il obtient régulièrement des résultats dans l'année.
 
 ## Exemple
 

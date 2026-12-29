@@ -1,6 +1,10 @@
 # Fafiot
 
-Être **fafiot**, c'est avoir la tête un peu de travers, les idées parties courir sans prévenir et le bon sens resté derrière la porte avec ses sabots. Le fafiot n'est pas toujours fou à enfermer, non ; il est plutôt cinglé, extravagant, capable d'une décision si imprévisible que les autres se regardent en silence, histoire de vérifier qu'ils ont bien entendu la même sottise. Le mot peut piquer, mais il se dit souvent avec un rire, une inquiétude légère et cette tendresse méfiante qu'on réserve aux gens dont la cervelle possède ses propres chemins vicinaux.
+Être **fafiot**, c'est avoir la tête un peu de travers, les idées parties courir sans prévenir et le bon sens resté derrière la porte avec ses sabots. Un peu cinglé, volontiers fantasque, parfois franchement extravagant.
+
+Le **fafiot** dispose généralement de toutes ses facultés mentales, avec cette circonstance aggravante qu'il s'en sert beaucoup. Il lui arrive de trouver, en moins de cinq minutes, une solution extraordinairement compliquée à un problème qui n'existe pas encore.
+
+« Mais t'es donc **fafiot** ! » Le mot peut piquer, bien sûr, mais on le prononce souvent avec cette tendresse méfiante qu'on réserve aux gens dont la cervelle possède ses propres chemins vicinaux. On accepte volontiers de faire un bout de route avec eux. On évite simplement de leur laisser le volant.
 
 ## Exemple
 

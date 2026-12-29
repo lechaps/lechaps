@@ -1,6 +1,8 @@
 # Molton
 
-Le **molton**, c'est le mollet, cette brave pièce de chair coincée entre le genou et la cheville, qu'on ne remarque guère tant qu'elle ne tire pas, ne crampe pas ou ne reçoit pas un coup de pédale destiné à ruiner la promenade. Chez certains, il est fin comme un manche de pelle ; chez d'autres, ferme et rond, avec l'ambition discrète d'une miche bien levée. Les poètes ont consacré des kilomètres d'alexandrins aux yeux, aux lèvres et aux seins. Bien peu au molton. Essayez donc de marcher sans lui : vous verrez si la poésie tient encore debout.
+Le **molton**, c'est le mollet, cette brave pièce de chair coincée entre le genou et la cheville, qui travaille toute la journée dans l'indifférence générale et choisit trois heures du matin pour présenter ses réclamations.
+
+Chez certains, il hésite encore à se distinguer du tibia. Chez d'autres, il est ferme et rond, avec l'ambition discrète d'une miche bien levée. Les poètes consacrent des kilomètres d'alexandrins aux yeux, aux lèvres et aux seins. Bien peu au molton. Essayez donc de marcher sans lui. Vous verrez si la poésie tient encore debout.
 
 ## Exemple
 

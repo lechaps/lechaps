@@ -1,10 +1,12 @@
 # Troufignon
 
-Le **troufignon**, au sens premier, c'est le derrière, le trou du cul, pour cesser de tourner autour du pot qui, en l'occurrence, n'est déjà pas d'une grande noblesse. Mais lancé à la figure de quelqu'un, le mot devient un jugement complet : imbécile, maladroit, obstiné dans la sottise, avec ce talent particulier qui consiste à recevoir une consigne simple et à en faire une catastrophe cantonale. C'est vulgaire, brutal, parfaitement déloyal, mais d'une efficacité que bien des discours ministériels pourraient lui envier.
+Le **troufignon**, au sens premier, c'est le derrière, le trou du cul, pour cesser de tourner autour du pot et s'intéresser enfin à celui qui s'y assied. Par un de ces raccourcis anatomiques dont la langue populaire a le secret, le **troufignon** finit par désigner l'ensemble du propriétaire. Un imbécile, un maladroit, un obstiné dans la sottise, avec ce talent particulier qui consiste à recevoir une consigne simple et à en faire une catastrophe cantonale.
+
+L'injustice de la comparaison mérite toutefois d'être soulignée. Le trou du cul, lui, remplit généralement sa fonction.
 
 ## Exemple
 
-*Quel troufignon, celui-là ! Il a pas compris la consigne.*
+*Quel troufignon, celui-là ! Il a pas compris ce que j'ai dis.*
 
 > « Quel individu prodigieusement démuni du côté de l'entendement ! Malgré la limpidité presque évangélique des instructions qui lui furent données, il paraît résolu à n'en saisir ni le sens, ni l'esprit, ni même l'existence. »
 

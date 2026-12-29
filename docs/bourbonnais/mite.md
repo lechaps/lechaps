@@ -1,6 +1,10 @@
 # Mite
 
-Une **mite**, ce n'est pas la bestiole perfide qui fait des jours de dentelle dans les chandails ; c'est une mitaine, un gant qui ne s'embarasse pas des doigts, tricoté, souvent épais, parfois un peu raide, qu'on enfilait pour aller dehors quand le froid pinçait comme un crabe à marée basse. La laine grattait, les mailles se détendaient, le pouce n'arrivait jamais tout à fait au bon endroit, mais on avait les mains au chaud, ou du moins assez pour tenir le guidon, porter le seau et prétendre qu'il ne faisait pas si froid.
+Une **mite**, ce n'est pas forcément cette petite dentellière clandestine qui travaille dans les armoires aux dépens des chandails. C'est aussi une mitaine, un gros gant de laine épaisse dans lequel on enfouit la main tout entière, jusqu'au dernier bout d'ongle.
+
+On enfile ses mites les matins de janvier, quand le givre épaissit les fils de fer, que la cour craque sous les sabots et que la poignée de la porte vous annonce personnellement la température extérieure. La laine gratte, les mailles se détendent, le pouce n'arrive jamais tout à fait au bon endroit, mais on a les mains suffisamment chaudes pour tenir le guidon, porter le seau et prétendre qu'il ne fait pas si froid.
+
+Quant aux deux mites, elles finissent généralement par se rencontrer au fond d'un tiroir. L'une y passe l'été. L'autre aussi, mais en pension complète.
 
 ## Exemple
 

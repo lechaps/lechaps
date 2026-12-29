@@ -1,6 +1,6 @@
 # Treue
 
-La **treue**, c'est la truie, la grosse mère de la porcherie, lourde, grognante, couchée dans la paille avec ses petits serrés contre elle comme des pièces de monnaie dans une bourse de cuir. À la ferme, on la connaissait par son caractère, son appétit et ses maternités ; elle donnait les porcelets, puis, un jour, le lard, les saucisses et ces repas d'hiver où rien ne se perdait : sauf peut-être la mesure, mais c'était déjà une autre tradition.
+La **treue**, c'est la truie, une grosse nature pourvue d'une horloge intérieure d'une précision remarquable. À l'heure de la soupe, elle émet quelques grognements de courtoisie, puis, faute de réponse, élargit progressivement son auditoire aux fermes environnantes. À l'entendre, on la prive de nourriture depuis la Pentecôte. Elle a pourtant le ventre si près du sol qu'il lui reste à peine la place de passer les pattes dessous.
 
 ## Exemple
 

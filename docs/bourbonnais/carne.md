@@ -1,8 +1,12 @@
 # Carne
 
-Une **carne**, c'est quelqu'un qui semble avoir été élevé au vinaigre et aux contrariétés. Une personne dure, pénible, toujours prête à grincer des dents avant même d'avoir ouvert la bouche. Ça critique, ça soupire, ça trouve le moyen de se fâcher contre la météo, les voisins, les enfants et probablement le Bon Dieu lui-même s'il pleut un dimanche. Le mot sert souvent pour désigner ces vieux caractères impossibles qui transforme la moindre conversation en exercice de survie morale. Mais attention : derrière l'insulte, il y a parfois une étrange forme d'admiration. Parce qu'une vraie carne, ça traverse la vie sans plier devant personne. Épouvantable, certes. Mais solide.
+Une **carne**, c'est quelqu'un qu'on a élevé au vinaigre et aux contrariétés. Quelqu'un qui, devant une bonne nouvelle, commence par chercher à qui elle va déplaire. Le mot a gardé un peu de ses fréquentations bouchères. La carne, c'est aussi cette vieille viande qu'on peut faire bouillir tout un dimanche sans obtenir d'elle la moindre concession.
 
-Le mot sent d'ailleurs encore un peu l'animal fatigué, la vieille viande coriace qu'il faut laisser cuire trois jours pour espérer l'attendrir un peu. Une image rude, mais la ruralité n'a jamais pratiqué la dentelle lexicale.
+Apportez-lui un panier de cerises, elle vous expliquera que celles de l'année dernière étaient tout de même meilleures. L'année dernière, elle les avait trouvées acides. Elle a cette faculté remarquable de vous gâcher le plaisir que vous avez eu à lui faire plaisir.
+
+Avec une carne, demander des nouvelles de sa santé constitue déjà une imprudence. Quant à lui donner tort, mieux vaut disposer d'un après-midi entier et d'une assez bonne connaissance des événements familiaux survenus depuis la Libération.
+
+Et pourtant, qu'un voisin s'avise de déplacer une borne, qu'un marchand de bestiaux tente de vous rouler de quelques kilos ou qu'il faille aller réclamer au maire la réfection du chemin, on est sacrément content de l'avoir dans son camp. Ce qu'on appelait jusque-là un caractère de cochon devient, par la grâce des intérêts communs, une admirable fermeté de caractère.
 
 ## Exemple  
 

@@ -1,6 +1,8 @@
 # Jasse
 
-La **jasse**, c'est la pie, cette grande bavarde noire et blanche qui traverse les champs avec sa longue queue en gouvernail et son œil toujours occupé aux affaires des autres. Elle sautille dans les écoins, inspecte les sillons, jacasse du haut d'un arbre comme si elle venait d'apprendre une nouvelle assez considérable pour réveiller tout le canton. Le mot lui va bien : il est bref, vif, un peu criard, avec déjà dans la syllabe le claquement sec de l'oiseau qui commente le monde sans qu'on lui ait demandé son avis.
+La **jasse**, c'est la pie, cette grande bavarde noire et blanche qui traverse les champs avec sa longue queue en gouvernail et son œil toujours occupé aux affaires des autres. Elle sautille dans les *écoins*, inspecte les sillons, s'arrête, incline la tête et repart, manifestement en possession d'un renseignement qu'elle brûle de communiquer à l'ensemble du canton.
+
+Du haut d'un peuplier, elle annonce le passage d'un chat, l'arrivée du facteur ou le déplacement suspect d'une feuille morte, sans établir entre ces événements la moindre hiérarchie dans l'information. Le mot lui va bien. Une seule syllabe, sèche, nerveuse, qui contient déjà tout ce qu'il faut de bec pour se mêler des affaires du monde.
 
 ## Exemple
 

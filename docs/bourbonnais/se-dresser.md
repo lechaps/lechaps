@@ -1,6 +1,10 @@
 # Se dresser
 
-**Se dresser**, où plutot se **dersser** comme le veut la règle « *er* inverser» du bourbonnais, c'est prendre de grands airs, redresser le menton, bomber le torse et regarder le voisinage depuis une hauteur que la naissance, la fortune ou la simple réalité ne justifient pas toujours. Le geste est d'abord physique : on se tient plus droit, on se rengorge, on gagne soudain trois centimètres d'importance. Mais l'orgueil suit aussitôt, installé sur les épaules comme un coq sur son tas de fumier. Il suffit parfois d'une carriole neuve, d'un échelon de plus ou d'un veston du dimanche pour que l'homme se dresse au-dessus du commun ; la vanité, cette plante robuste, pousse avec fort peu d'engrais.
+**Se dresser**, où plutot se **dersser**, le *r* profitant lui aussi de l'occasion pour changer de rang, c'est prendre de grands airs, bomber le torse et regarder le voisinage depuis une hauteur que la naissance, la fortune ou la simple réalité ne justifient pas toujours.
+
+Le geste est d'abord physique. Le menton s'élève, le regard s'abaisse sur ses contemporains et l'homme gagne soudain trois centimètres d'importance. L'orgueil lui monte aux épaules avec la satisfaction d'un coq qui prend l'altitude de son tas de fumier pour une élévation personnelle.
+
+Il suffit parfois d'une carriole neuve, d'un échelon de plus ou d'un veston du dimanche pour que le bonhomme se dersse au-dessus du commun. La vanité est une plante robuste. Elle s'accommode de tous les terrains et réclame fort peu d'engrais.
 
 ## Exemple
 

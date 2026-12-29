@@ -1,6 +1,8 @@
 # Se pigner
 
-**Se pigner**, c'est se battre, s'empoigner, finir une discussion avec les poings parce que les mots, manifestement, avaient déjà donné tout ce qu'ils pouvaient. On **se pigne** au bal, à la sortie d'un café, derrière une grange ou pour une raison si mince qu'au matin personne ne sait plus très bien laquelle. Ça commence par un regard de travers, ça continue par deux épaules qui se rapprochent, et bientôt l'honneur du canton se retrouve à rouler dans la poussière avec une manche arrachée.
+**Se pigner**, c'est se battre, s'empoigner, poursuivre avec les mains une conversation qui commence à manquer de vocabulaire. On **se pigne** au bal, à la sortie d'un café ou derrière une grange. Une danse refusée, une priorité contestée, une appréciation malheureuse sur les qualités d'un chien de chasse suffisent à compromettre la paix du canton. Ça commence par un regard de travers, ça continue par deux épaules qui se rapprochent, et bientôt l'honneur du pays se retrouve à rouler dans la poussière avec une manche arrachée.
+
+Le plus difficile, une fois que tout le monde s'en mêle, reste de déterminer lesquels se battent et lesquels sont venus les séparer.
 
 ## Exemple
 

@@ -1,6 +1,6 @@
 # Profiter
 
-**Profiter**, c'est grandir, se développer, prendre de la force, de la joue et quelques centimètres de pantalon sans demander l'avis de personne. On le dit surtout des enfants, mais aussi des bêtes, des plantes, de tout ce qui pousse bien et montre que la soupe, l'air du pays et les soins de la maison n'ont pas été gaspillés. Quand on dit qu'un gamin profite, ce n'était pas une affaire d'argent : c'était simplement la vie qui fait son ouvrage, en silence, pendant que les adultes regardent les manches devenir trop courtes.
+Profiter, c'est grandir, se développer, prendre de la force, des joues et quelques centimètres aux dépens du pantalon. On le dit surtout des enfants, mais aussi des bêtes, des plantes, de tout ce qui pousse bien et montre que la soupe, l'air du pays et les soins de la maison ne sont pas gaspillés. « Il profite, ce petit ! » C'est à la fois un bulletin de santé, un compliment adressé à la cuisinière et une mauvaise nouvelle pour le portefeuille des parents.
 
 ## Exemple
 

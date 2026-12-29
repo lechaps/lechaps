@@ -1,6 +1,8 @@
 # Racta
 
-**Racta**, c'est à ras, coupé net, sans branche qui dépasse ni touffe laissée pour la décoration. On taille la haie **racta**, on coupe un arbre **racta**, on fait place nette avec cette fermeté paysanne qui ne s'embarrasse ni de demi-mesure ni de considérations esthétiques : ce qui gênait ne gêne plus, ce qui dépassait ne dépasse plus, et le débat horticole est clos jusqu'au printemps prochain.
+**Racta**, c'est à ras, coupé net, sans branche qui dépasse ni touffe laissée pour la décoration. On taille la haie **racta**, on coupe un arbre **racta**, on fait place nette avec la délicatesse d'un coiffeur militaire auquel on vient d'annoncer l'arrivée de trois régiments.
+
+Ce qui gêne ne gêne plus, ce qui dépasse ne dépasse plus, et le débat horticole est clos jusqu'au printemps prochain. Le jardinier anglais taille pour donner une forme à la végétation. Le Bourbonnais taille pour lui faire comprendre qui commande.
 
 ## Exemple
 

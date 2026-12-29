@@ -1,6 +1,8 @@
 # Jabireux
 
-Le **jabireux**, c'est l'œsophage, le passage entre la gorge et l'estomac, ce couloir intérieur où descendent la soupe, le vin, le pâté et toutes les imprudences consenties à table. On ne le nomme guère quand tout va bien ; il entre dans la conversation lorsqu'on a trop mangé, que le garganat affiche complet et que la dernière bouchée stationne quelque part derrière la cravate, faute d'autorisation pour aller plus bas. Avoir manger jusqu'au jabireux, c'est donc être repu au-delà du raisonnable, rempli jusqu'à la toiture, avec le ventre qui menace de déposer une réclamation.
+Le **jabireux**, c'est l'œsophage, l'indispensable trait d'union entre les ambitions de la bouche et les capacités, souvent surestimées, de l'estomac. On ne le nomme guère quand tout va bien. Il entre dans la conversation lorsque le garganat affiche complet et que le dernier morceau de pâté, introduit dans l'établissement par faveur spéciale, reste debout dans le couloir.
+
+Avoir mangé jusqu'au **jabireux**, c'est être rempli à une hauteur qui rend toute tentative de ramasser sa serviette particulièrement aventureuse. C'est généralement à cet instant que quelqu'un propose un petit verre de gnôle pour faire descendre. Reste à savoir où.
 
 ## Exemple
 

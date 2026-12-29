@@ -18,4 +18,4 @@ C'était le soupir de mon grand-père quand il se laissait tomber dans le siège
 
 Les travaux des champs demandaient une concentration d'horloger suisse dans des bottes pleines de boue : retourner une parcelle difficile, reculer une remorque dans la grange sans arracher la porte du hangar ni tuer le chien, ce qui constituait déjà, en soi, une réussite technique remarquable.  
 
-Et quand l'affaire était faite, le mot revenait. Tout seul. Une manière de relâcher enfin ce qui avait été tenu jusque-là. « A y t'là ! » Pas pour quelqu'un en particulier. Pour lui. Pour le ciel. Pour personne. Puis le tracteur repartait, dans cette odeur d'essence et de graisse tiède dont je me souviens aujourd'hui encore.
+Et quand l'affaire était faite, le mot revenait. Tout seul. Une manière de relâcher enfin ce qui avait été tenu jusque-là. « A y t'là ! » Pas pour quelqu'un en particulier. Pour lui. Pour le ciel. Pour personne. Puis le tracteur repartait dans une explosion de sensations, le bleu de la fumée, le gras du gasoil, le chaud du moteur et ce formidable tremblement qui vous faisait participer jusqu'aux molaires à la mécanisation de l'agriculture.

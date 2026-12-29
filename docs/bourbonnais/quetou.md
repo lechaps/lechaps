@@ -1,6 +1,8 @@
 # Quetou
 
-Être **quetou**, c'est avoir l'air honteux, piteux, défait, comme quelqu'un que la vie vient de gronder devant tout le monde. On peut aussi **faire son quetou** : prendre une mine souffrante, marcher l'épaule basse, soupirer dans les coins et laisser entendre qu'une maladie considérable vous travaille (parfois une vraie grippe, parfois seulement l'envie qu'on vous plaigne et qu'on vous monte le café). Le quetou n'est pas forcément au bord du tombeau ; mais à le regarder, on se demande déjà qui préviendra le curé.
+Être **quetou**, c'est avoir l'air honteux, piteux, défait, comme quelqu'un que la vie vient de gronder devant tout le monde. On peut aussi **faire son quetou**, prendre une mine souffrante, marcher les épaules basses, soupirer dans les coins et laisser entendre qu'une maladie considérable vous travaille. Parfois une vraie grippe, parfois seulement l'envie qu'une main charitable vienne vous tâter le front, vous remonter la couverture et, puisqu'elle est debout, vous apporter le café.
+
+On lui demande où il a mal. Il répond « partout », avec cette imprécision géographique qui arrange considérablement les grandes souffrances.
 
 ## Exemple
 

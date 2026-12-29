@@ -1,6 +1,8 @@
 # Patron(ne)
 
-Le **patron**, c'est celui qui tient l'exploitation agricole, qui décide des travaux, des bêtes, des semis, des dépenses et de tout ce qui, sur une ferme, peut tomber en panne avant le dîner. La **patronne** peut être celle qui dirige elle-même, mais le mot désigne aussi, plus familièrement, la femme ou la compagne du patron, celle dont on sollicite l'avis avec une prudence qui en dit souvent plus long que les titres officiels. Et dans l'usage, soyons honnêtes, c'est surtout **patronne** qu'on entend : parce qu'un homme peut bien se croire chef dehors, il sait généralement à qui demander avant d'inviter du monde le dimanche.
+Le **patron**, c'est celui qui tient l'exploitation agricole, décide des semis, organise les travaux et donne ses ordres à tout le monde, à l'exception du ciel, des vaches et du tracteur, qui conservent une certaine autonomie. La **patronne** peut naturellement diriger elle-même l'exploitation. Le mot désigne aussi, plus familièrement, la femme ou la compagne du patron, celle qui connaît les comptes, les bêtes, les échéances et jusqu'à l'emplacement exact des outils que son homme cherche depuis le matin.
+
+On entend d'ailleurs beaucoup plus souvent « Faut que j'en parle à la patronne » que « Faut que j'en parle au patron ». La langue populaire fournit parfois des renseignements d'une grande précision sur l'organisation des entreprises.
 
 ## Exemple
 

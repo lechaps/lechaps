@@ -1,12 +1,12 @@
 # Faire le peutou ou le pouter
 
-**Faire le peutou** et **faire le pouter**, cela veut dire dans les deux cas que **le visage parle avant la bouche**. On se ferme un peu, on avance les lèvres, on baisse les yeux, on prend cet air chiffonné qui dit qu'on n'est pas bien fier, pas bien content, ou pas bien à son aise. C'est toute une grammaire du museau, sans conjugaison mais avec beaucoup d'expression.
+Le Bourbonnais possède, en marge de la langue parlée, toute une grammaire du museau. **Faire le pouter** et **faire le peutou** en constituent deux chapitres particulièrement expressifs.
 
-**Faire le pouter**, c'est surtout **faire la moue avec la bouche** : les lèvres se poussent en avant, se pincent, protestent en silence. C'est la contrariété visible, l'enfant qui boude, l'adulte qui prétend ne pas bouder mais dont la bouche vient de déposer un recours en cassation.
+**Faire le pouter**, c'est faire la moue, confier à sa lèvre inférieure le soin de manifester son désaccord. C'est l'enfant qui boude, l'adulte qui ne boude absolument pas, qui vous le jure, qui vous assure même que tout va très bien, tandis que sa bouche vient de déposer un recours en cassation.
 
-**Faire le peutou**, c'est aller un peu plus loin : la gêne gagne toute la personne. On devient penaud, honteux, rentré dans ses épaules, avec ce même visage fermé mais accompagné des yeux qui fuient et du corps qui voudrait se faire oublier.
+**Faire le peutou**, c'est être penaud, honteux, embarrassé. La gêne prend des proportions anatomiques plus considérables. Le menton descend, les épaules remontent, les mains deviennent encombrantes et les yeux découvrent soudain un intérêt passionné pour les irrégularités du carrelage.
 
-Autrement dit, **le pouter est dans la moue ; le peutou est dans l'attitude entière**. L'un commence souvent par les lèvres, l'autre finit par avaler le bonhomme tout entier.
+Le gamin fait le pouter quand on lui interdit de jouer au ballon dans la cour. Il fait le peutou quand son père arrive avec le ballon sous un bras et les restes du carreau dans l'autre main. Quand on fait le pouter, on souhaite généralement que tout le monde s'en aperçoive. Quand on fait le peutou, on donnerait beaucoup pour que personne ne regarde.
 
 ## Exemple
 

@@ -1,6 +1,10 @@
 # Esmaillé
 
-**Esmaillé**, c'est semer, confier la graine à la terre avec ce grand geste souple du bras qui semble jeter une bénédiction sur le champ. Mais une bénédiction de blé, de raves ou de luzernes, pas de celles qui réclament une soutane. On avance lentement, la semence au creux du tablier ou dans un sac, en veillant à la répandre juste, ni trop serrée ni trop chichement. Après, il faut attendre : la pluie, le soleil, la levée, et cette humeur mystérieuse de la terre qui ne signe jamais de garantie.
+**Esmaillé**, c'est semer, confier la graine à la terre avec ce grand geste souple du bras qui semble jeter une bénédiction sur le champ. Une bénédiction de blé, de raves ou de luzerne, en manches de chemise, dont on espère, à la différence de beaucoup d'autres, pouvoir remplir la grange.
+
+La main plonge dans le tablier, ressort pleine, accompagne le pas et s'ouvre au bout du bras. Les grains partent en éventail, accrochent un instant la lumière et retombent sur les mottes avec un petit bruit de pluie sèche. Au bout des doigts du semeur se décide déjà la géographie de la prochaine moisson. Une poignée trop généreuse ici, un geste un peu court ailleurs, et le printemps se charge de rendre publiques les insuffisances du bonhomme. Il faut tout de même une certaine confiance dans l'avenir pour commencer par jeter à terre ce qu'on espère retrouver un jour dans son assiette.
+
+Le soir, le semeur rentre avec un tablier vide et laisse derrière lui un champ où l'on ne voit encore rien. C'est une curieuse manière de travailler que d'avoir pour seul témoin de sa journée le printemps prochain.
 
 ## Exemple
 

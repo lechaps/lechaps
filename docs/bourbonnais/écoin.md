@@ -1,6 +1,10 @@
 # Écoin
 
-L'**écoin**, c'est le coin d'un champ, l'endroit où les raies se rencontrent de travers, où la charrue hésite, où la machine manœuvre et laisse parfois derrière elle quelques poignées que les gens soigneux ne laissaient pas perdre. C'est un bout de terre mal commode, coincé entre une haie, un fossé et la géométrie approximative du cadastre, mais qu'on regardait avec attention. Dans un écoin, il reste toujours quelques miettes de l'été échappées à la vigilance des machines, un peu d'herbe à faucher, deux ou trois épis à glaner ou, à défaut, le travail du voisin à commenter avec l'assurance d'un ministre de l'Agriculture en bottes de caoutchouc.
+L'**écoin**, c'est le coin d'un champ, l'endroit où les raies se rencontrent de travers, où la charrue hésite et où les machines agricoles, pourtant fort coûteuses, attendent de l'homme qu'il trouve une solution. Un bout de terre malcommode, coincé entre une haie, un fossé et les conséquences géométriques de trois générations de partages successoraux.
+
+Dans un **écoin**, il reste toujours quelques miettes de l'été échappées à la vigilance des machines, un peu d'herbe à faucher, deux ou trois épis à glaner, une poignée de foin couchée contre les ronces. C'est là que la mécanisation agricole, après avoir triomphé sur plusieurs hectares, réclame discrètement le concours d'un bonhomme armé d'un râteau.
+
+L'**écoin** présente également un intérêt considérable pour le voisinage. Un homme peut traverser du regard dix hectares de blé parfaitement moissonnés sans éprouver le moindre besoin de s'exprimer. Trois épis debout dans un **écoin** lui rendent la parole.
 
 ## Exemple
 

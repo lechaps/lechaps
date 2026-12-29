@@ -1,6 +1,10 @@
 # Bigot
 
-Le **bigot**, c'est l'outil des récoltes patientes, celui qu'on plantait dans la terre avec respect parce qu'un mauvais coup peut éventrer la moitié des pommes de terre. Une sorte de pioche à deux dents, robuste, simple, sans poésie apparente. Pourtant il y a dans son maniement une certaine délicatesse. On travaille la terre avec le bigot comme on fouille dans une vieille commode familiale : fermement, mais en évitant de casser ce qu'on vient chercher. Dans les champs bourbonnais, au moment des tartouffes, le bruit du métal qui entre dans la terre humide fait partie des musiques ordinaires de l'automne, avec les corbeaux au loin et les dos qui craquent quand on se relève trop vite.
+Le bigot, c'est l'outil des récoltes patientes. Une sorte de pioche à deux dents, robuste, rudimentaire, à laquelle on confie la mission délicate de sortir les pommes de terre sans commencer prématurément la préparation de la purée. Deux dents de fer, un manche de bois et, à l'autre bout, un bonhomme dont toute l'habileté consiste à deviner où se trouve la patate pour avoir l'intelligence de taper à côté.
+
+On plante, on tire sur le manche, la motte se soulève, se fend, s'émiette et voilà qu'apparaît toute une famille de tartouffes, les grosses, les petites, les rondes, les biscornues, les siamoises, encore toutes fraîches de leur séjour souterrain. Et puis il y a celle, magnifique, généreuse, admirablement proportionnée, qu'on aurait volontiers mise de côté pour la montrer en rentrant. Elle est au bout de la dent.
+
+Dans les champs bourbonnais, à la saison des tartouffes, le bruit sourd du fer qui mordait la terre humide appartenait aux musiques ordinaires de l'automne, avec le croassement des corbeaux, au loin, et le craquement des dos, beaucoup plus près.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Sarci
 
-Faire un **sarci**, c'est rapiécer, reprendre un trou avec un morceau d'étoffe, du fil solide et cette philosophie qui refuse d'enterrer un pantalon pour une simple blessure au genou. On **sarcit** les chaussettes, les chemises, les tabliers, tout ce que l'usure avait commencé à grignoter mais qui peut encore rendre service. La reprise n'était pas toujours invisible (parfois même elle se voit comme le nez au milieu de la figure) mais elle tient, et dans les maisons où l'on compte davantage sur l'aiguille que sur le porte-monnaie, tenir était déjà une forme d'élégance.
+Faire un **sarci**, c'est rapiécer, reprendre un trou avec un morceau d'étoffe, du fil solide et cette philosophie paysanne qui refuse d'enterrer un pantalon pour une simple blessure au genou. On **sarcit** les chaussettes, les chemises, les tabliers, tout ce que l'usure commence à grignoter mais qui peut encore rendre service.
+
+Pour la couleur, on fait avec ce qu'on a. Il arrive ainsi qu'un pantalon de velours marron se retrouve avec un genou bleu marine et l'autre dans l'expectative. La reprise n'est pas toujours discrète, certes, mais elle tient. Et dans les maisons où l'on compte davantage sur l'aiguille que sur le porte-monnaie, tenir est déjà une forme d'élégance.
 
 ## Exemple
 
@@ -14,4 +16,4 @@ Rapiécer, repriser, raccommoder
 
 ## Souvenir
 
-Enfant, je tombais si souvent sur les genoux que mes pantalons s'usaient davantage à l'avant qu'au derrière. Une racine, un caillou, parfois rien du tout : je trouvais toujours une occasion de m'élarder. On avait beau faire un **sarci**, poser une pièce, consolider les coutures, je revenais avec un trou juste à côté. Le travail était solide ; c'est moi qui élargissais le chantier. À force, je portais des pièces aux genoux avec un peu de pantalon autour. Je repartais pourtant chaque fois bien raccommodé, persuadé que cette fois je ferais attention. Et je faisais attention, d'ailleurs. Jusqu'au portail.
+Enfant, je tombais si souvent sur les genoux que mes pantalons s'usaient davantage à l'avant qu'au derrière. Une racine, un caillou, parfois rien du tout : je trouvais toujours une occasion de m'élarder. On avait beau faire un sarci, poser une pièce, consolider les coutures, je revenais avec un trou juste à côté. Le travail était solide ; c'est moi qui élargissais le chantier. À force, je portais des pièces aux genoux avec un peu de pantalon autour. Je repartais pourtant chaque fois bien raccommodé, persuadé que cette fois je ferais attention. Et je faisais attention, d'ailleurs. Jusqu'au portail.

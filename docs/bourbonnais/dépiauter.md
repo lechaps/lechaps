@@ -1,6 +1,8 @@
 # Dépiauter
 
-**Dépiauter**, c'est ôter la peau, dépouiller la bête, le fruit, le paquet, parfois même une affaire quand on veut savoir ce qu'elle cache sous son beau discours. Le mot n'a rien de délicat : il gratte, il tire, il arrache, il fait venir avec lui les lapins pendus au clou, les oranges qu'on épluche avec les doigts collants et les bonbons qu'un enfant déballe comme s'il pratiquait une opération chirurgicale sur du sucre. Dépiauter, c'est mettre à nu ; c'est faire tomber l'enveloppe, retirer le manteau, aller voir dessous si la vérité n'aurait pas, par hasard, la peau plus tendre que la mine.
+**Dépiauter**, c'est ôter la peau, dépouiller la bête, éplucher le fruit, déballer le paquet. Le mot possède une rudesse de boucher et des applications qui relèvent parfois de la chirurgie fine. On dépiaute le lapin pendu au clou, l'orange dont on s'obstine à retirer l'écorce d'un seul tenant, pour des raisons qui échappent encore à la science, ou le caramel obstinément solidaire de son papier d'emballage.
+
+On dépiaute aussi les histoires, les promesses et les discours politiques. On gratte, on tire, on retire une épaisseur, puis une autre, avec l'espoir raisonnable de trouver au milieu un peu de substance. De toutes ces opérations, celle du lapin reste encore la plus satisfaisante. Une fois la peau enlevée, on peut toujours faire un civet.
 
 ## Exemple
 

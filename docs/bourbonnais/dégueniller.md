@@ -1,7 +1,10 @@
 # Dégueniller
 
-**Dégueniller**, c'est d'abord mettre en guenilles, réduire un vêtement à l'état de loque honorable, de chiffon vaincu, de drapeau personnel après la bataille des ronces, des clous, du travail et des dimanches mal négociés. On déguenille une veste, un pantalon, une chemise ; bref, on fait subir au tissu ce que la vie fait parfois aux hommes : elle tire dessus jusqu'à voir la doublure.  
-Mais, dans la bouche bourbonnaise, **dégueniller**, c'est aussi être saoul, partir en lambeaux de l'intérieur, avoir la tenue qui flotte, la parole qui s'effiloche et l'équilibre cousu de travers. Le bonhomme ne tombe pas forcément, non ; il se décompose avec méthode, comme un vieux gilet pendant les foins.
+**Dégueniller**, c'est d'abord mettre en guenilles, réduire une honnête chemise ou un pantalon de bonne famille à l'état de loque honorable, après quelques années de fréquentation des ronces, des clous de grange et des dimanches mal négociés. À force de travailler avec les hommes, une veste finit par conserver un peu de chaque métier et par laisser un peu d'elle-même dans toutes les haies de la commune. Il en va d'ailleurs des hommes comme des vêtements. À force de tirer dessus, on finit toujours par apercevoir la doublure.
+
+Dans le Bourbonnais, **dégueniller**, c'est aussi être saoul, partir en lambeaux de l'intérieur. Le bonhomme ne tombe pas forcément, non. Il se décompose avec méthode. Il commence par perdre le fil de la conversation, le retrouve, fait un nœud, repart dans l'autre sens et vous raconte une deuxième fois ce qu'il vient de vous expliquer laborieusement. La parole s'effiloche, les propos deviennent décousus, l'équilibre est cousu de travers et la dignité ne tient plus qu'à un bouton.
+
+La chemise, pourtant, peut être impeccable, le pantalon conserver son pli et les chaussures leur brillant. C'est le bonhomme, à l'intérieur, qui fait des faux plis. Et si, par malheur, le retour s'effectue à travers les haies, on assiste à ce phénomène assez rare en linguistique où le sens propre et le sens figuré rentrent ensemble à la maison.
 
 ## Exemple
 

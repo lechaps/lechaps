@@ -1,6 +1,8 @@
 # Manger la grenouille
 
-**Manger la grenouille**, c'est vider la caisse, dilapider l'argent de l'affaire et finir par mettre la clé sous la porte. La grenouille, ici, c'est le bas de laine, le magot, ce qui devait permettre au commerce de tenir debout quand les jours devenaient maigres. Mais quand elle est mangée, plus de trésorerie, plus de boutique, plus rien qu'un rideau baissé et des créanciers qui regardent la devanture avec des idées peu chrétiennes.
+**Manger la grenouille**, c'est vider la caisse, dilapider le magot, souffrir d'un appétit particulièrement développé pour les économies des autres. La grenouille, c'est le bas de laine du commerce, du comité des fêtes ou de la société de pêche. Il faut parfois quinze années de concours de belote, de bals, de tombolas et de merguez vendues sous la pluie pour engraisser une grenouille qu'un seul homme réussit à manger en quelques mois.
+
+Quand la bestiole disparaît, il reste les livres de comptes, quelques factures orphelines et des créanciers qui regardent la devanture avec des idées peu chrétiennes. La Fontaine nous raconte comment une grenouille crève à force de vouloir devenir aussi grosse qu'un bœuf. Il oublie de préciser combien disparaissent en essayant d'engraisser un âne.
 
 ## Exemple
 

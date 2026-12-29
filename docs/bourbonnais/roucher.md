@@ -1,6 +1,8 @@
 # Roucher
 
-**Roucher**, c'est ranger, poser, lancer, jeter ou procéder au déplacement du désordre vers une destination moins fréquentée, souvent sans s'embarrasser d'un classement, d'une étiquette ni d'un plan directeur approuvé par la préfecture. On **rouche** un outil dans la remise, une caisse derrière le buffet, tout un tas d'affaires au grenier après le grand revari, et l'on prétend ensuite que c'est rangé, puisque rien ne traîne plus au milieu. Le geste peut être vif ou négligent, mais le résultat demeure : l'objet est là, quelque part, confié à la poussière et à la mémoire familiale, deux administrations dont les archives laissent parfois à désirer.
+**Roucher**, c'est ranger, poser, lancer, jeter. Enfin, dans l'acception la plus optimiste du rangement, procéder au déplacement du désordre vers une destination moins fréquentée, sans s'embarrasser d'un classement, d'une étiquette ni d'un plan directeur approuvé par la préfecture. On rouche un outil dans la remise, une caisse derrière le buffet, tout un tas d'affaires au grenier après *le grand revari*, et l'on prétend ensuite que c'est rangé, puisque rien ne traîne plus au milieu.
+
+On referme la porte de la remise avec ce sentiment du devoir accompli que seule vient troubler la chute tardive d'un objet derrière celle-ci. L'objet repose désormais quelque part, confié à la poussière et à la mémoire familiale, deux administrations dont les archives laissent parfois à désirer.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Qui faire
 
-**Qui faire**, c'est pourquoi, dans quel but, pour quelle raison. L'expression ne réclame pas toujours une explication philosophique avec causes premières, rapport d'expertise et convocation des témoins : elle demande simplement ce qui vous a pris.
+**Qui faire**, c'est pourquoi, dans quel but, pour quelle raison. L'expression ne réclame pas toujours une explication philosophique avec causes premières, rapport d'expertise et convocation des témoins. Elle demande simplement ce qui vous a pris.
+
+« Qui faire t'as mis la brouette là ? » La question paraît innocente. Elle l'est sensiblement moins lorsqu'elle est posée par celui qui vient de se prendre les pieds dedans. Selon le ton, on vous demande une explication ou l'on vous signifie qu'aucune ne sera suffisamment bonne.
 
 ## Exemple
 

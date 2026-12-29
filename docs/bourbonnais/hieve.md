@@ -1,6 +1,6 @@
 # Hiève ou hièbe
 
-Le **hiève**, ou **hièbe**, c'est le lièvre, ce grand coureur des champs qui vous laisse à peine le temps de le reconnaître avant de disparaître derrière une haie, les oreilles hautes et les pattes déjà rendues deux patés de maison plus loin. On le voit rarement longtemps : une tache brune dans un labour, un bond au bord du chemin, puis plus rien, sinon l'herbe qui remue et l'enfant qui jure l'avoir vu gros comme un veau. Le mot lui va bien, léger, soufflé, presque aussi rapide que la bête ; à peine prononcé, il a déjà filé.
+Le **hiève**, ou **hièbe**, c'est le lièvre, ce grand coureur des champs qui vous laisse à peine le temps de le reconnaître avant de disparaître derrière une haie, les oreilles encore dans votre champ de vision et le derrière déjà dans celui du voisin. Il possède cet admirable talent de rester invisible à deux mètres de vos pieds jusqu'au moment précis où il estime que votre cœur mérite un peu d'exercice. Une tache brune dans un labour, un bond au bord du chemin, quelques herbes qui remuent et le gamin qui jure avoir vu passer une bête grosse comme un veau. C'est d'ailleurs une particularité du lièvre que de continuer à grossir longtemps après sa disparition. Le mot lui va bien, léger, soufflé, presque aussi rapide que la bête. À peine prononcé, il a déjà filé.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Pitrouiller
 
-**Pitrouiller**, c'est toucher, tripoter, remuer sans arrêt avec les doigts, surtout quand on n'a rien à y faire et que la propreté, la patience ou l'objet lui-même commencent à en souffrir. On pitrouille dans une assiette, dans une pâte, dans une mécanique ou dans tout ce qui vient de bénéficier de cette formidable publicité auprès de la jeunesse que constitue l'interdiction formelle d'y toucher. Le mot a les mains sales rien qu'à le prononcer : ça farfouille, ça écrase, ça brasse, et ça finit rarement mieux qu'avant.
+**Pitrouiller**, c'est toucher, tripoter, remuer sans arrêt avec les doigts, surtout quand on n'a rien à y faire et que la propreté, la patience ou l'objet lui-même commencent à en souffrir. On pitrouille dans une assiette, dans une pâte, dans une mécanique ou dans tout ce qu'un adulte vient de désigner à l'attention particulière des enfants en leur recommandant expressément de ne pas y toucher.
+
+Le mot a les mains sales rien qu'à le prononcer. Ça farfouille, ça écrase, ça brasse, avec cette conviction propre à l'enfance que le monde est livré avec dix doigts pour en vérifier la consistance.
 
 ## Exemple
 

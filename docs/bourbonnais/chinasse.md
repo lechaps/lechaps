@@ -1,6 +1,10 @@
 # Chinasse
 
-La **chinasse**, c'est la chienne des cours de ferme et des maisons où la porte reste rarement fermée longtemps. Une bête vive, fidèle, souvent plus au courant des affaires du village que le maire lui-même. Le mot a cette rugosité affectueuse : on l'appelle fort, on la gronde beaucoup, mais on lui garde toujours un bout de soupe ou un os sous la table. Dans certains foyers, la chinasse fait presque partie du mobilier familial, entre l'horloge et le buffet.
+La **chinasse**, c'est la chienne des cours de ferme et des maisons où la porte reste rarement fermée longtemps. Une bête vive, fidèle, souvent mieux renseignée sur les affaires du village que le maire lui-même. Elle connaît le bruit de chaque moteur, les habitudes du facteur et quelques fréquentations nocturnes dont elle a le bon goût de ne rien dire.
+
+Le mot possède cette rugosité affectueuse des campagnes. On l'appelle fort, on la gronde beaucoup, on interdit formellement aux enfants de lui donner à manger à table, tout en laissant descendre sous la nappe une main dont les intentions n'échappent à personne.
+
+Elle appartient à la maison au même titre que l'horloge et le buffet. À cette différence près que lorsqu'on rentre le soir, ni l'horloge ni le buffet ne semblent particulièrement heureux de vous revoir.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Voir fumer
 
-**Voir fumer**, c'est sentir venir l'affaire avant qu'elle ne montre le bout de son nez : l'orage, la dispute, la sottise ou la catastrophe ménagère avec morceaux de vaisselle. Ce n'est pas prédire l'avenir en robe étoilée devant une boule de cristal ; c'est avoir observé les silences, les regards de travers, l'enfant soudain trop sage et le chien qui quitte prudemment la cuisine. On voit la fumée avant le feu, autrement dit on a flairé le coup, et l'on attend désormais le désastre avec la satisfaction modeste de celui qui pourra dire : « Je l'avais ben dit. »
+**Voir fumer**, c'est sentir venir l'affaire avant qu'elle ne montre le bout de son nez. L'orage, la dispute, la connerie en préparation ou le prochain renouvellement, au moins partiel, du service de table. Inutile de prédire l'avenir en robe étoilée devant une boule de cristal. Il suffit de savoir lire les silences, interpréter les regards de travers, s'inquiéter d'un enfant soudain trop sage et surveiller les déplacements du chien, animal généralement mieux renseigné que le reste de la famille.
+
+On voit la fumée avant le feu. On a flairé le coup. On attend alors que le malheur arrive, avec cette inquiétude supplémentaire qu'il puisse finalement ne pas se produire et vous priver d'un magnifique « Je l'avais ben dit ».
 
 ## Exemple
 

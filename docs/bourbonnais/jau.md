@@ -1,6 +1,8 @@
 # Jau
 
-Le **jau**, c'est le coq, le vrai, celui qui a échappé au sort de chapon et qui tient à le faire savoir dès les premières lueurs, parfois même avant, parce que l'exactitude n'a jamais été la qualité première des réveils à plumes. Il règne sur la basse-cour avec son jabot de général, ses ergots, sa crête rouge et cette démarche de propriétaire terrien dont le seul titre de propriété consiste à déféquer partout. Le mot vient de loin, du vieux fonds de la langue, mais il sonne encore très juste : bref, fier, sonore, presque aussi sec que le cocorico lancé au point du jour.
+Le **jau**, c'est le coq, le vrai, celui qui échappe au triste sort du chapon et témoigne chaque matin, dès quatre heures et demie, de sa profonde reconnaissance envers la Providence. L'exactitude n'est d'ailleurs pas la qualité première des réveils à plumes. Il règne sur la basse-cour avec son jabot de général, ses ergots, sa crête rouge et cette démarche avantageuse des grands propriétaires terriens, bien qu'il ne possède personnellement que deux mètres carrés de fumier et quelques relations féminines.
+
+Le mot lui va bien. Bref, fier, sonore, il a déjà la poitrine en avant. On lui reconnaît volontiers le titre de roi de la basse-cour. Les poules, qui pondent, couvent, élèvent les petits et trouvent elles-mêmes leur nourriture, lui laissent généreusement les affaires étrangères.
 
 ## Exemple
 

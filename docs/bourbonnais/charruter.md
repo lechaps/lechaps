@@ -1,6 +1,6 @@
 # Charruter
 
-**Charruter**, c'est labourer, retourner la terre avec la charrue, ouvrir le sol en longs sillons sombres et réguliers, comme si l'on défaisait patiemment le paysage pour pouvoir le recommencer. Il y a dans ce mot une brutalité terrienne que labourer, à force de fréquenter les dictionnaires, a fini par perdre. On entend presque le fer entrer dans la terre, la motte se soulever, les racines craquer, le moteur forcer un peu quand le terrain décide qu'il ne se laissera pas refaire la coiffure sans protester.
+**Charruter**, c'est labourer, retourner la terre avec la charrue, ouvrir le sol en longs sillons sombres et réguliers, comme si l'on défaisait patiemment le paysage pour pouvoir le recommencer. Il y a dans ce mot une brutalité terrienne que *labourer*, à force de fréquenter les dictionnaires, a fini par perdre. On entend presque le fer entrer dans la terre, la motte se soulever, les racines craquer, le moteur forcer un peu quand le terrain décide qu'il ne se laissera pas refaire la coiffure sans protester.
 
 **Charruter**, ce n'est pas seulement passer un outil dans un champ. C'est changer l'aspect même de la terre : quelques minutes auparavant, elle était tassée, couverte, immobile ; après le passage de la charrue, la voilà ouverte, noire, renversée, presque neuve. Pour un enfant, ça tient un peu de la magie et beaucoup de la force brute. Une magie qui sent le gasoil, la terre humide et qui nécessite tout de même quelques chevaux sous le capot.
 

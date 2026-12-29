@@ -1,6 +1,8 @@
 # Maie
 
-La **maie**, c'est le grand coffre à pain de la maison, meuble ventru, solide, posé sur ses pieds comme une vieille paysanne qui n'a jamais craint ni l'hiver ni les déménagements. On y pétrit autrefois la pâte, puis on y conserve les miches à l'abri de l'humidité, des souris et des enfants mystérieusement affamés entre les repas. Son couvercle sert de table, de desserte, parfois de siège improvisé ; dessous repose le pain de la semaine, avec son odeur de farine, de croûte et de maison bien tenue.
+La **maie**, c'est le grand coffre à pain de la maison, un meuble ventru, solide, aux angles adoucis par les années et au couvercle patiné par des milliers de gestes ordinaires. On y pétrit la pâte, puis on y conserve les miches à l'abri de l'humidité, des souris et, dans une mesure nettement plus incertaine, des enfants mystérieusement affamés entre les repas. Le couvercle présente toutefois à leurs yeux un défaut considérable. Il grince avec une telle conscience professionnelle qu'on ne peut prélever un *crougnon* sans en informer toute la maison.
+
+Il sert de table, de desserte, parfois de siège improvisé. Dessous repose le pain de la semaine, avec son odeur de farine, de croûte épaisse et de maison bien tenue. Aujourd'hui, certaines maies trônent dans les salons de campagne, garnies de bouquets de fleurs séchées, de bougies parfumées et de revues de décoration. Quant au pain, il est dans un sac en plastique.
 
 ## Exemple
 
@@ -14,7 +16,7 @@ Huche, huche à pain, pétrin, coffre à pain
 
 ## Souvenir
 
-Je me souviens de la maie comme d'un meuble interdit, presque solennel, dont le couvercle était si lourd qu'on ne me laissait pas y toucher. Enfant, j'en faisais un coffre secret, d'autant plus mystérieux que je n'avais ni le droit de l'ouvrir, ni celui de poser mes affaires dessus, encore moins d'y installer mes jeux au risque d'en condamner l'accès. Cette interdiction suffisait à peupler l'intérieur de trésors et de secrets, alors qu'il n'y avait sans doute que des miches, des torchons et quelques miettes. Je tournais autour avec la curiosité grave d'un archéologue en herbe privé de fouilles. La maie gardait le pain, certes, mais surtout ce royaume fermé dont les adultes avaient seuls la clef, ou plutôt les bras.
+Je me souviens de la maie comme d'un meuble interdit, presque solennel, dont le couvercle était si lourd qu'on ne me laissait pas y toucher. Il m'était défendu de l'ouvrir, d'y poser mes affaires et, à plus forte raison, d'en faire une table de jeu. Il n'en fallait pas davantage pour que j'y imagine des trésors, alors qu'elle ne contenait sans doute que des miches, des torchons et quelques miettes. Je lui prêtais tous les mystères d'un coffre dont les adultes avaient seuls la clef, ou plutôt les bras
 
 ## Pour aller plus loin
 

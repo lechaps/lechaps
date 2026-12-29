@@ -1,16 +1,18 @@
 # Dré
 
-**Dré**, c'est droit, mais droit à la manière du pays : plus court, plus sec, plus franc du collier, comme un chemin qui traverse le pré sans demander l'avis du cadastre. On peut aller **tout dré**, tenir **dré**, marcher **dré**, enfin essayer, car l'homme, cette grande tige prétentieuse, a souvent moins de rectitude qu'un manche de pioche fatigué. Le mot sert autant pour la direction que pour l'allure, la tenue, parfois même la jugeote : être dré, c'est ne pas partir de travers, ni dans les jambes, ni dans la tête, ni dans les affaires (vaste programme, surtout après le troisième canon).
+**Dré**, c'est droit, mais droit à la manière du pays, plus court, plus sec, plus franc du collier, comme un chemin qui traverse le pré sans demander l'avis du cadastre. On va **tout dré**, on plante un piquet dré, on tire un sillon dré, on exige des enfants qu'ils se tiennent dré et l'on nourrit pour leur avenir des ambitions sensiblement identiques. Le mot s'applique aussi à la conduite des hommes, à la rectitude des jambes, de la pensée et des affaires.
+
+On connaît pourtant des bonshommes capables de planter une clôture parfaitement dré tout en gagnant, à l'autre bout du pré, cinquante centimètres sur le voisin. Comme quoi la ligne droite peut être le plus court chemin pour s'arrondir les propriétés.
 
 ## Exemple
 
 *Tu te méfieras, ton mur il est pas dré.*
 
-> « Je vous invite à la prudence : votre mur prend avec la verticale des libertés que la pesanteur, d'un naturel assez peu conciliant, pourrait bientôt lui faire regretter. »
+> « Je vous invite à la prudence. Votre mur prend avec la verticale des libertés que la pesanteur, d'un naturel assez peu conciliant, pourrait bientôt lui faire regretter. »
 
 ## On dit aussi
 
-Droit, tout droit, dret, tout dret, adret
+Droit, tout droit
 
 ## Pour aller plus loin
 

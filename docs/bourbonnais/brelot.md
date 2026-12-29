@@ -1,6 +1,12 @@
 # Brelot ou berlaud(e)
 
-Le **brelot**, ou **berlaud**, c'est celui qui met un peu de temps à rejoindre la fanfare du bon sens. Pas forcément un idiot majuscule, non, n'allons pas convoquer les tribunaux de l'intelligence pour une cervelle partie baguenauder derrière les haies ; c'est plutôt le naïf, le simple, le lent à la détente, celui qui arrive au dessert quand tout le monde a déjà rincé les assiettes et rangé la vaiselle. Le mot peut piquer, bien sûr, parce que la langue du pays a parfois la dent dure et la moustache ironique, mais il garde souvent ce fond de tendresse qu'on réserve aux gens qu'on connaît trop bien pour les condamner sérieusement. On peut être **berlaud** d'un geste, d'une idée, d'une réponse donnée trois minutes après la bataille ; et **berlaude**, au féminin, garde la même musique de moquerie douce.
+Le **brelot**, ou **berlaud**, c'est celui qui possède toutes ses facultés, mais rarement au même moment. Pas un idiot majuscule, entendons-nous. La grande connerie exige une constance, des dispositions particulières et, dans certains cas, des études supérieures.
+
+Le **berlaud**, c'est plutôt le naïf, le benêt, le lent à la détente, celui qui descend du tracteur pour ouvrir la barrière, laisse passer les vaches, referme soigneusement la barrière et découvre, en se retournant, que le tracteur est resté de l'autre côté.
+
+Le mot peut piquer, bien sûr. Tout dépend de la bouche qui le prononce. Il y a dans certains « Tu vois bien qu't'es berlaud ! » davantage d'affection que dans bien des déclarations d'amitié. D'ailleurs, neuf fois sur dix, celui qui vient de vous traiter de **berlaud** retrousse ses manches pour vous aider à réparer votre connerie.
+
+Et puis la *berlauderie* peut être occasionnelle. Un moment d'égarement, une absence passagère de la jugeote, un petit congé sans solde des facultés intellectuelles. On peut parfaitement être berlaud le matin et de fort bon conseil l'après-midi. Encore faut-il savoir à quelle heure venir vous consulter.
 
 ## Exemple
 
@@ -14,7 +20,7 @@ Le **brelot**, ou **berlaud**, c'est celui qui met un peu de temps à rejoindre 
 
 ## Souvenir
 
-Le mot **brelot** me fait surtout penser à René Fallet et à *La Soupe aux choux*. Il l'emploie notamment dans **fin brelot**, et ça suffit à faire entendre tout un pays : le Glaude, le Bombé, les voisins, la soupe, les sabots, la peur d'être pris pour plus fou qu'on ne l'est déjà. Fallet ne met pas ces mots sous vitrine ; il les laisse parler comme on parle au village, avec rudesse, drôlerie et un fond de bonté.
+Le mot **brelot** me fait surtout penser à René Fallet et à *La Soupe aux choux*. Il l'emploie notamment dans **fin brelot**, et ça suffit à faire entendre tout un pays : le Glaude, le Bombé, les voisins, la soupe, les sabots, la peur d'être pris pour plus fou qu'on ne l'est déjà.
 
 ## Pour aller plus loin
 

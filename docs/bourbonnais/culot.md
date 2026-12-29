@@ -1,7 +1,8 @@
 # Culot
 
-Le **culot**, c'est le fond de bouteille, le dernier reste, le survivant liquide, la goutte de conclusion qui tremble au fond du verre comme la dernière goutte à l'urinoir, celle qui prend tout son temps quand tout le monde vous attend et qui finit, par principe, par choisir le pantalon.  
-Ce n'est plus vraiment boire une bouteille, non, c'est lui faire les poches, c'est aller chercher dans le bas du flacon ce que les autres ont négligé par paresse, par bienséance ou par manque de zèle œnologique. Dans les maisons, il y avait toujours quelqu'un pour repérer le culot avant les autres, avec cet œil d'aigle domestique qui distingue, à trois mètres, une larme de rouge abandonnée derrière l'étiquette.
+Le **culot**, c'est le fond de bouteille, le dernier reste, le survivant liquide, la goutte de conclusion qui, comme sa cousine de l'urinoir, attend qu'on ait rangé le matériel pour prendre une décision. À ce stade, on ne boit plus la bouteille. On lui fait les poches. On va chercher dans les profondeurs du flacon ce que les autres abandonnent par paresse, par bienséance ou par manque de zèle œnologique.
+
+Toute famille possède son spécialiste du **culot**. Le même homme qui peine à déchiffrer les gros titres de La Montagne distingue à trois mètres, sans ses lunettes et à travers un verre teinté, une larme de rouge dissimulée derrière l'étiquette. Il soulève la bouteille, la présente à la lumière, l'incline au-dessus de son verre et maintient la position bien après que les lois de la physique semblent avoir épuisé toutes leurs possibilités. « On va tout de même pas laisser ça ! » Il faut dire qu'à la campagne le gaspillage constitue un péché sensiblement plus grave que l'intempérance. Et puis le bonhomme, à ce stade du repas, ne boit plus depuis le fromage. Il débarrasse.
 
 ## Exemple
 

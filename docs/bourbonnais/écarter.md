@@ -1,6 +1,10 @@
 # Écarter
 
-**Écarter**, ce n'est pas seulement pousser deux chaises pour faire passer le grand-père, ni ouvrir les bras comme un adjudant qui découvre la tendresse. C'est étendre le linge, le disposer dehors, sur un fil, une haie, un pré, un buisson si la maison n'avait pas mieux en magasin, afin que l'air et le soleil fassent leur métier de blanchisseuse céleste. On écarte les draps, les torchons, les chemises, tout ce peuple de tissu lavé qui claque au vent avec des airs de drapeaux domestiques. Le mot garde en lui le geste ancien : on prend le linge humide, on le secoue, on l'ouvre, on le livre au jour. Et pour un instant, toute la cour sent le propre, le savon, l'herbe chaude et la maison qui respire.
+**Écarter**, ce n'est pas seulement pousser deux chaises pour faire passer le grand-père, ni ouvrir les bras comme un adjudant qui découvre la tendresse. Dans le Bourbonnais, c'est étendre le linge, le disposer dehors, sur un fil tendu entre deux pruniers, une haie complaisante, un coin de pré, quelquefois un buisson dont il faut ensuite négocier la restitution des chemises.
+
+On écarte les draps, les torchons, les taies d'oreiller, les chemises, tout ce petit peuple de toile et de coton qui claque au vent avec des airs de drapeaux domestiques. Le soleil travaille à la blancheur, le vent au séchage et les hirondelles font peser sur l'ensemble une menace assez considérable.
+
+Le mot garde en lui le geste ancien. On prend le linge humide, on le secoue, on l'ouvre, on le livre au jour. Le matin, le drap pèse son poids d'eau froide. Le soir, il se laisse décrocher, léger, un peu rêche, encore tiède, avec tout un après-midi de beau temps dans les plis.
 
 ## Exemple
 
@@ -10,7 +14,7 @@
 
 ## On dit aussi
 
-Étendre le linge, mettre sécher, étaler, disperser, écarter la lessive
+Étendre le linge, mettre sécher, étaler, disperser
 
 ## Pour aller plus loin
 

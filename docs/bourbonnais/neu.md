@@ -1,6 +1,8 @@
 # Neu(ve)
 
-**Neu**, au masculin, **neuve** au féminin : c'est tout simplement neuf, mais débarrassé de son *f* final, laissé quelque part au bord du chemin comme un bouton de biaude après la moisson. On dit une veste neuve ou un couteau tout **neu**. De ces modestes trésors qu'on regarde avec plaisir, qu'on ménage trois jours, puis qu'on salit consciencieusement pour leur apprendre la vie.
+**Neu**, au masculin, *neuve* au féminin. C'est tout simplement neuf, avec un *f* de moins, perdu quelque part au bord du chemin comme un bouton de biaude pendant les moissons. À la ferme, le neuf constitue un événement. Il faut généralement que l'ancien toute fonction ou toute espèce de dignité pour qu'on consente à lui trouver un successeur.
+
+Une veste *neuve*, un couteau tout **neu**, voilà de ces modestes trésors qu'on regarde avec plaisir, qu'on ménage trois jours, puis qu'on salit consciencieusement pour leur apprendre la vie. Le *neuf* présente d'ailleurs un défaut considérable. Il suffit de s'en servir pour lui faire perdre la seule qualité qui justifie son prix.
 
 ## Exemple
 

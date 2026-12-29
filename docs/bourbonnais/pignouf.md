@@ -1,7 +1,8 @@
 # Pignouf
 
-Un **pignouf**, c'est un individu mal dégrossi, impoli, rustre, un goujat qui entre quelque part avec ses gros sabots, même lorsqu'il porte des souliers vernis. Par image, le mot évoque aussi une allure *
-ébouriffée, mal peignée, un peu sortie de la grange avant d'avoir rencontré ni le miroir ni la civilisation : les cheveux en bataille, la chemise de travers et l'air général d'avoir dormi dans une meule de foin poursuivie par le vent. Mais qu'on ne s'y trompe pas : la coiffure ne suffit pas à faire le pignouf ; le vrai pignouf se reconnaît surtout à ses manières, ou plutôt à l'absence consciencieuse de celles-ci.
+Un **pignouf**, c'est un individu mal dégrossi, impoli, un goujat qui entre partout avec ses gros sabots, y compris lorsqu'il porte des souliers vernis. Le mot évoque aussi une certaine désinvolture capillaire, les cheveux en bataille, la chemise de travers et l'air général d'un homme qui vient de passer la nuit dans une meule de foin par grand vent.
+
+Mais qu'on ne s'y trompe pas, la coiffure ne suffit pas à faire le pignouf. Il existe des hommes remarquablement bien peignés dont les manières gagneraient à recevoir un bon coup de brosse.
 
 ## Exemple
 

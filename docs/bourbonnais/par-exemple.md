@@ -1,6 +1,8 @@
 # Par exemple
 
-**Par exemple**, ne sert pas toujours à annoncer une illustration, un cas particulier ou quelque savante démonstration avec tableau noir et craie blanche. L'expression peut signifier « toutefois », « cependant », avec souvent une réserve glissée au passage : on consent, oui, mais pas sans poser une borne, verrouiller la porte et garder la clef dans sa poche. C'est le frein à main de la conversation : « je veux bien, par exemple… » et aussitôt l'accord, qui galopait déjà vers les prés de la concorde, revient se ranger sagement devant la maison.
+**Par exemple** ne sert pas toujours à annoncer une illustration, un cas particulier ou quelque savante démonstration avec tableau noir et craie blanche. L'expression peut signifier « toutefois », « cependant ». C'est une manière de dire oui tout en laissant au non la possibilité de rentrer par la porte de derrière. « Tu peux prendre le tracteur. Par exemple, tu me le ramènes avec le plein. » La générosité vient de rencontrer le prix du gasoil.
+
+L'expression rend également de précieux services dans l'appréciation de ses contemporains. « C'est un brave homme. Par exemple, je lui achèterais pas une voiture. » Il existe des certificats de moralité dont il convient de lire également les petites lignes. À l'école, *par exemple* sert à éclairer ce qui précède. Dans le Bourbonnais, il arrive assez fréquemment qu'il l'assombrisse.
 
 ## Exemple
 

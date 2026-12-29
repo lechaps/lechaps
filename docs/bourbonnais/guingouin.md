@@ -1,6 +1,8 @@
 # Guingouin
 
-**De guingouin**, c'est de travers, de biais, mal fichu, pas d'aplomb (enfin tout ce qui tient encore debout par habitude, par miracle ou parce que personne n'a osé souffler dessus). Une porte peut être de guingouin, une étagère, une brouette, parfois même un raisonnement après le troisième verre. Le mot lui-même penche déjà quand on le prononce. Il arrive de côté, la casquette sur l'oreille, avec cette élégance douteuse de ceux qui, pour rentrer du bistrot, refusent obstinément la ligne droite.
+De **guingouin**, c'est de travers, de biais, pas d'aplomb, dans cette position intermédiaire entre l'intention de faire droit et le résultat des travaux. Une porte peut être de **guingouin**, un volet, une étagère, une barrière, voire une clôture entière dont les piquets penchent chacun de leur côté avec un bel esprit d'indépendance. Le mot lui-même penche déjà quand on le prononce. Il arrive de côté, la casquette sur l'oreille, en délicatesse avec la verticale et franchement brouillé avec le niveau à bulle.
+
+Dans certaines vieilles fermes, on renonce d'ailleurs à redresser quoi que ce soit. Il suffit de remettre une porte d'aplomb pour découvrir que c'est toute la maison qui est de **guingouin**.
 
 ## Exemple
 

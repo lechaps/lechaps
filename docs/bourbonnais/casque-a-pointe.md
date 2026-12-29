@@ -1,12 +1,14 @@
 # Casque à pointe
 
-Le **casque à pointe**, c'est le surnom qu'on donnait autrefois aux Allemands, surtout en parlant des soldats prussiens des deux guerres. Le mot traîne dans les récits d'anciens, les plaisanteries de comptoir et les souvenirs de famille, avec un mélange de méfiance, de moquerie et de vieille mémoire patriotique. À force, le casque a fini par désigner l'homme dessous. Ce qui est tout de même une curieuse habitude humaine.
+Le **casque à pointe**, c'était l'Allemand. La langue populaire, qui n'a jamais eu beaucoup de patience pour les subtilités de la géopolitique, avait fini par résumer l'Empire allemand à quelques centimètres de quincaillerie. Le mot revenait dans les récits des anciens, les plaisanteries de comptoir et les souvenirs de famille, avec cette vieille rancune patriotique qui avait survécu à plusieurs gouvernements, deux empereurs et quelques traités de paix.
+
+À force, on avait fini par oublier qu'il y avait un bonhomme sous le casque. Un paysan, peut-être, qui avait laissé chez lui des vaches à traire, des patates à ramasser et une femme suffisamment occupée pour avoir eu besoin qu'on lui laisse son mari. Seulement voilà, de part et d'autre du Rhin, on avait trouvé plus urgent de leur faire creuser des trous pour s'enterrer dedans.
 
 ## Exemple
 
 *Ah je t'en pris, j'vais pas m'faire emmerder par les casques à pointe !*
 
-> « Je vous prie de croire que mon existence possède déjà suffisamment de contrariétés administratives, domestiques et intestinales pour que je refuse d'y ajouter les interventions intempestives de militaires germaniques coiffés comme des paratonnerres d'opérette. »
+> « Je vous prie de croire que mon existence possède déjà suffisamment de contrariétés administratives, domestiques et intestinales pour que je refuse d'y ajouter les interventions intempestives de personnes qui ont été représentées pendant des générations par militaires coiffés comme des paratonnerres d'opérette. »
 
 ## On dit aussi
 
@@ -14,7 +16,7 @@ Allemand, Prussien, Boche, Fritz, Teuton
 
 ## Souvenir
 
-Mon grand-père ne pouvait pas voir les Allemands en peinture. Il les appelait toujours « les casques à pointe », même trente ans après la guerre, même devant la télévision, même devant un match de foot, même pour parler d'un touriste arrêté au bord de la route avec une carte routière grande comme une nappe de communion. Faut dire qu'il avait combattu les Allemands pour de vrai, lui. Pas dans les livres. Pas dans les défilés. Pas dans les cérémonies. Simplement avec des souvenirs qu'on a jamais racontés.
+Mon grand-père ne pouvait pas voir les Allemands en peinture. Il les appelait toujours « les casques à pointe », même quarante ans après la guerre, même devant la télévision, même devant un match de foot, même pour parler d'un touriste arrêté au bord de la route avec une carte routière grande comme une nappe de communion. Faut dire qu'il avait combattu les Allemands pour de vrai, lui. Pas dans les livres. Pas dans les défilés. Pas dans les cérémonies. Simplement avec des souvenirs qu'on a jamais racontés.
 
 ## Pour aller plus loin
 

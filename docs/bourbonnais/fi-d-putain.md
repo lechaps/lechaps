@@ -1,6 +1,8 @@
 # Fi d'putain
 
-**Fi d'putain**, c'est le juron qu'on lâche quand la patience vient de casser son manche, quelque part entre diantre, saperlipopette et un nom de Dieu qu'on garde encore derrière les dents par respect pour la grand-mère. Ça sert à marquer la surprise, l'agacement, l'admiration ou le moment précis où un objet refuse d'obéir aux lois naturelles et mérite qu'on aille chercher un outil beaucoup trop gros pour lui. Le mot claque sec, il soulage, il remet un peu d'ordre dans l'âme (pas dans la situation, faut pas rêver).
+**Fi d'putain**, c'est le juron qu'on lâche quand la patience vient de casser son manche, à cet instant précis où l'éducation reçue de sa mère cède le pas au vocabulaire hérité de son père. Il marque aussi bien la surprise que l'agacement, la contrariété que l'admiration. On le prononce devant un cèpe de deux livres, une facture de vétérinaire ou un renard dans le poulailler. Seule l'intonation permet de mesurer le bonheur du propriétaire. Devant un boulon récalcitrant, il annonce généralement cette seconde phase du bricolage où l'homme renonce à réparer pour commencer à punir.
+
+Il existe des circonstances où la langue de Molière, malgré ses quarante fauteuils d'académiciens, se trouve tout entière contenue dans un « fi d'putain ».
 
 ## Exemple
 

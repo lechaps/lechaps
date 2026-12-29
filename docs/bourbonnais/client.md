@@ -1,6 +1,8 @@
 # Client(e)
 
-Le **client**, ce n'est pas forcément celui qui paye. Non. C'était surtout celui qui arrive précisément au moment où vous avez les deux mains prises, la brouette en travers du chemin ou le cochon à moitié découpé. Le type qui vient « juste demander un renseignement », ce qui annonce généralement vingt bonnes minutes perdues et parfois le prêt d'un outil qu'on ne reverra pas avant la Toussaint suivante. Le mot se dit avec un mélange d'ironie, de fatalité et cette politesse grinçante des gens occupés depuis sept heures du matin.
+Le **client**, ce n'est pas forcément celui qui paye. C'est surtout celui qui arrive précisément au moment où vous avez les deux mains prises, la brouette en travers du chemin ou le cochon à moitié découpé. Il vient « juste demander un renseignement », ce qui annonce généralement vingt bonnes minutes perdues et parfois le prêt d'un outil qu'on ne revoit guère avant la Toussaint suivante.
+
+Il vous regarde charger la remorque, les deux mains dans les poches, dont il ne retire occasionnellement la droite que pour vous montrer comment vous y prendre. Le mot se prononce avec un mélange d'ironie, de résignation et de cette courtoisie douloureuse des gens qui ont du travail face à ceux qui ont du temps. « Bon, ben, j'te laisse travailler. » Il y a dans cette phrase une générosité bouleversante. Voilà un homme qui, après vous avoir confisqué une demi-heure de votre existence, vous fait cadeau du reste.
 
 ## Exemple
 

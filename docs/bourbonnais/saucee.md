@@ -1,6 +1,8 @@
 # Saucée
 
-Une **saucée**, c'est une pluie qui n'a pas été élevée dans les bonnes manières, une averse bien nourrie qui vous tombe dessus sans prévenir et vous traverse le paletot, la chemise, la piau et jusqu'aux dernières illusions que vous entreteniez sur la bienveillance du ciel. On part sous trois gouttes en assurant que « ça va passer » ; cinq minutes plus tard, on rentre ruisselant, les souliers pleins, les cheveux collés au front et l'allure générale d'un canard ayant perdu toute confiance en l'imperméabilité. Le mot vient de **saucer** : la pluie ne se contente pas de mouiller, elle vous accommode. Elle vous trempe comme un croûton de pain dans le jus.
+Une **saucée**, c'est une pluie à laquelle personne n'a pris la peine d'enseigner les bonnes manières. Une averse bien nourrie qui vous tombe dessus sans prévenir et vous traverse le paletot, la chemise, la piau et jusqu'aux dernières illusions que vous entretenez sur la bienveillance du ciel.
+
+On part sous trois gouttes en assurant que « ça va passer ». Cinq minutes plus tard, on se retrouve ruisselant, les souliers pleins, les cheveux collés au front et l'air profondément contrarié d'un canard qui découvre une malfaçon dans son plumage. Le plus vexant, lorsqu'on arrive enfin sous l'auvent de la grange, c'est d'entendre la pluie ralentir, puis s'arrêter, avec la satisfaction du travail accompli.
 
 ## Exemple
 

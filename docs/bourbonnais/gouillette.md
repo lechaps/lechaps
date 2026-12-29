@@ -1,8 +1,8 @@
 # Gouillette
 
-La **gouillette**, c'est une petite serpette, une lame recourbée qui tient dans la main et donne au moindre brin à couper des allures de dernière résistance. Ne la confondez pas avec la Gouyette de La Soupe aux choux : celle-ci se tient par le manche, et si l'on se met à lui faire les yeux doux, c'est elle qui risque de vous perdre un doigt. On la prend, on se baisse, on coupe : trois mouvements, toute une affaire, surtout quand les reins négocient leur indépendance et que cette saloperie de tige s'accroche comme un notable à son fauteuil.
+La **gouillette**, c'est une petite serpette, une lame recourbée qui tient dans la main et donne au moindre brin à couper des allures de dernière résistance. Ne la confondez pas avec la Gouyette de La Soupe aux choux : celle-ci se tient par le manche, et si l'on se met à lui faire les yeux doux, c'est elle qui risque de vous perdre un doigt. On la prend, on se baisse, on coupe, trois mouvements, toute une affaire, surtout quand les reins négocient leur indépendance et que cette saloperie de tige s'accroche comme un notable à son fauteuil.
 
-Elle ne parle pas, la **gouillette** : elle coupe, et elle coupe bien. Mais il suffit de sentir le manche au creux de la paume, d'entendre le claquement sec de la lame dans le silence du jardin, pour revoir les grosses mains de celui qui nous a appris. Rudes quand elles tenaient la branche, patientes quand elles guidaient notre poignet. On voulait essayer, on voulait faire seul, on voulait être grand. Maintenant qu'on l'est, on aimerait surtout qu'elles nous montrent encore une fois.
+Elle ne parle pas, la **gouillette**. Elle coupe, et elle coupe bien. Mais il suffit de sentir le manche au creux de la paume, d'entendre le claquement sec de la lame dans le silence du jardin, pour revoir les grosses mains de celui qui nous a appris. Rudes quand elles tenaient la branche, patientes quand elles guidaient notre poignet. On voulait essayer, on voulait faire seul, on voulait être grand. Maintenant qu'on l'est, on aimerait surtout qu'elles nous montrent encore une fois.
 
 ## Exemple
 

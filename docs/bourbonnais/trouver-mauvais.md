@@ -1,6 +1,8 @@
 # Trouver mauvais
 
-**Trouver mauvais**, c'est s'offenser, se vexer, prendre pour une déclaration de guerre ce qui n'était parfois qu'une plaisanterie un peu boiteuse. L'expression sert aussi de précaution avant de lâcher une vérité un peu raide : on demande à l'autre de ne pas « trouver mauvais », tout en sachant pertinemment qu'on s'apprête à lui marcher sur les sentiments avec les sabots du dimanche. C'est la politesse des gens directs : elle met un napperon sur la franchise, mais on sent tout de même la table en dessous.
+**Trouver mauvais**, c'est s'offenser, se vexer, prendre pour une déclaration de guerre ce qui n'est parfois qu'une plaisanterie un peu boiteuse. L'expression sert aussi de précaution avant de lâcher une vérité un peu raide. « Tu vas pas trouver mauvais ce que je vais te dire… » À partir de cet instant, il est généralement prudent de renoncer à toute perspective de compliment. Celui qui prend tant de précautions s'apprête à vous marcher sur les sentiments avec les sabots du dimanche.
+
+C'est la politesse des gens directs. Elle met un napperon sur la franchise, mais on sent tout de même la table en dessous.
 
 ## Exemple
 

@@ -1,8 +1,8 @@
 # Nine
 
-Une poule **nine**, c'est une poule naine, ce modèle réduit de basse-cour auquel on a raccourci les pattes sans réduire les prétentions : ça gratte, ça caquette, ça vous inspecte la cour avec l'importance d'un accordéoniste en tournée, après avoir déterré à grands coups de pattes les graines que vous veniez de semer au potager. Il faut la voir se faufiler entre les grandes, la poitrine en avant et le derrière affairé, avec l'assurance d'une patronne de bistrot qui traverse sa salle à l'heure du coup de feu ; poussez-vous, les emplumées, y'a du service ! Vous l'appellez « minus », elle vous répond par trois coups de bec dans la laitue.
+Une poule **nine**, c'est une poule naine, ce modèle réduit de basse-cour auquel la nature raccourcit les pattes sans juger nécessaire de diminuer les prétentions. Il faut la voir se faufiler entre les grandes, la poitrine en avant et le derrière affairé, avec l'assurance d'une patronne de bistrot qui traverse sa salle à l'heure du coup de feu. Poussez-vous, les emplumées, y a du service !
 
-Et quand la nine pond un œuf, n'allez pas faire de l'anglais : *nine*, chez nos voisins d'outre-Manche, c'est neuf ; ici, pour en avoir neuf, faudra patienter, la poule n'a pas ouvert une usine. On recueille son œuf encore tiède au creux de la main, puis on s'attarde près du grillage. On venait chercher de quoi manger ; on reste un moment à les regarder vivre.
+Elle vous regarde semer les petits pois avec une attention qui pourrait passer pour de la curiosité horticole si elle ne retenait pas aussi précisément l'emplacement de chacun. Les Anglais disent *nine* pour neuf. Dans le Bourbonnais, la **nine** en fait un. Un œuf. Et encore, pas tous les jours. Rapporté au nombre de salades massacrées, de semis à refaire et de trous dans les plates-bandes, son œuf appartient incontestablement à la catégorie des produits de luxe.
 
 ## Exemple
 

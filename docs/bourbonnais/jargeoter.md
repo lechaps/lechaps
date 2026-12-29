@@ -1,6 +1,8 @@
 # Jargeoter
 
-**Jargeoter**, c'est bavarder sans fin, rabâcher, reprendre la même histoire par le manche, par la lame, puis encore par le manche, au cas où l'auditoire aurait eu l'imprudence de comprendre dès la première fois. Le jargeoteur a cette délicatesse de ne jamais laisser mourir une conversation, même lorsque celle-ci en a plusieurs fois exprimé le désir. Il entretient la parole, il la fait tourner, il lui ajoute des détails, des cousins, des dates approximatives et trois digressions sur la météo de 1952. Par extension, le **jargeaud** (ou **jargeot**), c'est le bavard, le radoteur, parfois un peu simple ou hésitant, mais toujours prêt à remettre une pièce dans la machine à paroles, même lorsque le café est froid et que tout le monde cherche déjà son manteau.
+**Jargeoter**, c'est bavarder sans fin, rabâcher, reprendre la même histoire par le manche, par la lame, puis encore par le manche, au cas où l'auditoire aurait eu l'imprudence de comprendre dès la première fois. Le **jargeoteur** a cette délicatesse de ne jamais laisser mourir une conversation, même lorsque celle-ci en a plusieurs fois exprimé le désir. Il entretient la parole, il la fait tourner, il lui ajoute des détails, des cousins, des dates approximatives et trois digressions sur la météo de 1952, avant de s'interrompre, soudain préoccupé de savoir ce qu'il voulait dire.
+
+Par extension, le **jargeaud** (ou **jargeot**), c'est le bavard, le radoteur, parfois un peu simple ou hésitant. Il dispose d'une quantité considérable de « bref », de « enfin » et de « pour en revenir à ce que je disais », autant de promesses de délivrance qu'il ne tient jamais. Le **jargeot** est le seul homme du village qu'on aperçoit de loin et qui vous fait subitement retrouver, dans la direction opposée, une commission oubliée depuis quinze jours.
 
 ## Exemple
 

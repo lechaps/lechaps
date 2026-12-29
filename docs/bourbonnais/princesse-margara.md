@@ -1,6 +1,8 @@
 # Princesse Margara
 
-La **princesse Margara**, c'était une princesse de haute naissance, une de ces dames de sang royal dont les mariages, les voyages, les chapeaux et les enterrements entraient dans les maisons par le grand poste, portés par la voix solennelle de Léon Zitrone. Le nom avait été légèrement bousculé en chemin (la noblesse elle-même n'échappe pas aux oreilles du village) mais il disait tout un monde de palais, de cérémonies et de gens importants qu'on ne connaissait pas, sinon par la télévision et le commentaire majestueux d'un homme capable de transformer un cortège funèbre en bataille d'Austerlitz.
+La **princesse Margara**, c'est une de ces dames de sang royal dont on connaît mieux les affaires de famille que celles de ses propres cousins. Ses mariages, ses voyages, ses chapeaux et les enterrements de sa parenté entrent dans les maisons par le *grand poste*, portés par la voix solennelle de Léon Zitrone, cet homme capable de transformer un cortège funèbre en bataille d'Austerlitz.
+
+Entre Buckingham Palace et le Bourbonnais, le nom perd quelques lettres, mais conserve l'intégralité de ses privilèges. Et pendant que l'Europe couronnée défile, dans la cuisine, on trouve que la mariée a maigri, que sa mère a pris un coup de vieux et que, pour le prix, la robe aurait tout de même pu être plus jolie.
 
 ## Exemple
 
@@ -14,4 +16,4 @@ Princesse Margaret, son altesse royale
 
 ## Souvenir
 
-Je me souviens de mon grand-père apprenant la mort de Léon Zitrone et lâchant, presque aussitôt : « Oh ben, pour une fois, c'est pas lui qui commentera la princesse Margara ! » La phrase était rude, certes, mais elle contenait toute sa manière de regarder la télévision, les grands de ce monde et la mort elle-même : avec distance, drôlerie et juste ce qu'il fallait d'irrévérence pour ne pas se laisser impressionner. Léon Zitrone avait tellement commenté de mariages et d'enterrements royaux qu'il semblait naturel de devoir parler jusque pendant les siens. Mon grand-père, lui, venait de lui offrir sa dernière chute.
+Je me souviens de mon grand-père apprenant la mort de Léon Zitrone et lâchant, presque aussitôt : « Oh ben, pour une fois, c'est pas lui qui commentera la princesse Margara ! » Mon grand-père avait cette façon de ne pas se laisser impressionner, ni par les grands de ce monde ni par la mort. À force d'avoir commenté les mariages et les enterrements des autres, Léon Zitrone semblait presque tout désigné pour commenter son propre enterrement. Mon grand-père, lui, venait de lui offrir sa dernière chute.

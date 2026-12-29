@@ -1,6 +1,10 @@
 # Fête à bras
 
-La **fête à bras**, c'est beaucoup de travail, une journée où les bras vont servir pour de bon et où personne ne risque de mourir d'ennui derrière son café. On disait ça avant les foins, les vendanges, le bois à rentrer, un déménagement ou quelque chantier familial où trois volontaires étaient annoncés et quinze outils déjà sortis. Ce n'est pas une fête avec musique et lampions : les réjouissances se composent surtout de sueur, de charges trop lourdes et d'un repas solide au bout, parce qu'après avoir remué la moitié du pays, l'homme aime qu'on lui confirme par le pâté qu'il n'a pas souffert pour rien.
+La **fête à bras**, c'est une de ces réjouissances paysannes où, dès votre arrivée, quelqu'un vous tend une fourche. On annonce ça pour les foins, les vendanges, le bois à rentrer ou quelque chantier familial réunissant trois volontaires, dont deux ignorent encore qu'ils le sont.
+
+La musique est assurée par le tracteur, les grincements de brouette et quelques jurons du répertoire traditionnel. Le maître des lieux veille personnellement à ce qu'aucun invité ne reste les mains vides.
+
+Puis on passe à table. Après avoir remué la moitié du pays, l'homme aime qu'on lui confirme par le pâté qu'il n'a pas souffert pour rien. On rentre chez soi les reins douloureux, l'estomac plein et la ferme intention d'organiser prochainement la même fête. Avec les mêmes invités.
 
 ## Exemple
 
@@ -10,4 +14,4 @@ La **fête à bras**, c'est beaucoup de travail, une journée où les bras vont 
 
 ## On dit aussi
 
-Gros ouvrage, rude journée, coup de collier, travail à bras, avoir du pain sur la planche
+Gros ouvrage, rude journée, coup de collier, avoir du pain sur la planche

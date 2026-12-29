@@ -18,8 +18,7 @@ Plier, courber, se voûter, se casser en deux
 
 ## Souvenir
 
-Je revois mon grand-père se relever du jardin en posant les deux mains sur ses cuisses, lentement, comme un vieux portail qu'on ouvre après l'hiver. Il souffle : « Ah mon pauvre… j'peux plus arquer»
-Et il est resté quelques secondes immobile à regarder les haricots pousser, avec cet air étrange des hommes qui constatent que leur corps vieillit sans demander l'autorisation.
+Je revois mon grand-père se relever du jardin en posant les deux mains sur ses cuisses, lentement, comme un vieux portail qu'on ouvre après l'hiver. Il souffle : « Ah mon pauvre… j'peux plus arquer». Et il est resté quelques secondes immobile à regarder les haricots pousser, avec cet air étrange des hommes qui constatent que leur corps vieillit sans demander l'autorisation.
 
 ## Pour aller plus loin
 

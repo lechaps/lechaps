@@ -1,6 +1,8 @@
 # Trasse ou trace
 
-La **trasse**, ou **trace**, c'est la haie qui sépare deux prés sans les fâcher tout à fait : un fouillis de branches, de ronces et d'aubépines où les oiseaux logent gratis, où les lapins négocient leurs passages clandestins et où les enfants laissent volontiers un morceau de culotte. Elle marque la limite, certes, mais une limite vivante, changeante, fleurie au printemps, rousse à l'automne, jamais aussi bête ni aussi définitive qu'un mur.
+La **trasse**, ou **trace**, c'est la haie qui sépare deux prés sans les fâcher tout à fait. Un fouillis de branches, de ronces et d'aubépines où les oiseaux logent gratis, les lapins passent en fraude et les gamins acquittent un modeste droit de passage en morceaux de pantalon.
+
+Elle marque la limite, certes, mais une limite vivante, changeante, blanche d'aubépine au printemps, lourde de mûres à la fin de l'été, rousse en automne, avec tout un hiver de nids déserts dans les branches. Jamais aussi bête ni aussi définitive qu'un mur. C'est une bien jolie manière de séparer les hommes que de leur donner des mûres à cueillir chacun de son côté.
 
 ## Exemple
 

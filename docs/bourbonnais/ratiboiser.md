@@ -1,6 +1,8 @@
 # Ratiboiser
 
-**Ratiboiser**, c'est couper, tailler, raccourcir avec une vigueur qui ne laisse guère de place aux états d'âme. On ratiboise une haie devenue trop large, un arbre qui prend ses aises ou une chevelure confiée à quelqu'un dont la main s'est montrée plus enthousiaste que prévu. Le résultat est net, court, parfois franchement rasibus : ce qui dépassait ne dépasse plus, et même ce qui ne gênait personne a souvent disparu dans l'opération.
+**Ratiboiser**, c'est couper, tailler, raccourcir avec une vigueur qui ne laisse guère de place aux états d'âme. On ratiboise une haie devenue trop large, un arbre qui prend ses aises ou une chevelure confiée à un coiffeur qui semble entretenir avec le cheveu une vieille rancune personnelle.
+
+Le résultat est net, court, parfois franchement rasibus. Ce qui dépasse ne dépasse plus, et même ce qui ne gêne personne disparaît dans l'opération. Qu'il s'agisse d'une haie ou d'un gamin, l'auteur du massacre dispose heureusement d'une formule qui le dispense de toute responsabilité. « Bah, ça repousse ! »
 
 ## Exemple
 

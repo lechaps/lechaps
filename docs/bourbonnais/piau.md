@@ -1,6 +1,8 @@
 # Piau
 
-La **piau**, c'est la peau : celle des mains fendillées par le froid, des genoux râpés dans les chemins, des pommes qu'on épluche trop fin ou du lait qui fait une fine croûte en refroidissant. Le mot est plus rude, plus charnel que son cousin français ; il colle aux doigts, aux bêtes, aux saisons. On naît avec sa **piau**, on la tanne au soleil, on l'écorche parfois, et l'on finit par y porter toute son histoire, rides, cicatrices et coups de soleil compris.
+La **piau**, c'est la peau. Celle des mains fendillées par le froid, des genoux râpés dans les chemins, des pommes que le grand-père épluche d'un seul ruban et du lait qui se ride doucement dans le bol du matin. Le mot est plus rude, plus charnel que son cousin français. La *peau* connaît les crèmes, les parfums et les caresses. La **piau** connaît plutôt les ronces, le fil de fer, le manche de la pioche et le savon de Marseille dans les crevasses.
+
+On naît avec sa **piau**, on la tanne au soleil, on l'écorche, on la rapièce et l'on finit par y porter toute son histoire. Les anciens écrivent rarement leurs mémoires. Il suffit parfois de leur regarder les mains pour en lire quelques chapitres.
 
 ## Exemple
 

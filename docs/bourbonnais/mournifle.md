@@ -1,6 +1,8 @@
 # Mournifle
 
-Une **mournifle**, c'est une gifle, une claque administrée sur la figure avec le plat ou le revers de la main. Le genre de ponctuation qui met brutalement fin à une phrase, à une insolence ou à une carrière diplomatique. Le mot fait déjà entendre le coup : ça part du museau, ça nifle, ça claque, et l'orgueil arrive par terre une seconde avant la casquette.
+Une **mournifle**, c'est une gifle, une claque administrée sur la figure avec le plat ou le revers de la main, selon les circonstances et la position respective des interlocuteurs. Le genre de ponctuation qui met brutalement fin à une phrase, à une insolence ou à une carrière diplomatique.
+
+Il y a dans **mournifle** un grondement qui prend son élan au fond de la gorge et une fin de mot qui arrive en pleine figure. Ça siffle, ça claque et l'amour-propre arrive par terre une seconde avant la casquette. Le principal inconvénient de la **mournifle** tient à ce que celui qui la reçoit possède généralement tout le matériel nécessaire pour la rendre.
 
 ## Exemple
 
@@ -10,7 +12,7 @@ Une **mournifle**, c'est une gifle, une claque administrée sur la figure avec l
 
 ## On dit aussi
 
-Mornifle, gifle, claque, taloche
+Mornifle, gifle, claque, [taloche](./taloche.md), [bigne](./bigne.md)
 
 ## Pour aller plus loin
 

@@ -24,3 +24,4 @@ En plus, voici quelques liens utiles :
 * [Grammaire et dictionnaire du patois bourbonnais (Paul Duchon, 1904)](https://archive.org/details/grammaireetdicti00duchuoft){ target="_blank" }
 * [Commune de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
 * [dictionnaire bourbonnais le parler de Diou](https://projetbabel.org/diou/)
+* [Argoji](https://www.argoji.net/argot/Argoji.php)

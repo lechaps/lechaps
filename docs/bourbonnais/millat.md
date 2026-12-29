@@ -1,6 +1,8 @@
 # Millat
 
-Le **millat**, c'est le clafoutis bourbonnais : une pâte épaisse de farine, de lait, d'œufs et de sucre, dans laquelle on jette des greutes ou des prunes, en leur laissant les noyaux, parce qu'autrefois on avait de bonnes dents et de la patience. Rien à voir, donc, avec une danse marseillaise : on peut danser le Mia, certes, mais le millat, lui, se mange assis, de préférence après refroidissement et avant que les gourmands ne découvrent le plat.
+Le **millat**, c'est le clafoutis bourbonnais, une pâte épaisse de farine, de lait, d'œufs et de sucre dans laquelle on jette généreusement des *greutes* ou des prunes. On laisse les noyaux, paraît-il, pour donner du goût. L'hypothèse selon laquelle la cuisinière en aurait également plein le cul de dénoyauter quatre kilos de cerises mérite toutefois d'être examinée.
+
+La pâte gonfle, dore, se creuse en refroidissant autour des fruits, et la cuisine prend cette odeur de lait chaud, de sucre cuit et de cerises qui donne aux après-midi de juin une longueur insupportable. À Marseille, on danse le Mia. Dans le Bourbonnais, on mange le **millat**. Les deux activités nécessitent un certain sens du rythme, notamment pour l'évacuation des noyaux.
 
 ## Exemple
 
@@ -14,7 +16,7 @@ Clafoutis
 
 ## Souvenir
 
-Je me souviens du millat posé au milieu de la table, encore tiède, avec ses greutes qui perçaient la pâte comme des perles rouges. On nous répétait de faire attention aux noyaux, puis les adultes mordaient dedans en parlant, preuve que les conseils sont surtout destinés aux enfants. La pâte avait pris le jus des cerises, un peu aigre, un peu sucré, et collait légèrement aux dents. Il n'en restait jamais pour le lendemain ; la tradition a parfois bon dos, mais elle a surtout bon appétit.
+Je me souviens du millat posé au milieu de la table, encore tiède, avec ses greutes qui perçaient la pâte comme des perles rouges. On nous répétait de faire attention aux noyaux, ce qui n'empêchait pas les adultes de croquer dans leur part tout en parlant, preuve que les conseils sont surtout destinés aux enfants. La pâte avait pris le jus des cerises, un peu aigre, un peu sucré, et collait légèrement aux dents. Il n'en restait jamais pour le lendemain. La tradition a parfois bon dos, mais elle a surtout bon appétit.
 
 ### Recette
 

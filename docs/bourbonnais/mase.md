@@ -1,6 +1,8 @@
 # Mase ou Maze
 
-La **mase**, ou **maze**, c'est la fourmi, cette ouvrière à six pattes qui traverse la cour avec trois fois son poids sur le dos et pas une minute à perdre pour les états d'âme. Elle s'invite dans le sucre, monte à l'assaut des confitures, bâtit sous les pierres des empires minuscules et donne, sans jamais prononcer un mot, des leçons de travail à toute la maisonnée.
+La **mase**, ou **maze**, c'est la fourmi, cette petite ouvrière à six pattes qui traverse la cour en traînant une miette de pain dont les dimensions, toutes proportions gardées, vous obligeraient à rentrer chez vous avec la boulangerie sur le dos. Elle s'invite dans le sucre, monte à l'assaut des confitures et bâtit sous les pierres des empires minuscules. Une seule découvre le pot de confiture. Dix minutes plus tard, une route commerciale relie le pied du buffet à la quatrième dalle de la terrasse.
+
+La Fontaine nous la présente comme un modèle de prévoyance. Il oublie de préciser avec quelle régularité elle constitue ses provisions dans le garde-manger des autres.
 
 ## Exemple
 

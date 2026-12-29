@@ -1,6 +1,10 @@
 # Giole
 
-Une **giole**, c'était une cage de grillage sans fond, retournée sur la terre pour garder la poule et ses poussins à l'abri des renards, des fouines et de tous les maraudeurs à museau pointu qui considéraient la basse-cour comme un restaurant sans addition. On la déplaçait dans les chaumes après la moisson, afin que la mère et sa nichée picorent sans s'éparpiller ni finir au menu d'un prédateur. Le vrai nom était *crenne*, mais **giole** exprime mieux l'enfermement, le grillage et cette justice sommaire de basse-cour où huit jours de captivité suffisaient, paraît-il, à rendre appétissant ce qu'on refusait la veille.
+Une giole, c'est une cage de grillage sans fond, qu'on pose à même la terre pour garder la poule et ses poussins à l'abri des renards, des fouines et de tous les maraudeurs à museau pointu qui considèrent la basse-cour comme un restaurant sans addition.
+
+Après la moisson, on déplace la petite famille dans les chaumes encore chauds, parmi les brins de paille, les grains oubliés et cette poussière blonde qui sent tout un mois d'août. La poule gratte, picore, appelle, rassemble, recompte et recommence, avec les inquiétudes d'une mère de famille nombreuse dont tous les enfants sont jaunes et rigoureusement identiques. Quand le terrain est épuisé, on avance la **giole** de quelques mètres.
+
+Le nom consacré est crenne. La poule, si on lui demande son avis, opte vraisemblablement pour **giole**. Voilà tout de même une curieuse conception de la justice. On enferme la poule et on laisse courir le renard et la fouine. Reste le propriétaire, dont les intentions à long terme méritent également d'être examinées.
 
 ## Exemple
 
@@ -14,7 +18,7 @@ Crenne, cage à poule, mue
 
 ## Souvenir
 
-À la cantine de mon village, c'était Jean-Pierre, le cantonnier, qui nous gardait pendant le repas. Les enfants étant généralement moins sensibles que les adultes aux plaisirs de la bouche, nous examinions certains plats avec la méfiance de diplomates devant un traité mal rédigé. Quand Jean-Pierre avait épuisé la patience, la persuasion et probablement tout espoir dans l'avenir de la jeunesse, il lançait son ultime argument gastronomique : « T'en manges pas ? Ah, j'te jure, huit jours sur une giole, j'te garantis qu't'en mangerais ! » La démonstration manquait peut-être de douceur, mais elle avait le mérite d'être claire : la faim, elle, ne faisait pas la difficile.
+À la cantine de mon village, c'était Jean-Pierre, le cantonnier, qui nous gardait pendant le repas. Nous avions, comme beaucoup de gamins, des convictions gastronomiques assez fermes, surtout lorsqu'il s'agissait de ce que nous ne voulions pas manger. Quand Jean-Pierre avait épuisé sa patience, ses arguments et probablement tout espoir dans l'avenir de la jeunesse, il lançait son ultime argument gastronomique : « T'en manges pas ? Ah, j'te jure, huit jours sur une giole, j'te garantis qu't'en mangerais ! » La méthode était certes expéditive, mais Jean-Pierre avait au moins cette certitude : la faim ne faisait pas la difficile.
 
 ## Pour aller plus loin
 

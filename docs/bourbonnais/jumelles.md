@@ -1,6 +1,8 @@
 # Jumelles
 
-**Les jumelles** , c'est la paire de lunettes, celle qu'on cherche partout alors qu'elle trône sur le nez, privilège réservé aux grands distraits et aux vieillards de haute école. Le mot donne aux lunettes des airs d'instrument d'exploration, comme si lire le journal, enfiler une aiguille ou reconnaître le voisin au bout de la cour exigeait soudain les compétences d'un capitaine au long cours. Sans ses jumelles, on entre dans le domaine de la présomption d'identité : les visages deviennent des taches, les lettres se mélangent, et le monde entier prend cette politesse floue des gens qu'on n'est pas certain de vouloir saluer.
+Les **jumelles**, c'est la paire de lunettes, celle qu'on cherche dans toute la maison avec une mauvaise humeur croissante à l'égard des gens qui déplacent vos affaires, jusqu'à ce qu'on la retrouve sur son nez. Le mot donne aux lunettes des airs d'instrument d'exploration. On les chausse avec le sérieux d'un capitaine au long cours scrutant l'horizon, pour découvrir, au terme de l'expédition, que les vaches du voisin sont encore dans les betteraves.
+
+Sans ses jumelles, on entre dans le domaine de la présomption d'identité. Les visages deviennent des taches, les lettres se mélangent et le monde entier prend cette politesse floue des gens qu'on n'est pas certain de vouloir saluer. L'affaiblissement de la vue présente néanmoins quelques avantages. Il permet de ne plus reconnaître certains imbéciles sans qu'on puisse raisonnablement vous en tenir rigueur.
 
 ## Exemple
 

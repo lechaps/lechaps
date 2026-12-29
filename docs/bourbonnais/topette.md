@@ -1,6 +1,8 @@
 # Topette
 
-La **topette**, c'est ce demi-litre de rouge qu'on emporte aux champs, indemnité officieuse accordée aux reins pour services rendus à la terre. Elle voyage avec le pain et le casse-croûte, puis attend à l'ombre d'une haie, parfaitement consciente que la défaillance de la mémoire n'a jamais été une complication de la soif. Au bout de quelques rangs, quelqu'un déclare qu'il fait chaud. Constat météorologique irréfutable, qui vaut autorisation immédiate de déboucher. On boit une gorgée, puis une autre, par souci de vérification, et le travail accompli prend soudain des proportions remarquables. Quant au demi-litre, chacun jure n'y avoir prélevé qu'un rien. Quand la topette revient vide, il faut bien se rendre à l'évidence : le vin s'est évaporé. On accuse le soleil. Il parait qu'il boit à l'œil.
+La **topette**, c'est ce demi-litre de rouge qu'on emporte aux champs, indemnité officieuse accordée aux reins pour services rendus à la terre. Elle voyage avec le casse-croûte, puis attend à l'ombre d'une haie, parfaitement tranquille, l'amnésie ne figurant pas parmi les complications habituelles de la soif.
+
+Au bout de quelques rangs, quelqu'un déclare qu'il fait chaud. Constat météorologique irréfutable, qui vaut autorisation immédiate de déboucher. On boit une gorgée, puis une autre, par souci de vérification. On se retourne pour contempler le travail accompli et l'on s'étonne sincèrement d'en avoir tant fait. Quand la topette revient vide, chacun jure n'avoir bu qu'une goutte. Il faut avoir travaillé aux champs pour savoir combien peu de gouttes contient un demi-litre.
 
 ## Exemple
 

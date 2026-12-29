@@ -1,6 +1,8 @@
 # Rapiat
 
-Un **rapiat**, c'est un radin, un de ces particuliers qui ouvrent leur porte-monnaie comme on entrouvre un tombeau égyptien : rarement, avec précaution, et dans la crainte qu'un trésor ne s'en échappe. Il compte les sous, surveille les parts, coupe les ficelles en quatre pour en conserver trois bouts et trouve toujours qu'on a mis trop de café dans la cafetière (surtout lorsque c'est lui qui régale). Le mot est dur, moqueur, mais précis : le **rapiat** ne manque pas forcément d'argent ; il souffre seulement de le voir circuler, cette maladie-là ne figurant toujours pas au remboursement de la Sécurité sociale.
+Un **rapiat**, c'est un radin, un de ces particuliers qui ouvrent leur porte-monnaie comme on entrouvre un tombeau égyptien, rarement, avec précaution, et dans la crainte qu'un trésor ne s'en échappe. Il compte les sous, surveille les parts, conserve dans une boîte à biscuits les bouts de ficelle trop courts pour servir, mais encore beaucoup trop longs pour être jetés, et trouve toujours qu'on a mis trop de café dans la cafetière (surtout lorsque c'est lui qui régale).
+
+**Le rapiat** ne manque pas forcément d'argent. Il souffre seulement de le voir circuler, surtout lorsqu'il connaît personnellement le point de départ.
 
 ## Exemple
 

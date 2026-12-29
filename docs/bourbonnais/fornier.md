@@ -1,6 +1,10 @@
 # Fornier
 
-**Fornier**, c'est quitter le nid. L'oiseau fornie quand ses ailes le portent enfin au-delà de la branche ; le jeune, lui, quand il abandonne la maison familiale avec trois cartons, deux casseroles et cette assurance magnifique de ceux qui n'ont encore jamais payé le chauffage. Le mot dit le départ sans grands violons : on a grandi, on s'en va, la chambre se vide et la mère trouve soudain le couloir bien silencieux. Fornier, c'est prendre son vol, même lorsqu'on commence par atterrir dans un studio mal chauffé, entre une chaise bancale et des pâtes pour la semaine.
+**Fornier**, c'est quitter le nid. L'oisillon fornie quand il se risque enfin hors du nid, avec ce mélange de témérité et d'incompétence qui préside à la plupart des grandes entreprises de la jeunesse. Le jeune homme, lui, fornie avec trois cartons, deux casseroles et cette assurance magnifique de ceux qui n'ont encore jamais payé le chauffage.
+
+Le mot dit le départ sans grands violons. On grandit, on s'en va, la chambre se vide et la mère trouve soudain le couloir bien silencieux. Le père, qui réclame depuis quinze ans qu'on ferme les portes sans les claquer, tend l'oreille dès qu'il en entend une.
+
+**Fornier**, c'est voler de ses propres ailes. On quitte la maison avec de grands projets, des rêves plein la tête et la ferme intention de ne rien devoir à personne. On repart le dimanche suivant avec six œufs, un poulet, deux bocaux de haricots verts et cinquante euros que le père vous glisse dans la poche en recommandant de ne rien dire à la mère, qui vient d'en faire autant.
 
 ## Exemple
 

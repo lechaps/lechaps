@@ -1,6 +1,10 @@
 # Bregniace ou bergniace
 
-Quand ça **bergniace**, inutile d'attendre le bulletin météo : le ciel est déjà en train de préparer une saloperie. L'air devient lourd, les arbres frémissent sans vent, les chiens regardent au loin comme s'ils avaient vu passer le diable en sabots. Ce n'est pas encore franchement l'orage, non. C'est pire, presque. Cette minute suspendue où les champs et les bois semblent retenir leur respiration avant de se faire rincer la figure à grands coups de flotte et de tonnerre. Les anciens connaissaient ça par cœur. Eux, ils lisaient les nuages comme d'autres lisent le journal, avec cette science instinctive des gens qui dépendent du ciel pour vivre et pour manger.
+Quand ça **bergniace**, inutile d'attendre le bulletin météo. Le ciel prépare une saloperie et il ne prend même plus la peine de s'en cacher. L'air devient lourd, les chemises collent au bonhomme, les peupliers montrent le dessous de leurs feuilles et les mouches, déjà peu recommandables en temps ordinaire, deviennent franchement insupportables. Les chiens regardent au loin comme s'ils avaient vu passer le diable en sabots.
+
+Ce n'est pas encore franchement l'orage, non. C'est presque pire. Cette minute suspendue où le ciel semble consulter le cadastre avant de choisir sa victime. La lumière jaunit, les bois s'assombrissent, la campagne entière se tait. Même les poules, qui ont pourtant un avis sur tout, suspendent leurs commentaires.
+
+Alors les anciens sortaient sur le pas de la porte, levaient le nez, examinaient longuement le couchant, la direction des nuages, les mouvements des arbres, et rendaient, après plusieurs minutes d'une expertise dont dépendait parfois le travail de toute une saison, leurs conclusions. « Ça bergniace. » Il y avait bien trois semaines qu'on réclamait de l'eau au bon Dieu. Il avait attendu qu'on fauche.
 
 ## Exemple
 
@@ -14,4 +18,4 @@ Le temps se gâte, ça menace, ça tourne à l'orage, ça se couvre
 
 ## Souvenir
 
-Je me souviens d'un après-midi où j'étais avec mon grand-père au jardin, chacun occupé à arracher des pommes de terre. Le soleil était encore là, mais la lumière avait changé d'un coup, devenue jaune et bizarre comme dans les vieux films de catastrophe. Lui s'est redressé lentement, le dos qui craquait comme une vieille porte, puis il a regardé vers les bois : « Houuuu… ça bergniace. Laisse tomber le bigot, on rentre. » À peine le temps de traverser la cour que l'orage éclatait sur les tôles du hangar avec un vacarme de fin du monde. Et pendant qu'on regardait la pleue tomber depuis la cuisine, mon grand-père buvait son verre de rouge avec ce sourire en coin des hommes qui avaient encore réussi à rentrer avant le ciel. Évidemment, j'avais eu droit au mien aussi…
+Cet après-midi-là, nous étions au jardin, mon grand-père et moi. Le soleil donnait toujours, mais la lumière avait pris cette drôle de couleur jaune qui précède les gros orages. Tout semblait avoir changé de teinte. Mon grand-père s'est redressé lentement, dans un craquement de reins, et a regardé du côté des bois. « Houuuu… ça bergniace. Laisse tomber, on rentre. » On avait tout juste traversé la cour que les premières grosses gouttes mitraillaient les tôles du hangar. Puis tout le ciel s'est mis à tomber. De la cuisine, on regardait la pleue noyer le jardin. Mon grand-père buvait son verre de rouge, avec ce sourire en coin des hommes qui avaient, une fois encore, réussi à rentrer avant le ciel. Évidemment, j'avais eu droit au mien aussi…

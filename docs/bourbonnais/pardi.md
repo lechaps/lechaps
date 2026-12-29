@@ -1,6 +1,8 @@
 # Pardi
 
-**Pardi**, c'est par Dieu (et il n'y en a qu'un par Dieu) passé par la bouche des gens, raccourci, poli par l'usage et débarrassé de ses habits du dimanche. On le lance pour approuver, s'étonner, protester ou rappeler une évidence qui, franchement, ne méritait pas qu'on dérange toute la théologie. Pardi que oui, pardi que non : deux syllabes bien plantées sur leurs sabots, et la discussion reprend avec Dieu pour témoin, même s'il n'avait rien demandé.
+**Pardi**, c'est « par Dieu », passé par la bouche des gens, raccourci, poli par l'usage et débarrassé de ses habits du dimanche. On le lance pour approuver, s'étonner, protester ou rappeler une évidence qui, franchement, ne mérite pas qu'on dérange toute la théologie.
+
+« Tu reprends un morceau de pâté ? Pardi ! » Voilà tout de même la plus haute autorité de la chrétienté associée à une décision qui relève essentiellement de la charcuterie. **Pardi** que oui, **pardi** que non. Deux syllabes bien plantées sur leurs sabots. On peut parfaitement ne plus mettre les pieds à l'église depuis trente ans et conserver avec le Bon Dieu d'excellentes relations grammaticales.
 
 ## Exemple
 

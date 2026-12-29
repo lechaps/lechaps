@@ -1,6 +1,8 @@
 # Siau
 
-Un **siau**, c'est un seau, le récipient à anse qu'on emportait au puits, à l'étable, au jardin ou partout où il fallait transporter de l'eau sans en répandre davantage sur ses pieds que dans l'auge. Dans le parler bourbonnais, les mots terminés en **-eau** prennent volontiers un **i** en chemin : le seau devient siau, comme si la langue elle-même avait mis l'anse au mot pour le porter plus facilement. Il pouvait être en fer-blanc, en bois, plus tard en plastique ; mais plein jusqu'au bord, il tirait toujours sur le bras avec la même honnêteté.
+Un **siau**, c'est un seau, le récipient à anse qu'on emporte au puits, à l'étable, au jardin ou partout où il faut transporter de l'eau sans en répandre davantage sur ses pieds que dans l'auge. Le Bourbonnais glisse volontiers un *i* dans ses *-eau*. La peau devient la *piau*, le seau devient le *siau*. Dans ce dernier cas, on croirait presque que la langue elle-même ajoute une anse au mot pour le porter plus facilement.
+
+Qu'il soit en bois, en fer-blanc ou en plastique, plein jusqu'au bord, il tire toujours sur le bras avec la même honnêteté. Les progrès de l'industrie permettent d'alléger considérablement le récipient. Pour l'eau, en revanche, la recherche piétine. Et lorsqu'on le repose enfin, il reste au creux de la main un petit croissant rouge, l'empreinte exacte du poids de l'eau.
 
 ## Exemple
 

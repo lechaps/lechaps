@@ -1,6 +1,6 @@
 # Niaquer
 
-**Niaquer**, c'est mordre, surtout lorsqu'une bête vous plante les dents avec cette franchise expéditive que les hommes remplacent, eux, par des courriers recommandés. Le chien niaque le mollet, l'oie niaque les doigts, la chèvre niaque tout ce qui dépasse : manche, ficelle et même l'assurance de celui qui se croyait à l'abri. Ce n'est pas toujours bien méchant, mais ça pince assez pour rappeler que, dans la cour, la diplomatie possède parfois des crocs.
+**Niaquer**, c'est mordre, avec cette franchise expéditive qui permet aux bêtes de régler en une fraction de seconde des différends qui occupent les hommes pendant trois générations. Le chien niaque le *molton*, la *menette* le bas du pantalon et l'oie, pourtant dépourvue de dents, obtient sur les doigts des résultats qui forcent l'admiration. Ce n'est pas toujours bien méchant, mais ça pince suffisamment pour rappeler que, dans une cour de ferme, la diplomatie possède parfois des crocs.
 
 ## Exemple
 

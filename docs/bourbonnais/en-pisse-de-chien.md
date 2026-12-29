@@ -1,6 +1,10 @@
 # En pisse de chien
 
-Être **en pisse de chien**, c'est être éparpillé (façon puzzle), abandonné sans ordre ni soin, bout-ci, bout-là, comme si chacun avait lâché son affaire à l'endroit précis où la fatigue lui était tombée dessus. Des outils en pisse de chien dans le jardin, ce sont une bêche couchée dans les salades, un râteau en travers du passage, une binette qui rouille sous la pluie et, quelque part, un manche dressé pour casser les reins du premier innocent. L'expression n'est pas distinguée, certes, mais elle peint admirablement le désordre : des négligences semées au hasard, avec cette désinvolture canine qui ne connaît ni rangement, ni remords, ni remise à outils.
+Être en **pisse de chien**, c'est être éparpillé (façon puzzle), abandonné sans ordre ni soin, un peu par-ci, un peu par-là, beaucoup n'importe où. Il suffit d'observer un chien en promenade pour apprécier la précision de l'expression. Un peu contre le portail, trois gouttes au pied du tilleul, une contribution modeste à la roue du tracteur. Le brave animal pourrait régler ses affaires contre le premier arbre venu, mais il sait qu'il reste encore deux cents mètres de chemin et une quantité de poteaux qui comptent sur lui.
+
+Des outils en **pisse de chien** dans le jardin, c'est une bêche couchée dans les salades, une binette qui rouille sous la pluie, un râteau sur le dos, les dents en l'air, qui attend patiemment qu'un imbécile lui fournisse l'énergie nécessaire pour se redresser. Chaque outil témoigne de l'endroit précis où la fatigue tombe sur son propriétaire. L'expression manque peut-être de distinction, mais elle peint admirablement cette désinvolture qui ne connaît ni rangement, ni remords, ni remise à outils.
+
+Il faut tout de même admirer ces jardiniers qui mettent un soin considérable à semer leurs salades en ligne et leur outillage à la volée.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Lisette
 
-La **lisette**, c'est le lézard, le discret locataire des vieux murs qui se chauffe sur les pierres avec l'immobilité satisfaite d'un rentier, puis disparaît dans une fente dès qu'un enfant approche avec ses grosses intentions. Le mot s'emploie familièrement pour nommer ce vif éclair d'écailles qui traverse les cours, les murets et les tas de bois aux beaux jours. La lisette ne fait pas de bruit, ne dérange personne et semble pourtant connaître toutes les cachettes de la maison.
+La **lisette**, c'est le lézard, le discret locataire des vieux murs qui se chauffe sur les pierres avec l'immobilité satisfaite d'un rentier, puis disparaît dans une fente à l'approche d'un enfent qui, depuis dix minutes, avance sur la pointe des pieds en respirant comme un cheval. Elle appartient aux pierres chaudes, aux joints de chaux, aux après-midi de juillet où le soleil écrase la cour et où même les mouches semblent réfléchir avant de se déplacer. Un petit éclair d'écailles traverse le muret. La **lisette** s'arrête, redresse la tête, vous examine de profil, puis retourne à ses occupations, dont la principale consiste manifestement à n'en avoir aucune.
+
+On passe son enfance à essayer de l'attraper et quarante années de cotisations à tenter de vivre comme elle.
 
 ## Exemple
 

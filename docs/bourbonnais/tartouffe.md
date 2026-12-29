@@ -1,6 +1,8 @@
 # Tartouffe
 
-La **tartouffe**, c'est la pomme de terre, la vraie reine du Bourbonnais : une souveraine crottée, ventrue, sans couronne ni protocole, mais capable de nourrir toute une maisonnée quand novembre gratte aux vitres. On la tire de terre, on la pèle au-dessus de l'évier, on la jette au four, dans la soupe ou sous la pâte, et elle revient toujours à table avec cette modestie des gens indispensables qui n'ont jamais réclamé leur portrait dans la salle du conseil municipal.
+La **tartouffe**, c'est la pomme de terre, la vraie reine du Bourbonnais. Une souveraine crottée, ventrue, sans couronne ni protocole, mais capable de nourrir toute une maisonnée quand novembre gratte aux vitres. On la *détape* à l'automne, on la fait rissoler dans la graisse, fondre dans la soupe et, pour les grandes occasions, on lui construit un palais de pâte avec une cheminée sur le dessus, par laquelle la crème fraîche vient lui présenter ses hommages.
+
+Molière, à une lettre près, en fait un hypocrite. Dans le Bourbonnais, on lui connaît surtout une remarquable franchise lorsqu'elle sort du four avec un peu de lard.
 
 ## Exemple
 
@@ -14,7 +16,7 @@ Patate, pomme de terre
 
 ## Souvenir
 
-Mon grand-père mangeait une tartouffe tous les jours, cuite au four jusqu'à ce que la peau se fripe et craque sous les doigts. Il l'ouvrait en deux, soufflait dessus, ajoutait une noix de beurre qui fondait aussitôt dans la chair brûlante, puis il mangeait sans parler. À côté, il y avait presque toujours un morceau de lard, épais, salé, avec ce gras transparent qui commençait à fondre au contact de la chaleur. Ça sentait la pomme de terre chaude, avec au fond cette odeur de terre qu'elle n'abandonne jamais tout à fait, la cendre et le lard. La tartouffe n'avait rien de noble, mais avec un morceau de lard à ses côtés, elle tenait parfaitement son rang.
+Mon grand-père mangeait une tartouffe tous les jours, cuite au four jusqu'à ce que la peau se fripe et craque sous les doigts. Il l'ouvrait en deux, soufflait dessus, ajoutait une noix de beurre qui fondait aussitôt dans la chair brûlante, puis il mangeait sans parler. À côté, il y avait presque toujours un morceau de lard, épais, salé, dont le gras transparent commençait à fondre. Ça sentait la cendre, le lard et la pomme de terre chaude, avec cette odeur de terre qu'elle n'abandonne jamais tout à fait. La tartouffe n'avait rien de noble, mais avec un morceau de lard à ses côtés, elle tenait parfaitement son rang.
 
 ## Pour aller plus loin
 

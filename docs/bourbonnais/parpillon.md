@@ -1,6 +1,8 @@
 # Parpillon
 
-Un **parpillon**, c'est un papillon. Mais rien que le mot lui donne déjà une autre façon de voler. Dans **parpillon**, on entend déjà un peu s'éparpiller, ce qui résume assez bien le programme de la bestiole. On l'imagine battre des ailes au-dessus des dahlias, entrer par la fenêtre de la cuisine, faire trois tours autour de l'ampoule et repartir sans avoir payé sa consommation. Le papillon appartient aux livres d'images. Le **parpillon**, lui, vole dans la cour.
+Un **parpillon**, c'est un papillon. Mais il suffit de lui glisser un *r* entre les ailes pour lui donner une tout autre façon de voler. Dans *parpillon*, on entend un peu *s'éparpiller*, ce qui résume assez bien le programme de la bestiole.
+
+Pour aller d'un dahlia à son voisin, distant d'une vingtaine de centimètres, il passe par les haricots, le puits et, lorsque le temps le permet, une partie de la commune. Il entre par la fenêtre de la cuisine, fait trois tours autour de l'ampoule et repart sans avoir payé sa consommation. Le papillon appartient aux livres d'images. Le **parpillon**, lui, vole dans la cour.
 
 ## Exemple
 

@@ -1,6 +1,10 @@
 # Écaler
 
-**Écaler**, c'est retirer ce qui enveloppe, ce qui couvre, ce qui protège ou ce qui gêne : la coquille d'un œuf dur, la peau fine d'une amande, la mince armure que la nature met autour de ses affaires pour qu'on ne vienne pas tout lui chipoter sans effort. On écale les œufs avec les doigts, en tapotant la coquille sur le bord de l'assiette, travail minutieux où le blanc apparaît dessous, lisse, fragile, presque trop propre pour finir sous la vinaigrette. Mais on peut aussi **s'écaler** la peau : un genou contre les cailloux, un coude sur le ciment, et voilà l'enfant ouvert en surface, pas massacré, non, mais suffisamment râpé pour réclamer justice, mercurochrome et compassion immédiate. Écaler, c'est donc enlever la peau, parfois volontairement, parfois parce que la cour vous a sauté dessus.
+**Écaler**, c'est débarrasser un œuf dur de sa coquille, une amande de sa peau et, plus généralement, les productions de la nature des précautions qu'elle prend contre notre appétit. On tapote l'œuf sur le bord de l'assiette, on glisse l'ongle sous la coquille et le blanc apparaît, lisse, fragile, presque trop propre pour finir sous la vinaigrette. Certains œufs se déshabillent avec une complaisance remarquable. D'autres, manifestement préparés à l'éventualité d'un siège, vous obligent à conquérir le blanc centimètre carré par centimètre carré.
+
+Mais on peut aussi s'**écaler** la peau. Un genou contre les cailloux, un coude sur le ciment, et voilà l'enfant ouvert en surface, pas massacré, non, mais suffisamment râpé pour réclamer justice, mercurochrome et compassion immédiate. Arrive alors le petit flacon rouge, qui permet aux mères de soigner trois centimètres carrés de peau en repeignant la moitié de la jambe. 
+
+Il faut parfois dix minutes pour **écaler** convenablement un œuf. Un genou, avec un peu d'élan, ne demande pas une seconde.
 
 ## Exemple
 
@@ -18,7 +22,9 @@ Peler, éplucher, [dépiauter](./dépiauter.md), écorcher, s'écorcher, se râp
 
 ## Souvenir
 
-Je me souviens des œufs durs qu'on écalait à table ou sur un coin d'évier, avec ces miettes de coquille qui collaient aux doigts comme s'ils voulaient encore défendre leur affaire. Mais le mot, chez moi, revient surtout par les genoux : mes genoux d'enfant, toujours devant, toujours premiers arrivés dans les gravillons, les marches, la cour, avec une confiance magnifique et parfaitement injustifiée. Je tombais souvent, trop souvent peut-être, assez pour que mes pantalons finissent avec des genouillères, ces pièces de tissu cousues comme des rustines sur ma carcasse de gamin casse-cou. Je rentrais la peau écalée, le chagrin au bord des yeux et cette fierté idiote des gamins qui confondent blessure et médaille. Les adultes regardaient ça vite fait, parlaient de désinfecter, de faire attention, de lever les pieds (vaste programme !) et moi j'apprenais que la vie avait des cailloux, des angles, et une curieuse obstination à viser toujours les mêmes endroits du corps.
+Je me souviens des œufs durs qu'on écalait à table ou sur un coin d'évier, avec ces petits morceaux de coquille qui s'obstinaient à nous coller aux doigts. Mais le mot, chez moi, revient surtout par les genoux. Mes genoux d'enfant, toujours devant, toujours les premiers à rencontrer les gravillons de la cour ou le bord d'une marche, avec une confiance magnifique et parfaitement injustifiée.
+
+Je tombais souvent, assez souvent pour que mes pantalons finissent presque tous avec des genouillères, ces pièces de tissu qu'on cousait là où mes aventures avaient eu raison de l'étoffe. Je rentrais la peau écalée, le chagrin au bord des yeux et cette fierté idiote des gamins qui confondent blessure et médaille. Les adultes regardaient ça vite fait, parlaient de désinfecter, de faire attention, de lever les pieds. Il faut croire que je ne les levais pas suffisamment : je réussissais presque toujours à m'écaler là où je n'avais pas encore fini de cicatriser.
 
 ## Pour aller plus loin
 

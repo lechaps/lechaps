@@ -1,10 +1,14 @@
 # Esquinter
 
-**Esquinter**, c'est abîmer sérieusement, mettre un objet à mal ou laisser une personne toute cabossée par un coup, une chute, le travail ou simplement cette vieille brute de vie quotidienne. On esquinte une porte en la forçant, un outil en s'en servant comme un sauvage, une veste dans les ronces ; mais on peut aussi s'esquinter le dos, le genou, l'épaule, voire la carcasse entière après une journée à porter plus lourd que son intelligence ne le recommandait. Le mot ne dit pas forcément que tout est fichu : seulement que ça a pris cher, que ça tire, que ça grince et qu'il faudra désormais négocier avec la douleur ou le bricolage.
+**Esquinter**, c'est abîmer sérieusement le matériel, qu'il s'agisse d'une brouette, d'une charrue ou du bonhomme chargé de les conduire. On *esquinte* une porte en la forçant, un outil en lui confiant le travail d'un autre, généralement celui qu'on possède aussi, mais qu'il faudrait aller chercher au fond de la grange.
+
+On peut également s'esquinter le dos, un genou, une épaule, voire la carcasse entière, à force de porter plus lourd que son intelligence ne le recommande. Les grandes catastrophes lombaires commencent assez souvent par une petite phrase prononcée avec une assurance magnifique : « Laisse, j'vais ben y arriver tout seul. »
+
+La différence entre un outil **esquinté** et son propriétaire tient essentiellement à la disponibilité des pièces détachées.
 
 ## Exemple
 
-*J'ai esquinté la brouette et j'me suis esquinté l'dos en voulant la r'lever.*
+*J'ai esquinté la brouette et du coup j'me suis esquinté l'dos en voulant la r'lever.*
 
 > « Dans une tentative aussi courageuse que techniquement discutable pour redresser ce véhicule à propulsion humaine, j'ai simultanément compromis son intégrité mécanique et gravement contrarié l'ensemble de ma charpente lombaire. »
 

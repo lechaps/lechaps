@@ -1,8 +1,10 @@
 # Treziaux ou terziaux
 
-Les **terziaux**, ce sont des assemblages de treize gerbes de blé dressés dans le champ, treize exactement, et comptez bien parce qu'ici la treizième ne vient pas faire tapisserie : elle fait toiture. On dispose d'abord trois gerbes, les épis tournés vers le centre, puis on poursuit l'édifice sur quatre hauteurs, trois par étage, douze au total avant de poser la dernière à l'envers sur les épis, afin de protéger les douze autres de la pluie. Voilà le couronnement : une gerbe qui coiffe ses consœurs, une reine des champs qui leur prête son pépin ; pour une fois que le treize porte bonheur, on ne va pas lui chercher des poux dans la paille.
+Les **terziaux**, ce sont des assemblages de treize gerbes de blé dressés dans le champ, treize exactement, et comptez bien parce qu'ici la treizième ne vient pas faire tapisserie. Elle fait toiture. On dispose d'abord trois gerbes, les épis tournés vers le centre, puis on poursuit l'édifice sur quatre hauteurs, trois par étage, douze au total, avant de poser la dernière à l'envers sur les épis, afin de protéger ses consœurs de la pluie. Voilà bien l'une des rares circonstances où les paysans, pourtant assez pointilleux sur les présages, trouvent que douze portent davantage malheur que treize.
 
-C'était toute une architecture de moisson, une affaire de bras, de soin, de sueur, pendant que le ciel, ce vieux salopard à responsabilités variables, préparait peut-être déjà sa tournée générale. Alors on liait, on portait, on montait, avec le blé qui vous râpait les poignets et sa chaleur sèche contre le ventre ; chaque terziau achevé avait des allures de victoire antique, sauf que César, lui, n'avait probablement pas autant de poussière dans le caleçon.
+C'est toute une architecture de moisson, une affaire de bras, de soin et de sueur, tandis qu'au-dessus des haies le ciel prend cette couleur de plomb qui fait lever les têtes et accélérer les bras. Alors on lie, on porte, on monte, avec le blé qui vous râpe les poignets et sa chaleur sèche contre le ventre.
+
+Treize gerbes, quatre étages, une toiture, pas un clou, pas une tuile. Et lorsque la pluie arrive, il ne reste généralement qu'un imbécile à découvert. Celui qui vient de construire la maison.
 
 ## Exemple
 

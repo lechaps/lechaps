@@ -1,6 +1,8 @@
 # Patouille
 
-La **patouille**, c'est la gadoue, la boue molle, grasse et collante qui s'attache aux bottes avec la ténacité d'un emmerdeur venu déjeuner et décidé à rester jusqu'au soir. Elle envahit les chemins, les cours, les entrées de maison, puis finit partout où elle n'était pas invitée : sur le pantalon, sous la chaise, dans la cuisine fraîchement lavée. La patouille, c'est de la terre qui a trop fréquenté la pluie et qui, depuis, ne sait plus se tenir.
+La **patouille**, c'est la gadoue, cette boue molle, grasse et collante dans laquelle on enfonce une botte avec une facilité qui ne laisse absolument rien présager des difficultés qu'on rencontre pour la récupérer. Elle remonte sur les côtés, fait quelques bulles autour du talon et vous rend le pied avec un bruit de baiser particulièrement humide. On se frotte les pieds sur l'herbe, on les racle sur le bord de la marche, on les essuie consciencieusement sur le paillasson. La patouille réserve néanmoins ses plus beaux morceaux pour le carrelage de la cuisine.
+
+On parle beaucoup de l'attachement du paysan à sa terre. En février, la réciproque devient franchement emmerdante. La patouille, c'est de la terre qui a trop fréquenté la pluie et qui, depuis, ne sait plus se tenir.
 
 ## Exemple
 

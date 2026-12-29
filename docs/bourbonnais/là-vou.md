@@ -1,8 +1,10 @@
 # Là-vou
 
-**Là-vou**, c'est « où ». Deux syllabes là où le français officiel se contente d'une seule. Mais justement il faut parfois un peu plus de mot pour savoir où l'on a fichu ses lunettes. Surtout quand on les a sur le nez. *Là-vou ?* Ça cherche un lieu, une cachette, un coin précis : là-vou t'as mis les clés, là-vou qu'il est parti, là-vou qu'elle a rangé le beurre. Et selon le ton, ça peut être une simple question ou le commencement d'une enquête criminelle familiale.
+**Là-vou**, c'est « où ». Deux syllabes là où le français officiel se contente d'une seule. Il faut dire que, lorsqu'on ignore absolument où l'on a foutu ses affaires, on n'est plus à une syllabe près. **Là-vou** ? Ça cherche un lieu, une cachette, un coin précis. **Là-vou** t'as mis les clés ? *Là-vou* qu'il est parti ? **Là-vou** qu'elle a rangé le beurre ? Et selon le ton, l'affaire prend une tout autre tournure. « **Là-vou** qu'est mon couteau ? » relève de la géographie. « **Là-vou** qu't'as encore foutu mon couteau ? » appartient déjà à la procédure pénale.
 
-Ce qui est admirable dans là-vou, c'est qu'on commence par dire « là » alors qu'on n'a précisément pas la moindre foutue idée de l'endroit. On ne demande pas « où » dans l'abstraction métaphysique des grands penseurs ; on veut savoir là, tout de suite, « à quel endroit ». Dans le buffet ? À la cave ? Sous le torchon ? Derrière le pot de moutarde que personne ne déplace depuis Rocard ? Le mot montre presque du doigt en même temps qu'il interroge.
+Ce qui est admirable dans **là-vou**, c'est qu'on commence par dire « là » alors qu'on n'a précisément pas la moindre foutue idée de l'endroit. Il y a dans cette première syllabe une assurance géographique que la seconde vient immédiatement démentir. Dans le buffet ? À la cave ? Sous le torchon ? Derrière le pot de moutarde que personne ne déplace depuis Rocard ? 
+
+**Là-vou** ? Il existe d'ailleurs une réponse universelle à cette question, d'une remarquable exactitude et d'une inutilité absolue. « Là où tu l'as laissé. »
 
 ## Exemple
 

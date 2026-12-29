@@ -1,6 +1,8 @@
 # Penoufle
 
-Une **penoufle**, c'est un morceau de tissu épais, roulé, mouillé et fixé au bout d'un manche pour nettoyer la sole du four à pain après qu'on en a retiré les braises. On la passe sur les dalles brûlantes pour chasser les cendres, la poussière noire et les derniers charbons, avant d'enfourner les miches. Ce n'est pas un chiffon de ménage, non : c'est l'huissier du fournil, celui qui fait place nette avant l'entrée solennelle du pain.
+Une **penoufle**, c'est un gros morceau de tissu qu'on roule, qu'on mouille et qu'on fixe au bout d'un manche, donnant ainsi à une vieille guenille une situation honorable dans la boulangerie. Une fois les braises retirées du four à pain, on passe la **penoufle** sur les dalles brûlantes pour en chasser les cendres, la poussière noire et les derniers charbons. Le linge humide siffle sur la pierre, une bouffée de vapeur chargée d'odeurs de suie et de bois brûlé vous monte au visage et, sous les derniers coups de manche, la sole retrouve sa couleur de terre cuite.
+
+La **penoufle**, c'est l'huissier du fournil. Elle chasse les derniers indésirables, fait place nette et se retire avant l'entrée solennelle du pain.
 
 ## Exemple
 

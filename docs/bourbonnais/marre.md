@@ -1,7 +1,8 @@
 # Mare ou marre
 
-La **mare**, ou **marre**, ce n'est pas ici la pièce d'eau où les grenouilles tiennent conseil jusqu'à des heures indues.  
-C'est aussi une houe, large, solide, un outil de terre fait pour biner, retourner les mottes, déchausser les pommes de terre et rappeler au jardin que l'homme entend encore lui imposer sa volonté, avec des résultats variables, surtout dans l'argile.
+Dans le Bourbonnais, on peut parfaitement laisser sa **mare** au bord de la mare. La première possède un manche, la seconde des grenouilles. La **mare**, ou **marre**, c'est une houe, large, solide, faite pour biner, retourner les mottes, déchausser les pommes de terre et rappeler au jardin que l'homme entend encore lui imposer sa volonté.
+
+Avec des résultats variables, surtout dans l'argile. Le premier coup sert à enfoncer la lame, le deuxième à la dégager et les trois suivants à remettre en question l'intérêt économique de produire soi-même ses pommes de terre. L'homme travaille la terre depuis quelques milliers d'années. Il suffit de regarder la forme du dos des anciens pour constater qu'elle ne reste pas les bras croisés.
 
 ## Exemple
 
@@ -15,7 +16,7 @@ Houe
 
 ## Souvenir
 
-Je revois mon grand-père partir au jardin avec la mare sur l'épaule, le manche poli par ses mains et le fer encore chargé d'une terre sèche de la veille. Il avançait entre les rangs de pommes de terre sans se presser, donnant chaque coup au bon endroit, comme s'il connaissait personnellement toutes les mottes du terrain. Moi, je voulais l'aider, mais je fatiguais davantage mes bras que je ne remuais la terre.
+Je revois mon grand-père partir au jardin avec la mare sur l'épaule, le manche poli par ses mains et le fer encore chargé d'une terre sèche de la veille. Il avançait entre les rangs de pommes de terre sans se presser, donnant chaque coup au bon endroit, comme s'il connaissait personnellement toutes les mottes du terrain. Moi, je voulais l'aider. J'avais beau y mettre toute mon énergie, la terre semblait moins fatiguée que moi.
 
 ## Pour aller plus loin
 

@@ -1,6 +1,8 @@
 # Pompe
 
-Une **pompe**, c'est un gâteau, au sens large et généreux du terme : une pâte levée, parfois sucrée, parfois enrichie de beurre, de fruits ou de quelque richesse sortie du garde-manger. Et puis il y a la **pompe aux gratons**, cousine salée, solide, parfumée, où les morceaux de porc viennent rappeler que la gastronomie bourbonnaise n'a jamais eu peur de la légèreté. Une pompe, ça se coupe en parts épaisses, ça se mange avec les doigts et ça fait aussitôt revenir les gens autour de la table, même ceux qui venaient seulement dire bonjour.
+Une **pompe**, c'est un gâteau, au sens large et généreux du terme, une pâte levée, parfois sucrée, agrémentée de fruits, de beurre et de cette unité de mesure propre aux bonnes cuisinières, le « encore un peu ». Et puis il y a la **pompe aux gratons**, cousine salée, solide, parfumée, où le cochon, décidément peu disposé à s'arrêter à la charcuterie, poursuit sa carrière dans la pâtisserie.
+
+Une **pompe**, ça se coupe en parts épaisses, ça se mange avec les doigts et ça fait aussitôt revenir les gens autour de la table, même ceux qui venaient seulement dire bonjour. La **pompe** se conserve plusieurs jours dans un torchon propre. Du moins, c'est ce qu'affirment les livres de cuisine, aucun témoin de la région n'ayant jamais pu confirmer l'expérience.
 
 ## Exemple
 

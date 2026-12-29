@@ -1,8 +1,8 @@
 # Ravauderie
 
-Une **ravauderie**, c'est le fruit d'une réparation entreprise avec davantage de conviction que de compétence. On a raccommodé, rapiécé, rafistolé avec les moyens du bord et une confiance parfois excessive dans les vertus du fil de fer. L'objet tient encore, certes, mais de travers, par habitude et peut-être par respect pour celui qui l'a réparé.
+Une **ravauderie**, c'est le fruit d'une réparation entreprise avec davantage de conviction que de compétence. On raccommode, on rapiéce, on rafistole avec les moyens du bord et une confiance parfois excessive dans les vertus du fil de fer. L'objet tient encore, certes, mais de travers, par habitude et peut-être par respect pour celui qui l'a réparé.
 
-Le mot peut aussi désigner une de ces pauvres saloperies dont on se demande moins à quoi elles servent que pourquoi on les garde. Arrivées au dernier chapitre de leur existence matérielle, plus tout à fait bonnes à servir, mais pas encore assez mortes pour qu'on se décide à les jeter La ravauderie, c'est la ruine avec une rustine.
+Le mot peut aussi désigner une de ces pauvres saloperies dont on se demande moins à quoi elles servent que pourquoi on les garde. Elles occupent cet entre-deux particulièrement encombré des maisons de campagne, entre le « ça peut toujours servir » et le « faudrait tout de même foutre ça en l'air ». La ravauderie, c'est la ruine avec une rustine.
 
 ## Exemple
 

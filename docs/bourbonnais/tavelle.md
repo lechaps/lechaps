@@ -1,6 +1,8 @@
 # Tavelle
 
-La **tavelle**, c'est le bâton dont Guignol se sert pour rosser les autres marionnettes : un argument de bois qui abrège les discussions et ponctue les désaccords d'un grand coup sec. C'est aussi, dans un emploi plus laborieux, la barre qui permet d'actionner le tour d'une charrette. Du théâtre à la voiture, voilà donc un outil qui exige surtout une bonne poigne et assez peu d'éloquence. Et lorsqu'il sert à distribuer quelques horions, la **tisane de tavelles** est servie : remède ancien, sans sucre, sans ordonnance et généralement administré à un patient qui n'avait rien demandé.
+La **tavelle**, c'est le bâton dont Guignol se sert pour rosser les autres marionnettes, un argument de bois qui abrège les discussions et ponctue les désaccords d'un grand coup sec. En dehors de ses activités dramatiques, la **tavelle** gagne honnêtement sa vie en servant à actionner le tour des charrettes. Du théâtre à la ferme, voilà donc un outil qui exige surtout une bonne poigne et assez peu d'éloquence.
+
+Et lorsqu'elle sert à distribuer quelques horions, on parle de **tisane de tavelles**, remède ancien, sans sucre ni ordonnance, qui présente cette particularité, assez rare en herboristerie, de faire apparaître les bleus au lieu de les faire disparaître.
 
 ## Exemple
 

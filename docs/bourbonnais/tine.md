@@ -1,6 +1,8 @@
 # Tine
 
-La **tine**, c'est ce grand récipient de bois cerclé de fer qui sert à tout, parce qu'autrefois les objets n'avaient pas une fonction mais une carrière entière. On y transporte l'eau, le lait, parfois la vendange ; on y rince, on y trempe, on y verse ce qu'il faut bien mettre quelque part en attendant mieux. Lourde à vide, traîtresse une fois pleine, elle occupe la cour avec l'aplomb de celle qui sait pertinemment qu'on ne peut pas se passer d'elle. Pas élégante pour deux sous, mais on ne demande pas à un baquet de danser le quadrille.
+La **tine**, c'est ce grand récipient de bois cerclé de fer qui sert à tout, parce qu'autrefois les objets n'avaient pas une fonction mais une carrière entière. On y transporte l'eau, le lait, parfois la vendange. On y rince, on y trempe, on y verse ce qu'il faut bien mettre quelque part en attendant mieux.
+
+Lourde à vide, traîtresse une fois pleine, elle occupe la cour avec l'aplomb de celle qui sait pertinemment qu'on ne peut pas se passer d'elle. Pour la transporter, il faut apprendre à marcher au rythme de l'eau, laquelle possède rarement le même sens de la mesure que vous. On ne demande pas à une **tine** de danser le quadrille. En revanche, lorsqu'ils sont deux à la transporter, elle sait admirablement en faire exécuter les figures aux porteurs.
 
 ## Exemple
 

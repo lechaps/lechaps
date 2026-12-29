@@ -1,9 +1,10 @@
 # Gonfle
 
-Être **gonfle**, ou **gonf'e**, c'est être saoul, bien chargé, avec les idées qui flottent, les jambes qui prennent des initiatives et la parole qui se découvre soudain des talents d'orateur. Le mot dit moins l'ivrognerie que cet état d'expansion générale où l'homme, rempli de vin, de certitudes et d'amitié pour des gens qu'il connaît à peine, devient plus large que nature. Jusqu'au moment où le banc, la haie ou le fossé lui rappellent les lois élémentaires de la gravitation.  
-Mais on peut aussi être **gonfle** après avoir trop mangé : le ventre tendu, la ceinture devenue ennemie personnelle et l'impression d'avoir avalé le repas, la nappe et peut-être un convive avec.  
+Être **gonfle**, ou **gonf'e**, c'est être saoul, bien chargé, avec les idées qui flottent, les jambes qui prennent des initiatives et la parole qui se découvre soudain des talents d'orateur. Le mot dit moins l'ivrognerie que cet état d'expansion générale où l'homme, rempli de vin, de certitudes et d'amitié pour des gens qu'il connaît à peine, devient plus large que nature. Son horizon intellectuel s'élargit considérablement tandis que le chemin du retour, lui, paraît avoir rétréci.
 
-Dans les deux cas, l'homme est plein (plein de vin ou plein de nourriture) et son organisme lui fait comprendre, avec une franchise toute paysanne, qu'il aurait pu s'arrêter un verre ou une assiette plus tôt.
+Mais on peut aussi être **gonfle** après avoir trop mangé. Le ventre est tendu, la ceinture devenue ennemie personnelle et le dernier bouton du pantalon assume à lui seul des responsabilités qui relèvent normalement du génie civil. On a l'impression d'avoir avalé le repas, la nappe et peut-être un convive avec.
+
+Dans les deux cas, il reste parfaitement convaincu que le dernier verre ou la dernière part ne sont pour rien dans son état. C'est l'avant-dernier qui mérite réflexion.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Sanguette
 
-La **sanguette**, c'est le sang de la volaille recueilli aussitôt après l'abattage, assaisonné puis frit à la poêle jusqu'à former une galette sombre, ferme sur les bords, encore tendre au milieu. C'était une cuisine sans gaspillage, immédiate, presque solennelle : rien de la bête ne devait être perdu, pas même cette chaleur rouge qui quittait à peine le corps. Le nom peut aujourd'hui faire reculer les délicats d'un demi-pas ; autrefois, on y ajoutait un peu d'oignon, d'ail, de vinaigre ou de persil, et l'on mangeait cela bien chaud, sans discours nutritionnel ni photographie pour les réseaux sociaux, ce qui reposait considérablement la nourriture.
+La **sanguette**, c'est le sang de la volaille recueilli aussitôt après l'abattage, assaisonné puis frit à la poêle jusqu'à former une galette sombre, ferme sur les bords, encore tendre au milieu. Il y a quelque gravité dans cette cuisine des premiers instants, où rien de la bête ne se perd, pas même cette chaleur rouge qui vient à peine de la quitter.
+
+Le nom fait parfois pâlir ceux qui entretiennent avec la volaille des relations exclusivement fondées sur le blanc de poulet. On y ajoute un peu d'oignon, d'ail, de persil, une pointe de vinaigre, et l'on mange cela bien chaud. La **sanguette** bénéficie d'ailleurs d'une traçabilité exemplaire. Un quart d'heure auparavant, le plat courait encore dans la cour.
 
 ## Exemple
 

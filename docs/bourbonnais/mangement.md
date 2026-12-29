@@ -1,6 +1,6 @@
 # Mangement
 
-Le **mangement**, c'est le repas, mais le repas qui a retroussé ses manches, appelé la famille, les amis et les proches et sorti les grandes assiettes. Ce n'est pas la tartine avalée debout entre deux portes : c'est le gueuleton préparé pour une occasion, avec de quoi nourrir les présents, les retardataires et deux ou trois personnes qu'on n'avait pas invitées mais qui passaient justement par là. Faire un mangement, c'est mettre la table au large, déboucher les bouteilles et laisser le temps s'asseoir avec tout le monde.
+Le **mangement**, c'est le repas qui retrousse ses manches, rallonge la table, convoque la parenté et va chercher les chaises jusque dans les chambres. Ce n'est pas la tartine avalée debout entre deux portes. C'est le gueuleton des grandes occasions, avec de quoi nourrir les présents, les retardataires et deux ou trois personnes qui passent justement par là. On attend douze personnes, on prépare pour vingt-quatre et l'on passe la matinée à s'inquiéter de savoir s'il y en aura assez. Par précaution, on fait cuire un poulet supplémentaire, « des fois que ». Faire un **mangement**, c'est mettre la table au large, déboucher les bouteilles et laisser le temps s'asseoir avec tout le monde.
 
 ## Exemple
 

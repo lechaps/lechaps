@@ -1,6 +1,8 @@
 # Lariflette
 
-Le **lariflette**, c'est le joyeux drille, le bon vivant, celui qui arrive avec le rire déjà prêt, la plaisanterie en bandoulière et cette façon d'alléger la pièce avant même d'avoir posé sa casquette. Il ne faut pas le confondre avec le simple bavard ni avec le cabotin de foire : le lariflette a du cœur dans la gaieté, de la malice sans venin, et souvent un verre à la main pour mieux soutenir l'édifice. C'est le compagnon qu'on aime garder à table, parce qu'il sait transformer un silence en histoire, une contrariété en plaisanterie, et parfois même un repas ordinaire en souvenir.
+Le **lariflette**, c'est le joyeux drille, le bon vivant, celui qui entre dans une cuisine avec sa casquette, ses histoires et suffisamment de bonne humeur pour en distribuer aux gens qui n'ont pas pensé à apporter la leur. Il a du cœur dans la gaieté, de la malice sans venin et souvent un verre à la main pour mieux soutenir l'édifice. Il sait transformer un silence en histoire, une contrariété en plaisanterie et parfois même un repas ordinaire en souvenir.
+
+Il ne faut surtout pas le confondre avec le *jargeot*. La différence se mesure assez facilement. Quand le premier des deux annonce son départ, on lui apporte son manteau. Au **lariflette**, on ressert un verre. On connaît des maisons où le vin est meilleur, le pâté plus fin et les chaises plus confortables. On retourne pourtant dîner là où il y a le **lariflette**.
 
 ## Exemple
 

@@ -1,19 +1,20 @@
 # Kroumir
 
-Le **kroumir**, c'est le vieux grincheux, l'ancien encroûté, celui dont les genoux grincent avant la porte et qui regarde les jeunes s'agiter avec la certitude inébranlable que le monde a commencé à mal tourner le jour où l'on a cessé de lui demander son avis. Toute nouveauté lui paraît suspecte, toute joie un peu bruyante mérite une remontrance, et le bon vieux temps avait surtout cet avantage que personne ne peut venir vérifier ce qu'il en raconte. Le mot se lance sur un ton moqueur, parfois franchement peu charitable : on vise moins le grand âge que le caractère fermé, les idées qui sentent le renfermé et cette façon de recevoir son prochain comme s'il venait réclamer de l'argent. Un kroumir, ça regrette hier, ça condamne aujourd'hui et ça se méfie déjà de demain.
+Le **kroumir**, c'est le vieux, le vraiment vieux, celui qui commence à avoir de l'ancienneté jusque dans les souvenirs des autres. Un bonhomme un peu agalé, dont les genoux grincent avant la porte, le dos s'arrondit et les différentes pièces constitutives ne semblent plus toutes bénéficier du même entretien. Il se lève en plusieurs fois, avec un temps de réflexion à mi-parcours, promène ses pantoufles dans la maison et possède cette manière particulière de pousser un soupir en s'asseyant, comme s'il venait de rentrer trois charretées de foin alors qu'il revient du buffet.
+
+Le mot est moqueur, un peu vachard, mais souvent affectueux. On le dit usé, fatigué, bon pour la réforme. Il assiste néanmoins avec une régularité préoccupante aux enterrements de ceux qui le trouvent bien diminué.
 
 ## Exemple
 
-*L'écoute pas, ce vieux kroumir, il trouve jamais rien d'bon à c'que font les jeunes.*
+*R'garde-moi c'vieux kroumir, il arrive quasiment pus à s'lever d'sa chaise, mais il voudrait encore nous apprendre à courir !*
 
-> « Notre estimable censeur considère toute initiative postérieure à sa jeunesse comme une regrettable erreur de civilisation, dont il entend bien nous faire personnellement porter la responsabilité. »
+> « Considère cet auguste représentant de la décrépitude locomotrice qui, bien qu’éprouvant les plus grandes difficultés à s’extraire de son siège, prétend encore dispenser à la jeunesse des leçons de vélocité. »
 
 ## On dit aussi
 
-Vieux grincheux, vieux ronchon, vieux rétrograde, vieux réac, vieux bougon
+Vieux, ancêtre
 
 ## Pour aller plus loin
 
 * [Kroumir, ancien emploi argotique : « voyou, malotru » - CNRTL](https://www.cnrtl.fr/definition/kroumir){ target="_blank" }
 * [Kroumir - Dictionnaire vivant de la langue française](https://dvlf.uchicago.edu/mot/kroumir){ target="_blank" }
-* [Kroumir, chausson porté dans les sabots - Académie française](https://www.dictionnaire-academie.fr/article/A9K0178){ target="_blank" }

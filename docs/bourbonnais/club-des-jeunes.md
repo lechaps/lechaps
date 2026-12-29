@@ -1,6 +1,8 @@
 # Club des jeunes
 
-Le **Club des jeunes**, c'est le club du troisième âge, mais rebaptisé avec cette ironie tendre que le bourbonnais manient mieux que les circulaires municipales. On dit ça pour les anciens qui se retrouvent à la salle des fêtes autour d'un café, d'une belote, d'un verre et de nouvelles du pays mâchées lentement comme du pain rassis. Des jeunes, donc. Mais des jeunes qui avaient déjà labouré la vie jusqu'au bout du champ, enterré deux ou trois illusions, usé des sabots, des genoux, des alliances, et qui continuaient pourtant de rire, de tricher aux cartes et de remettre le monde d'aplomb entre quatre chaises pliantes.
+Le **Club des jeunes**, c'est le club du troisième âge, une association dont les conditions d'admission exigent tout de même une certaine ancienneté dans la jeunesse. Les anciens se retrouvent à la salle des fêtes autour d'un café, d'une belote, d'un verre et des nouvelles du pays qui arrivent à l'état de rumeurs et repartent, deux heures plus tard, solidement documentées par des gens qui n'y étaient pas.
+
+Des *jeunes*, donc. Des jeunes qui ont déjà labouré la vie d'un bout à l'autre, enterré deux ou trois illusions, usé des sabots, des genoux et, pour certains, plusieurs alliances. Ils continuent de rire, de tricher aux cartes et de remettre le monde d'aplomb entre quatre chaises pliantes. D'ailleurs, quand l'un d'eux manque à l'appel, on demande rarement s'il est malade. On demande d'abord avec qui il est fâché. La jeunesse a ses susceptibilités.
 
 ## Exemple
 
@@ -14,4 +16,8 @@ Club du troisième âge, club des anciens, club des aînés
 
 ## Souvenir
 
-J'ai toujours aimé cette expression, parce qu'elle rendait leur jeunesse aux vieux sans leur demander la permission. On les voit au **Club des jeunes** bien peignés, bien chaussés, avec parfois une veste qu'on ne sort que pour les grandes occasions, les enterrements ou les concours de belote, ce qui dans certains villages releve du même protocole. Ils reviennent avec des histoires, des résultats de cartes, deux médisances tièdes et ce sourir tranquille de ceux qui ont encore une place quelque part. Moi, enfant, je trouvais drôle qu'on appelle jeunes ceux qui marchaient lentement ; plus tard, j'ai compris que la jeunesse, parfois, c'est simplement d'avoir encore quelqu'un avec qui rire.
+Mon grand-père était membre émérite du  **Club des jeunes**. Il aimait les voyages du club, mais je crois qu'il prenait presque autant de plaisir à les raconter qu'à les faire.
+
+À son retour, il était rarement question des monuments visités ou de la beauté des paysages. Ce qui méritait d'être raconté, c'était les réflexions entendues à table, les maladresses, les chamailleries et toutes ces broutilles qui, rapportées à sa manière, prenaient des proportions considérables. Il avait l'art de faire durer une histoire bien au-delà du temps qu'elle avait mis à se produire. Certaines revenaient d'ailleurs plusieurs fois, enrichies au fil des années de quelques détails dont je n'aurais pas juré qu'ils figuraient dans la première version.
+
+Moi, enfant, je trouvais ce nom de *club des jeunes* tellement drôle ; plus tard, j'ai compris que la jeunesse, parfois, c'est simplement d'avoir encore quelqu'un avec qui rire.

@@ -1,6 +1,10 @@
 # Courlis
 
-Le **courlis**, c'est l'oiseau des marais et des rivages, grand échassier à bec long, arqué comme une vieille serpe qui aurait choisi la poésie plutôt que le bois mort. Il marche dans les vasières avec des jambes de compas, l'air grave, maigre, tiré, presque administratif, comme s'il venait mesurer la solitude au bord de l'eau. Alors on en a fait une image pour parler des gens trop secs, trop longs, trop décharnés : **sec comme un courlis**, ça ne veut pas dire seulement maigre, ça veut dire qu'on pourrait presque vous entendre sonner dans le vent, entre deux roseaux et une mauvaise soupe.
+Le **courlis**, c'est l'oiseau des marais et des rivages, grand échassier au long bec arqué comme une vieille serpe qui aurait choisi la poésie plutôt que le bois mort. Il arpente les vasières sur ses jambes de compas, avec la gravité d'un géomètre chargé de mesurer la solitude au bord de l'eau. De toutes les qualités de l'oiseau, sa grâce, son élégance, la délicatesse de sa démarche, le Bourbonnais retient essentiellement qu'il n'y a pas grand-chose à manger dessus.
+
+Être sec comme un **courlis**, c'est donc être maigre, long, décharné, appartenir à cette catégorie de bonshommes chez qui la nature, visiblement satisfaite du travail accompli sur la charpente, ne juge pas nécessaire de s'éterniser sur les finitions. Des hommes tout en coudes, en genoux, en omoplates, dont la chemise possède, les jours de grand vent, une liberté de mouvement considérable.
+
+Le plus vexant, c'est que le bougre mange comme quatre. On le regarde reprendre du lard, saucer consciencieusement son assiette, attaquer le fromage et réclamer du pain. À la fin du repas, quelqu'un finit toujours par poser la question qui préoccupe toute la tablée depuis le potage : « Mais où qu'il y met ? »
 
 ## Exemple
 

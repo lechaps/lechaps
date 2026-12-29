@@ -1,6 +1,8 @@
 # Dominer
 
-**Dominer**, ce n'est pas seulement commander, régner, tenir les autres sous sa botte comme un empereur de pacotille. C'est plus intérieur, plus sournois, plus lourd : c'est quand une inquiétude vous occupe entièrement l'esprit, quand une peine s'installe dans la tête avec ses sabots crottés et refuse de sortir malgré les prières, le café, le travail et le bon sens des voisins. Une nouvelle, une absence, une peur pour les siens, et voilà que ça vous domine : ça vous tient, ça vous serre, ça vous grignotte la journée. Le mot est beau parce qu'il dit bien cette tyrannie discrète des soucis, ceux qui ne crient pas toujours mais qui prennent toute la place, comme une ombre assise à table.
+Le verbe **dominer** appartient d'ordinaire aux puissants. Dans le Bourbonnais, une mauvaise nouvelle suffit à s'en emparer. *« Ça me domine. »* Une absence, une contrariété, une peur pour les siens, et voilà qu'une inquiétude entre dans la tête avec ses sabots crottés, sans frapper, sans s'essuyer les pieds et sans préciser combien de temps elle compte rester. On a beau lui opposer les prières, le café, le travail et le bon sens des voisins, elle prend ses aises. Ça vous tient, ça vous serre, ça vous grignote la journée, ça vous écourte la nuit et ça trouve encore le moyen de se lever avant vous.
+
+Alors on fend du bois, on retourne le jardin, on répare une clôture. Les mains trouvent à s'occuper. La tête, cette grande désobéissante, retourne là où ça fait mal. Il y a des hommes capables de tenir une ferme, une maison, une famille et une paire de bœufs, et qu'une seule phrase, reçue un mauvais matin, suffit à tenir tout entiers. Le soir, on ferme les volets, on pousse le verrou, on vérifie que tout le monde est rentré. La peine aussi. On ne se souvient pourtant pas de lui avoir ouvert.
 
 ## Exemple
 
@@ -10,7 +12,7 @@
 
 ## On dit aussi
 
-Tourmenter, tracasser, inquiéter, travailler l'esprit, ronger, hanter
+Tourmenter, tracasser, inquiéter, travailler l'esprit, ronger, hanter, [gougner](./gougner.md)
 
 ## Pour aller plus loin
 

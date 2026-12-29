@@ -14,7 +14,7 @@ Accommoder, raccommoder, réparer, arranger, ajuster
 
 ## Souvenir
 
-Mon grand-père disait ça en soufflant un peu, jamais pressé : « Attends voir… on va bien y'adober. » Et, d'une manière ou d'une autre, ça finissait toujours par tenir. Pas forcément droit, pas forcément joli, mais assez solide pour continuer encore un peu. J'aimais cette confiance tranquille dans le mot, comme si rien n'était jamais complètement perdu tant qu'il restait un bout de ficelle ou de fil de fer, et quelqu'un pour essayer.
+Mon grand-père disait ça en soufflant un peu, jamais pressé : « Attends voir… on va bien y'adober. » Et, d'une manière ou d'une autre, ça finissait toujours par tenir. Pas forcément droit, pas forcément joli, mais assez solide pour continuer encore un peu : « ça f'ra bien la fin de l'exercice ». J'aimais cette confiance tranquille dans le mot, comme si rien n'était jamais complètement perdu tant qu'il restait un bout de ficelle ou de fil de fer, et quelqu'un pour essayer.
 
 ## Pour aller plus loin
 

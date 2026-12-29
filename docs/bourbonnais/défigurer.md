@@ -1,6 +1,8 @@
 # Défigurer
 
-**Défigurer**, dans le bourbonnais, ce n'est pas abîmer la figure de quelqu'un à coups de pelle ou  de variole. C'est dévisager, regarder quelqu'un en plein museau avec une insistance qui finit par lui froisser l'âme, comme si son visage était un avis d'imposition ou une bête curieuse ramenée de la foire. On **défigure le monde** quand on fixe les gens trop longtemps, trop fort, sans pudeur, avec cet œil planté qui fouille, qui soupèse, qui démonte la personne pièce par pièce sans même avoir demandé la clef de douze. C'est un mot parfait pour rappeler que le regard aussi peut manquer d'éducation.
+Dans le Bourbonnais, on peut **défigurer** un homme à quinze mètres, les deux mains dans les poches, sans même interrompre sa digestion. Nul besoin de coups de pelle ni de variole. Il suffit de le dévisager, de le regarder en plein museau avec une insistance qui finit par lui froisser l'âme. On *défigure* le monde avec cette minutie qu'on apporte à l'examen d'une vache avant de l'acheter, les convenances interdisant toutefois de vous soulever la lèvre pour vérifier l'état des dents. L'œil fouille, soupèse, inventorie, démonte le bonhomme pièce par pièce sans même avoir demandé la clef de douze.
+
+Au bout de quelques secondes, la victime passe une main sur sa joue, rectifie son col et s'inquiète de la présence éventuelle d'un morceau de persil entre ses incisives. Il arrive même qu'un honnête homme, parfaitement en règle avec sa conscience, éprouve soudain le besoin de vérifier sa braguette. Le français distingue soigneusement dévisager et **défigurer**. Le Bourbonnais, qui connaît les dégâts dont un regard est capable, trouve la distinction assez superflue.
 
 ## Exemple
 

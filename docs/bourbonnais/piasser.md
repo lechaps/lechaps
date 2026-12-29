@@ -1,6 +1,8 @@
 # Piasser
 
-**Piasser**, c'est quand la terre mouillée s'accroche aux chaussures, s'amasse sous les semelles et vous fabrique, pas à pas, des sabots de boue dont personne n'a passé commande. Avec la pluie, les chemins deviennent collants, les bottes doublent de poids, et l'on rentre dans la maison en rapportant la moitié du champ sous les pieds. Ça **piasse**, autrement dit la terre vous retient, vous suit, vous adopte.
+**Piasser**, c'est quand la terre mouillée s'accroche aux chaussures, s'amasse sous les semelles et vous fabrique, pas à pas, des sabots de boue dont personne n'a passé commande. À chaque enjambée, on gagne quelques millimètres, rarement les mêmes des deux côtés, ce qui donne au promeneur l'allure d'un homme qui descend un escalier dont personne d'autre ne soupçonne l'existence. On racle une botte contre l'autre, opération délicate qui consiste essentiellement à faire passer la propriété foncière du pied gauche au pied droit.
+
+Ça piasse. Autrement dit, la terre vous retient, vous suit, vous adopte. Il faut quelquefois un bâton pour lui faire comprendre qu'on ne partage pas ses sentiments.
 
 ## Exemple
 

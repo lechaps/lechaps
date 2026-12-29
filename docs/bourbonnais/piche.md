@@ -1,8 +1,8 @@
 # Piche
 
-Une **piche**, c'est une future poule, une jeune femelle qui n'a pas encore pondu son premier œuf. Elle a déjà l'allure, les plumes, les façons de faire, parfois même le caractère (parce que pour ce qui est de vous regarder de travers, certaines n'attendent pas la majorité) mais elle n'est pas encore entrée dans le grand ordre domestique de la ponte. Elle picore, elle grandit, elle fait ses classes.
+Une **piche**, c'est une future poule, une jeune femelle qui n'a pas encore pondu son premier œuf. Elle a déjà l'allure, les plumes, les façons de faire, parfois même le caractère (parce que pour ce qui est de vous regarder de travers, certaines n'attendent pas la majorité) mais elle n'est pas encore entrée dans le grand ordre domestique de la ponte. Elle picore, elle gratte, elle se promène, elle mange comme les grandes et bénéficie encore de cette merveilleuse période de l'existence où personne ne vous demande ce que vous rapportez à la maison.
 
-Il y a dans ce mot une manière très simple de situer la bête dans le temps. Pas besoin de date de naissance, de registre d'élevage ni de curriculum gallinacé : c'est une piche, donc elle n'a pas encore pondu. Et puis un matin, un œuf apparait dans la paille ; sans cérémonie, sans discours, la piche devient poule. Chez les bêtes comme chez les gens, certains passages de la vie tiennent parfois à quelques formalités.
+Dans la basse-cour, l'état civil tient peu de place. Pas besoin de date de naissance, de registre d'élevage ni de curriculum gallinacé. Un matin, un œuf apparaît dans la paille. La piche devient poule. Dès le lendemain, on s'inquiète de savoir pourquoi elle n'en pond pas un deuxième. Bienvenue dans le monde du travail.
 
 ## Exemple
 

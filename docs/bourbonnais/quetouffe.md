@@ -1,6 +1,8 @@
 # Quetouffe
 
-Une **quetouffe**, c'est une cloque, une ampoule, une boursouflure qui se lève sur la peau après une brûlure, un frottement ou la visite particulièrement réussie d'un insecte. Elle gonfle, elle tire, elle démange, et plus on vous recommande de ne pas y toucher, plus le doigt revient rôder autour avec la conscience professionnelle d'un inspecteur des travaux finis. Ce n'est souvent pas bien grave, mais la quetouffe sait occuper toute la conversation, surtout lorsqu'elle se trouve sur le talon, la main ou quelque autre endroit chargé de servir avant guérison.
+Une **quetouffe**, c'est une cloque, une ampoule, une boursouflure qui se lève sur la peau après une brûlure, un frottement ou la visite particulièrement réussie d'un insecte. Elle gonfle, elle tire, elle démange, et le doigt s'approche, animé de cette merveilleuse volonté de guérir qui consiste à aggraver méthodiquement son cas.
+
+On vous recommande de la laisser tranquille. Conseil admirable. Encore faudrait-il que quelqu'un lui recommande d'en faire autant.
 
 ## Exemple
 

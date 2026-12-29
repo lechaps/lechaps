@@ -1,6 +1,8 @@
 # Se taler
 
-**Se taler**, c'est d'abord s'abîmer sous l'effet d'un choc, d'une pression ou d'une chute : comme une pomme tombée du panier, une poire écrasée sous ses voisines ou une tomate qu'on a rouchée sans ménagement au fond du cageot. Le fruit reste entier, oui, mais sous la piau la chair a pris un coup, elle brunit, elle mollit, elle garde la marque : bref, il est **talé**, et il faudra le manger vite avant que le monde ne s'effondre autour du compotier. Par extension, et plus souvent par maladresse, une personne peut elle aussi se taler après un accident, une maladie ou un grand malheur. Elle se relève, elle continue, elle présente au monde son bon côté, comme on le fait des pommes un peu abîmées dans le compotier. Le mot ne dit pas seulement la blessure. Il dit ce qui ne revient jamais tout à fait comme avant.
+**Se taler**, c'est d'abord s'abîmer sous l'effet d'un choc, d'une pression ou d'une chute, comme une pomme tombée du panier, une poire écrasée sous ses voisines ou une tomate qu'on a *rouchée* sans ménagement au fond du cageot. Le fruit reste entier, oui, mais sous la *piau* la chair a pris un coup, elle brunit, elle mollit, elle garde la marque. Bref, le voilà **talé**, et chacun sait qu'il faut le manger en premier, admirable principe d'économie familiale qui consiste à se nourrir de fruits abîmés en attendant que les autres le deviennent.
+
+Les hommes aussi se talent. Certaines chutes ne leur écorchent même pas la peau. Un accident, une maladie, un grand malheur. On se relève, on continue, on présente au monde son bon côté, comme on le fait des pommes un peu abîmées dans le compotier. Le mot ne dit pas seulement la blessure. Il dit ce qui ne revient jamais tout à fait comme avant.
 
 ## Exemple
 

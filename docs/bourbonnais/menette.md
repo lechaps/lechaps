@@ -1,6 +1,8 @@
 # Menette
 
-Une **menette**, c'est une chèvre, mais dite comme ça elle entre aussitôt dans la famille. Et puis écoutez donc le mot : **me-nette**… il y a déjà dedans un bêlement, une plainte nasillarde, comme si la bête s'était elle-même chargée du baptême. La **menette**, donc, c'est du caractère sur quatre pattes, deux cornes et un regard de travers qui ferait passer un chameau pour un enfant de chœur. Elle grimpe où il ne faut pas, goûte ce qui ne lui appartient pas et proteste avec l'assurance magnifique de quelqu'un qui a toujours raison.
+Une **menette**, c'est une chèvre. Appelez-la chèvre, elle appartient au cheptel. Appelez-la menette, elle entre dans la famille. Et puis écoutez donc le mot. *Mêêê-nette…* Il y a déjà dedans un bêlement, une plainte nasillarde, comme si la bête s'était elle-même chargée du baptême.
+
+La **menette**, c'est du caractère sur quatre pattes, deux cornes et cette conviction profondément enracinée que la clôture concerne essentiellement les autres animaux. On lui abandonne trois hectares de prairie grasse. Elle passe la matinée à chercher par où sortir pour aller bouffer les quatre géraniums de la voisine. La chèvre de monsieur Seguin aspire à la liberté. La nôtre aussi, mais elle connaît personnellement l'emplacement du potager.
 
 ## Exemple
 

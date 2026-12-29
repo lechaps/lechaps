@@ -1,6 +1,8 @@
 # Rouain
 
-Un **rouain**, c'est une ornière, cette trace profonde que les roues creusent dans les chemins détrempés à force d'y passer, de s'y enfoncer et d'emporter un peu de terre à chaque voyage. Après la pluie, le rouain se remplit d'une eau brune dont on ignore la profondeur jusqu'au moment où la botte, la brouette ou la roue du tracteur s'y engage avec une confiance regrettable. Ce n'est qu'un creux dans le chemin, paraît-il ; mais quand on est pris dedans jusqu'au moyeu, le creux acquiert soudain l'importance géographique du Grand Canyon.
+Un **rouain**, c'est une ornière, cette trace profonde que les roues creusent dans les chemins détrempés à force de pétrir la glaise, d'écraser les cailloux et de repousser sur les côtés deux bourrelets de terre grasse. Après la pluie, le **rouain** se remplit d'une eau brune dont on ignore la profondeur jusqu'au moment où la botte, la brouette ou la roue du tracteur s'y engage avec une confiance regrettable. Ce n'est qu'un creux dans le chemin, paraît-il. Mais quand on est pris dedans jusqu'au moyeu, le creux acquiert soudain l'importance géographique du Grand Canyon.
+
+Bien avant que l'industrie automobile ne s'intéresse à la conduite autonome, le paysan bourbonnais dispose déjà de chemins qui tournent le volant à sa place.
 
 ## Exemple
 

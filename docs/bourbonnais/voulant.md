@@ -1,8 +1,10 @@
 # Voulant
 
-Le **voulant**, c'est une faucille, une serpette à manche court, l'outil qu'on tient près de soi, presque dans le poignet, pour couper l'herbe, les ronces, les tiges qui dépassent et tout ce que la nature produit avec cette obstination végétale qui transforme trois jours de pluie en déclaration de guerre.
+Le **voulant**, c'est une faucille, une serpette à manche court, une lame courbe qui travaille au bout du poignet pour couper l'herbe, les ronces, les tiges qui dépassent et tout ce que la nature produit avec cette obstination végétale qui transforme trois jours de pluie en déclaration de guerre.
 
-À ne pas confondre avec le gouillard, son grand cousin à manche long, qui travaille davantage à distance et avec des ambitions de fauche plus étendues. Le gouillard allonge le bras ; le **voulant**, lui, rapproche le travail de la main. L'un balaie, l'autre tranche. Et comme toujours avec les outils anciens, la différence tient à quelques dizaines de centimètres de bois, ce qui suffit largement à lancer une discussion autour d'un verre, même si chacun sait qu'il est déconseillé de boire au **voulant**.
+À ne pas confondre avec le **gouillard**, son grand cousin à manche long. Le gouillard permet de régler ses différends avec les ronces à une distance raisonnable. Le voulant exige qu'on fasse personnellement leur connaissance.
+
+Quelques dizaines de centimètres de bois les séparent, différence négligeable pour le botaniste, considérable pour les lombaires, ce qui suffit largement à lancer une discussion autour d'un verre, même si chacun sait qu'il est déconseillé de boire au **voulant**.
 
 ## Exemple
 

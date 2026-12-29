@@ -1,7 +1,10 @@
 # Bregot ou bergot
 
-Le **bregot**, c'est d'abord le frelon : cette espèce de torpille vivante qui déboule en bourdonnant comme un moteur mal réglé et qui suffit à vider une terrasse plus vite qu'une tempête de grêle. Un insecte impressionnant, brutal, avec ce vol lourd et nerveux qui donne immédiatement envie de reconsidérer ses activités extérieures. Les anciens le respectaient autant qu'ils le détestaient.  
-Et puis par un de ces glissements merveilleux dont le parler populaire a le secret, le mot a aussi fini par désigner le type qui venait récupérer les essaims. Le vieux connaisseur des abeilles, pas forcément apiculteur officiel avec diplôme et brochure pédagogique, non. Plutôt un homme patient, un peu mystérieux, qui arrivait avec un enfumoir bricolé, un chapeau improbable et cette tranquillité fascinante des gens capables de mettre les mains là où les autres hurlent et courent en moulinant des bras.
+Le **bregot**, c'est d'abord le frelon, un gros morceau d'aviation de campagne, rayé de jaune et de noir, avec le moteur devant et les emmerdements derrière. On l'entend avant de le voir. Un bourdonnement grave, épais, qui se rapproche, s'éloigne, revient, passe à hauteur d'oreille et provoque chez l'adulte normalement constitué une succession de gestes auxquels la danse contemporaine doit probablement beaucoup. Les anciens le respectaient autant qu'ils le détestaient. Certains poussaient même le respect jusqu'à lui abandonner leur place à table.
+
+Il y avait pourtant un autre **bregot** qu'on était bien content de voir arriver. C'était le bonhomme qu'on allait chercher lorsqu'un essaim d'abeilles pendait au pommier. Un vieux connaisseur, armé d'un enfumoir bricolé, d'un chapeau improbable et d'une remarquable tranquillité nerveuse. Il mettait les mains dans cette grappe bourdonnante sous les conseils avisés d'une demi-douzaine de spécialistes en apiculture, tous prudemment installés de l'autre côté de la haie.
+
+Le Bourbonnais avait tout de même eu cette idée admirable de donner le même nom à la bestiole qui faisait courir tout le monde et au seul bonhomme du canton qu'on n'avait jamais vu se presser.
 
 ## Exemple
 

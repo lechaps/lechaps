@@ -1,6 +1,8 @@
 # Imbranlable
 
-Être **imbranlable**, c'est être tellement saoul qu'on n'est plus capable de travailler. Le vin a pris toute la place, et le peu de bonne volonté qui reste ne sait plus retrouver les outils. Les bras sont là, les jambes aussi, mais chacun semble avoir reçu des instructions différentes. On était venu donner un coup de main ; on finit assis sur une marche, à expliquer comment il faudrait s'y prendre à ceux qui font la besogne. L'imbranlable peut encore avoir des idées, surtout sur le travail des autres, mais pour tenir une fourche, pousser une brouette ou simplement se lever sans négocier avec le mur, il faudra repasser. Le constat tombe alors, sec et sans appel : « Laisse-le donc, il est imbranlable. » Et la brouette attendra quelqu'un dont les deux jambes sont d'accord sur la direction.
+Être **imbranlable**, c'est être tellement saoul qu'on n'est plus en état de travailler. À ne pas confondre avec *inébranlable*, qui suppose une certaine stabilité, précisément ce qui manque au bonhomme. Le vin prend toute la place et le peu de bonne volonté qui reste ne sait plus retrouver les outils. On peut encore lui confier une fourche, à condition de ne tenir particulièrement ni à la fourche ni à celui qui travaille à côté.
+
+Venu donner un coup de main, le voilà assis sur une marche, prodiguant ses conseils à ceux qui travaillent, avec cette compétence souveraine que procure l'absence totale de participation. Le constat tombe alors, sec et sans appel. « Laisse-le donc, il est imbranlable. » Il ne faut d'ailleurs pas confondre l'imbranlable et le fainéant. Le premier retrouve généralement ses capacités de travail le lendemain.
 
 ## Exemple
 

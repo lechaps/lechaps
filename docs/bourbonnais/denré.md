@@ -1,6 +1,10 @@
 # Denré
 
-La **denré**, c'est le vaurien, le mauvais sujet, la sale graine qui vous donne envie de ranger l'argenterie, les œufs frais et la confiance humaine dans le même tiroir fermé à clef. Ce n'est pas seulement quelqu'un de désagréable ; c'est une **mauvaise denrée**, justement, un produit douteux de l'humanité, mal étiqueté, mal conservé, vendu sans garantie et probablement déjà tourné avant l'ouverture. Le mot a ce génie du parler bourbonnais : il condamne sans faire de discours, il soupèse l'individu comme une pomme de terre au marché, puis le repose dans le cageot des infréquentables avec un discret soupir de justice domestique.
+La **denré**, c'est le vaurien, le mauvais sujet, la sale graine qui vous donne envie de ranger l'argenterie, les œufs frais et la confiance humaine dans le même tiroir fermé à clef. À ne pas confondre avec le dagougneau. Le dagougneau vous perd votre brouette. La **denré** vous la revend.
+
+C'est une mauvaise **denrée**, justement, un produit douteux de l'humanité, de présentation parfois avantageuse, livré sans garantie et probablement déjà tourné dans son emballage d'origine. À la campagne, la traçabilité ne pose d'ailleurs aucun problème. On connaît le père, la mère, les grands-parents et jusqu'aux circonstances approximatives de la fabrication.
+
+Il suffit qu'un ancien, sur le pas de sa porte, laisse tomber un « Ah, c'est une **denré**, celui-là… » pour que l'individu soit examiné, soupesé, retourné et délicatement reposé dans le cageot des infréquentables. Le plus vexant pour le pays, c'est qu'il s'agit généralement d'une production locale, parfaitement identifiable, dont personne ne songe à réclamer l'appellation d'origine contrôlée.
 
 ## Exemple
 

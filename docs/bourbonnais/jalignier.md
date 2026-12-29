@@ -1,6 +1,8 @@
 # Jalignier
 
-Le **jalignier**, c'est le perchoir à poules, cette barre de bois où les volailles viennent se ranger pour la nuit, serrées les unes contre les autres avec la gravité d'un conseil municipal à plumes. Dans le poulailler, il domine la paille, les pondoirs et toute une principauté d'ailes froissées, de gloussements méfiants et d'odeurs qui ne prétendent pas rivaliser avec la violette.
+Le **jalignier**, c'est le perchoir à poules, cette barre de bois où les volailles viennent se ranger pour la nuit, avec cette remarquable faculté de passer la journée à se donner des coups de bec et la nuit à se tenir chaud. Dans le poulailler, il domine la paille, les pondoirs et toute une principauté d'ailes froissées, de gloussements méfiants et de ces puissantes fragrances qui permettent de retrouver les lieux par une nuit sans lune.
+
+Le coucher donne lieu à d'interminables négociations. Chacune tient absolument à occuper les quinze centimètres de bois sur lesquels sa voisine vient précisément de s'installer. Les places les plus hautes sont naturellement les plus recherchées. Il suffit de regarder dans quel état se trouve la poule du dessous pour comprendre assez exactement les avantages de l'ascension sociale.
 
 ## Exemple
 

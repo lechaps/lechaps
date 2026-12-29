@@ -1,12 +1,20 @@
 # Dévorer
 
-**Dévorer**, en français bien peigné, c'est manger avec les dents, les crocs, la faim, l'appétit d'un loup mal élevé. Mais dans le parler de chez nous, le mot prend d'autres chemins, plus cutanés, plus terre à terre, plus franchement malcommodes. Quand les orties vous ont caressé les mollets avec la délicatesse d'un fil barbelé sous tension, **ça vous dévore** : ça pique, ça brûle, ça démange, ça vous travaille la peau comme si mille bestioles tenaient conseil sous votre pantalon. Et quand les sangliers passent dans un champ de trèfles, ils ne mangent pas, non, ils **dévorent** : ils arrachent, retournent, massacrent, labourent sans facture et repartent en laissant derrière eux un désastre de lendemain de battue. Le mot peut même aller jusqu'à l'homme saoul, celui qui est **dévoré** de vin, mangé de l'intérieur par la bouteille, avec l'œil brillant, le verbe mou et l'équilibre qui cherche une chaise.
+**Dévorer**, en français bien peigné, c'est manger avec l'appétit d'un loup mal élevé et cette précipitation suspecte des gens qui ne sont pas tout à fait certains d'avoir été invités. Dans le parler de chez nous, le mot emprunte d'autres chemins, plus cutanés, plus terre à terre, plus franchement malcommodes.
+
+Il suffit de traverser en culotte courte un fossé convenablement garni d'orties pour comprendre que la botanique possède aussi ses méthodes d'interrogatoire. Ça vous **dévore**. Ça pique, ça brûle, ça démange. On se gratte avec les ongles, avec le plat de la main, avec le talon de l'autre pied et, faute de résultats, on commence à regarder les troncs d'arbres avec les yeux d'un sanglier.
+
+Le sanglier, justement, **dévore** lui aussi. Quand une compagnie s'installe dans un champ de trèfle, ça fouille, ça arrache, ça retourne, ça laboure sans facture et sans la moindre notion de ce qu'est une ligne droite. Il faut reconnaître à ces braves bêtes une conscience professionnelle remarquable. Elles travaillent de nuit, ne comptent pas leurs heures et, si le chantier reste inachevé, reviennent spontanément le lendemain.
+
+Enfin, on dit d'un homme qui a sérieusement fréquenté la bouteille qu'il est dévoré. Mangé de l'intérieur par le pinard, l'œil brillant, le verbe mou et l'équilibre qui cherche une chaise.
+
+L'ortie **dévore** le mollet, le sanglier **dévore** le trèfle et le vin **dévore** le bonhomme. Des trois victimes, une seule manifeste régulièrement le désir de recommencer.
 
 ## Exemple
 
 ### Ce qui brûle
 
-*J'sus passé dans des orties ; ça me dévore.*
+*J'sus passé dans des orties. Ça me dévore.*
 
 > « Ayant traversé imprudemment un massif végétal d'une agressivité urticante, je subis désormais une irritation cutanée d'une intensité telle que mon épiderme semble administré par une colonie de supplices minuscules. »
 
@@ -24,12 +32,13 @@
 
 ## On dit aussi
 
-1. Démanger, brûler, piquer, irriter, ravager, saccager, arracher
-2. Être rond, être saoul, avoir son compte
+1. Démanger, brûler, piquer, irriter
+2. Ravager, saccager, arracher
+3. Être rond, être saoul, avoir son compte
 
 ## Souvenir
 
-Je me souviens des orties comme de vieilles connaissances, toujours postées là où ma maladresse d'enfant finissait par m'envoyer : un talus pris trop vite, un fossé mal jugé, une glissade acrobatique pour rattraper un ballon et un genou râpé. J'y tombais, j'y frottais un mollet, parfois les deux (quelle générosité) et aussitôt ça me **dévorait**, cette brûlure fine, vivante, presque vexante, comme si la plante me faisait la leçon en silence. Je rentrais en me grattant, honteux et furieux, avec les jambes constellées de boutons pâles, pendant que les anciens disaient qu'il ne fallait surtout pas y toucher, conseil magnifique, parfaitement inutile, et généralement donné trop tard. Aujourd'hui encore, l'odeur des herbes chaudes me ramène à ces retours d'enfance, quand la douleur était légère, le monde immense, et que même une ortie savait vous apprendre à regarder où vous mettiez les pieds.
+Je me souviens des orties comme de vieilles connaissances, toujours postées là où ma maladresse d'enfant finissait par m'envoyer. Un talus pris trop vite, un fossé mal jugé, une glissade acrobatique pour rattraper un ballon et un genou râpé. J'y tombais, j'y frottais un mollet, parfois les deux (quelle générosité) et aussitôt ça me dévorait. Cette brûlure fine, vivante, presque vexante, comme si la plante me faisait la leçon en silence. Je rentrais en me grattant, honteux et furieux, avec les jambes constellées de boutons pâles, pendant que les anciens disaient qu'il ne fallait surtout pas y toucher, conseil magnifique, parfaitement inutile, et généralement donné trop tard. Aujourd'hui encore, l'odeur des herbes chaudes me ramène à ces retours d'enfance, quand la douleur était légère, le monde immense, et que même une ortie savait vous apprendre à regarder où vous mettiez les pieds.
 
 ## Pour aller plus loin
 

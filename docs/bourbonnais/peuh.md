@@ -1,6 +1,8 @@
 # Peuh
 
-**Peuh !** est une interjection qui marque le dédain, le mépris ou l'indifférence. On la lance pour écarter d'un mot ce qu'on vient d'entendre : **mais non !**, **pas du tout !** Une syllabe suffit pour dire qu'on n'y croit pas ou que cela ne mérite guère d'attention.
+**Peuh** !, c'est le mépris dans son expression la plus économique. Un peu d'air entre les lèvres, une légère remontée de la narine et cet imperceptible mouvement du menton qui suffit à manifester le dédain, l'incrédulité ou la plus souveraine indifférence. Vous pouvez consacrer vingt minutes à construire un raisonnement, convoquer les chiffres, les témoins, la science et l'expérience. Le bonhomme attend poliment que vous ayez terminé.
+
+« Peuh ! » Il vient de vous démolir avec moins d'air qu'il ne lui en faut pour refroidir sa soupe. Descartes consacre plusieurs ouvrages à l'art de douter. Dans le Bourbonnais, on s'en tire avec une syllabe.
 
 ## Exemple
 

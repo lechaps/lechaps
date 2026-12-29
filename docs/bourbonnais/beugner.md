@@ -1,6 +1,10 @@
 # Beugner
 
-**Beugner**, c'est ce pépin brutal et stupide qui arrive toujours au mauvais moment : le front contre une poutre trop basse, la voiture contre le grillage, la hanche contre le coin de table qui attendait ça depuis des années avec une patience de prédateur. Ça cogne, ça cabosse, ça abîme un peu les objets et beaucoup l'amour-propre. Heurter, c'est encore une manière relativement courtoise d'entrer en relation avec un corps étranger. Beugner, c'est déjà lui laisser un souvenir. Et le mot, lui, ne s'y trompe pas, on ne se contente pas d'heurter un obstacle : on le beugne, avec tout ce que le mot contient de colère rentrée, de maladresse humaine et de juron avalé entre les dents. Parce qu'après avoir beugné la bagnole, il y a toujours ce silence de trois secondes où l'homme regarde les dégâts comme un joueur de belote qui vient de couper le roi de son partenaire… mais avec un rétro qui pend.
+**Beugner**, c'est cette manière brutale et parfaitement involontaire qu'a l'homme de vérifier que la matière existe et qu'elle résiste. Le front contre une poutre trop basse, la voiture contre le grillage, la hanche contre le coin de table qui attendait ça depuis des années avec une patience de prédateur. Ça cogne, ça cabosse, ça abîme un peu les objets et beaucoup l'amour-propre.
+
+Heurter, c'est encore une manière relativement courtoise d'entrer en relation avec un corps étranger. **Beugner**, c'est déjà lui laisser un souvenir. Et le mot, lui, ne s'y trompe pas, on ne se contente pas d'heurter un obstacle : on le *beugne*, avec tout ce que le mot contient de colère rentrée, de maladresse humaine et de juron avalé entre les dents.
+
+Parce qu'après avoir beugné la bagnole, il y a toujours ces trois secondes de silence pendant lesquelles l'homme descend, contemple les dégâts, regarde son rétroviseur se balancer tristement au bout d'un fil, puis examine longuement le pilier du portail. Trente ans qu'il est là, ce pilier. C'est tout de même curieux qu'il ait fallu qu'il se foute à cet endroit précisément aujourd'hui.
 
 ## Exemple
 

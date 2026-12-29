@@ -1,8 +1,10 @@
 # Margot
 
-Une **margot**, c'est une pie, bien sûr, mais dite ainsi elle devient presque une voisine : bavarde, élégante en noir et blanc, chapardeuse par principe et toujours prête à commenter les affaires du pays depuis la cime d'un noyer. Elle sautille dans la cour avec l'assurance d'une duchesse qui aurait volé ses bijoux elle-même. Une duchesse, que dis-je, la margot est une reine à la différence que son cri sec met aussitôt les chiens, les poules et les vieilles superstitions en état d'alerte.
+Une **margot**, c'est une pie, bien sûr, mais dite ainsi elle devient presque une voisine, bavarde, élégante en noir et blanc, chapardeuse par principe et toujours prête à commenter les affaires du pays depuis la cime d'un noyer. Elle sautille dans la cour avec l'assurance d'une duchesse qui aurait volé ses bijoux elle-même. Une duchesse, que dis-je ? Une reine, naturellement. La reine **Margot**, avec un noyer pour résidence principale et quelques hectares de commérages sous sa juridiction.
 
-Mais **prendre une margot**, c'est prendre une cuite. Une vraie, de celles qui vous font quitter le comptoir avec des projets considérables et rentrer chez vous avec le concours du portail. On était parti boire un verre, un seul, parole d'homme ; puis quelqu'un a payé sa tournée, un autre a retrouvé un copain, et vous connaissez la suite. Pendant ce temps, la pendule, cette sournoise, avance sans faire de bruit : à minuit, on refait le monde ; à une heure, on s'efforce de rester dans celui-ci. La margot est prise, emballée, livrée, et le lendemain elle vous jacasse encore sous le crâne, avec une ponctualité que vous n'avez jamais eue au boulot. De l'oiseau à la cuite, je vous laisse chercher le perchoir ; pour l'instant, asseyez-vous, ça vaut mieux.
+Mais **prendre une margot**, c'est prendre une cuite. Une vraie, de celles qui vous font quitter le comptoir avec des projets considérables et rentrer chez vous avec le concours du portail. On part boire un verre, un seul, parole d'homme. Seulement voilà, on rencontre d'autres hommes, également sur leur premier verre et tout aussi dignes de confiance. Pendant ce temps, la pendule, cette sournoise, avance sans faire de bruit. À minuit, on refait le monde. À une heure, on s'efforce de rester dans celui-ci.
+
+Le lendemain, la **margot** jacasse encore sous le crâne, avec une ponctualité que vous n'avez jamais eue au boulot.On l'accuse volontiers de voler les objets brillants. Celle du comptoir préfère l'argent liquide, la dignité et quelques heures de mémoire.
 
 ## Exemple
 

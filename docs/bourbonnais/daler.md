@@ -1,6 +1,12 @@
 # Dâler
 
-**Dâler**, c'est quand la chaleur ne se contente plus de chauffer : elle tape, elle mord, elle dessèche, elle vous transforme la langue en vieille semelle et la terre en croûte de pain oublié. Quand ça dâle, le soleil n'est plus un astre, c'est un contremaître brutal qui surveille les champs du haut du ciel avec une casquette de feu. L'air tremble, les pierres cuisent, les bêtes cherchent l'ombre, et l'homme, ce grand malin équipé d'un chapeau mou et d'une nuque rouge, comprend soudain que l'été peut avoir des manières de percepteur.
+**Dâler**, c'est quand la chaleur ne se contente plus de chauffer. Elle tape, elle mord, elle dessèche, elle vous transforme la langue en vieille semelle et la terre en croûte de pain oubliée huit jours au fond de la huche. Quand ça dâle, le soleil devient un contremaître particulièrement consciencieux qui, à midi, vient se placer exactement au-dessus de votre tête pour voir de plus près ce que vous fabriquez.
+
+L'air tremble au-dessus des chemins, les pierres cuisent, les fossés sentent la paille chaude et les feuilles pendent au bout des branches comme du linge mal essoré. La chemise vous colle au dos avec une intimité qu'on ne lui demande pas. On parle moins fort, on marche moins vite, on économise les gestes. Même les jurons raccourcissent. Il fait trop chaud pour développer sa pensée.
+
+Dans les prés, les charolaises se serrent sous le chêne. Les poules se réfugient sous la charrette et le chien, couché sur les carreaux de la cuisine, renonce à poursuivre les voitures, quitte à laisser la commune momentanément sans défense.
+
+Reste l'homme, ce grand malin équipé d'un chapeau mou et d'une nuque rouge, qui retourne son foin en plein soleil. Après ça, allez donc expliquer aux bêtes la supériorité de l'espèce humaine.
 
 ## Exemple
 

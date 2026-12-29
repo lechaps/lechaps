@@ -1,6 +1,6 @@
 # Barbillon
 
-Poisson d'eau douce de taille modeste, commun dans les rivières et les étangs. Le nom désigne généralement une jeune tanche ou un jeune barbeau, reconnaissable à ses petites excroissances charnues autour de la bouche. Bref, de quoi lui donner l'air sévère, ce qui est ambitieux pour un poisson de friture. On le retrouvait volontiers à table, poêlé ou frit, surtout les jours où l'on avait décidé qu'un poisson sorti de l'étang méritait mieux que d'y retourner.
+Poisson d'eau douce de taille modeste, commun dans les rivières et les étangs. Le **barbillon** désigne généralement une jeune tanche ou un jeune barbeau, reconnaissable à ses petites excroissances charnues autour de la bouche. Bref, de quoi lui donner l'air sévère, ce qui est ambitieux pour un poisson de friture. On le retrouvait volontiers à table, poêlé ou frit, surtout les jours où l'on avait décidé qu'un poisson sorti de l'étang méritait mieux que d'y retourner.
 
 ## Exemple
 

@@ -1,6 +1,8 @@
 # Décaniller
 
-**Décaniller**, c'est partir vite, filer sans demander son reste, quitter les lieux avec les jambes qui votent avant le cerveau. On ne décanille pas pour aller tranquillement acheter le pain, non : on décanille quand ça chauffe, quand on vous appelle pour travailler, quand le chien du voisin a décidé d'ouvrir une procédure dentaire, ou quand la conversation prend ce tour dangereux où quelqu'un va réclamer un coup de main. Le mot a de la fuite dans les syllabes, du talon qui claque, de la porte qui bat, du « j'étais là, j'y suis plus » exécuté avec efficacité.
+**Décaniller**, c'est partir vite, filer sans demander son reste, quitter les lieux à la suite d'une décision prise à l'unanimité par les jambes. Le cerveau est informé en cours de route. On *décanille* quand ça chauffe, quand le chien du voisin décide d'engager une procédure dentaire à l'encontre de vos mollets, quand le propriétaire du cerisier se révèle beaucoup moins partageur que son arbre ou quand la conversation prend ce tour dangereux où quelqu'un va réclamer un coup de main.
+
+Le mot a de la fuite dans les syllabes, du talon qui claque, de la porte qui bat, de la poussière qui monte et de la barrière qu'on franchit sans perdre un temps précieux à l'ouvrir. À la ferme, la perspective d'un après-midi à rentrer le bois révèle parfois, chez des garçons de constitution réputée délicate, des dispositions insoupçonnées pour la course à pied, le saut de haie et la traversée des fossés. Le courage consiste à regarder le danger en face. La prudence, à lui présenter son derrière suffisamment tôt pour qu'il ne puisse pas vous le mordre.
 
 ## Exemple
 
