@@ -8,14 +8,19 @@ Dans certaines familles, la *bichade* tient de la lutte gréco-romaine. On vous 
 
 ## Exemple
 
-*Ah te v'là enfin ! Viens donc que j'te biche.*
+*Ah, te v'là enfin ! Viens donc que j'te biche.*
 
-> « Quelle joie de vous voir paraître à cette heure respectable ; permettez-moi de vous témoigner mon affection par une salutation buccale. »
+> « Ah ! Vous voici enfin ! Daignez donc vous approcher afin que je puisse manifester l'extrême satisfaction que me procure votre présence en déposant sur chacune de vos joues un témoignage sonore et, je le crains, quelque peu humide de ma profonde affection. »
 
 ## On dit aussi
 
-Faire la bise, embrasser, claquer la bise
+Embrasser, faire la bise, claquer la bise, biser, bécoter, donner un baiser, faire un bisou
+
+## Voir aussi
+
+[Margoulette](./margoulette.md), [sent-bon](./sent-bon.md), [s'en rentourner](./se-rentourner.md)
 
 ## Pour aller plus loin
 
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/bicher){ target="_blank" }
+* [Définition du CNRTL – emploi bourbonnais de « bicher » au sens d'embrasser](https://www.cnrtl.fr/definition/bicher){ target="_blank" }
+* [Dictionnaire bourbonnais du parler de Diou – « bicher » et « bichoux »](https://projetbabel.org/diou/b.htm){ target="_blank" }

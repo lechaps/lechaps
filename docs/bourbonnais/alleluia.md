@@ -10,8 +10,12 @@ L'**alléluia**, ce n'est pas tellement une affaire de religion. C'est plutôt t
 
 ## On dit aussi
 
-Cinéma, comédie, grand tralala, tout le [saint-frusquin](./saint-frusquin.md), tintouin, ramdam
+Cinéma, comédie, grand tralala, tintouin, ramdam, esbroufe, chichis, tapage, simagrées, en faire tout un fromage
+
+## Voir aussi
+
+[Comédien](./comedien.md), [se dresser](./se-dresser.md), [faire de l'abonde](./abonde.md)
 
 ## Pour aller plus loin
 
-* [Définition de « alléluia » - Académie française (sens religieux et botanique)](https://www.dictionnaire-academie.fr/article/A9A1224){ target="_blank" }
+* [Définition de l'Académie française – Autres sens : religieux et botanique](https://www.dictionnaire-academie.fr/article/A9A1224){ target="_blank" }

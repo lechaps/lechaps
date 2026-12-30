@@ -1,24 +1,31 @@
 # Abonde
 
-**Faire de l'abonde**, c'est autant parler de ce qui dure et profite que d'un trop-plein qui finit par envahir tout l'espace. Un plat qui nourrit plusieurs jours fait de l'abonde. Une tablée trop bruyante aussi. Le mot porte cette idée très paysanne qu'il vaut mieux trop que pas assez… même si le « trop » finit parfois par fatiguer un peu.
+**Faire de l'abonde**, c'est durer, profiter, fournir davantage qu'on ne l'espérait, parfois même davantage qu'on ne le souhaitait. Un morceau de viande qui nourrit la famille pendant trois jours fait de l'abonde. Un bonhomme qui fournit à lui seul la conversation de toute une tablée également.
+
+Le Bourbonnais aime certes l'abondance, mais il se réserve le droit d'en apprécier différemment les manifestations selon qu'elles sortent de la marmite ou de la bouche du voisin.
 
 ## Exemple
 
 ### Ce qui profite
 
-*Le plat de viande m'a fait de l'abonde, on en a mangé pendant trois jours.*
+*La viand' m'a fait de l'abonde, on en a mangé pendant trois jours.*
 
-> « Ce mets de viande, particulièrement roboratif, m'a sustenté avec délectation pendant trois journées entières. »
+> « Ce mets de viande, particulièrement roboratif et d'une remarquable générosité alimentaire, m'a sustenté avec délectation pendant trois journées entières. »
 
 ### Ce qui envahit
 
-*Ah ben avec, t'as pas besoin de faire la conversation, il te fait de l'abonde.*
+*Ah ben avec, t'as pas b'soin d' faire la conversation, il t' fait de l'abonde.*
 
-> « Cette personne est véritablement extraordinaire, mais aurais-je l'opportunité de m'exprimer à un moment donné ? »
+> « Cet individu possède des ressources oratoires considérables. Me sera-t-il toutefois permis, avant la fin de la soirée, de participer à notre conversation ? »
 
 ## On dit aussi
 
-Ça foisonne, ça pullule, y'en a à revendre, [à tenant la bise](./tenant-la-bise.md)
+1. Faire du profit, faire de l'usage, durer, avoir du rendement
+2. Prendre toute la place, tenir le crachoir, monopoliser la conversation, en faire pour dix
+
+## Voir aussi
+
+[à tenant la bise](./tenant-la-bise.md)
 
 ## Pour aller plus loin
 

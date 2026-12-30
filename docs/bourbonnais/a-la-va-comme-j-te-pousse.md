@@ -4,15 +4,21 @@ C'est faire le boulot sans trop regarder si ça tient droit, un peu dans l'urgen
 
 ## Exemple
 
-*R'garde moi ça ! Il y a fait à la va comme j'te pousse.*
+*Agadon ! Il y'a fait à la va comme j'te pousse.*
 
 > « Il convient d'admettre que dans un admirable élan d'architecture spontanée, cette personne a su défier les lois élémentaires de l'équilibre tout en produisant une structure dont la stabilité approximative force le respect. »
 
 ## On dit aussi
 
-À la va-vite, à l'arrache, [de guingouin](./guingouin.md), de guingois, bâclé, cahin-caha
+À la va-vite, à l'arrache, à la six-quatre-deux, par-dessus la jambe, au petit bonheur, à la diable, n'importe comment.
+
+## Voir aussi
+
+[De guingouin](./guingouin.md), [rapouta](./rapouta.md), [ravauderie](./ravauderie.md), [tenir que du branle](./tenir-que-du-branle.md), [zgueudegueu](./zgueudegueu.md).
 
 ## Pour aller plus loin
 
 * [Expression « à la va comme je te pousse » - Académie française, article « pousser »](https://www.dictionnaire-academie.fr/article/A9P3814){ target="_blank" }
 * [Définition d'Expressio](https://www.expressio.fr/expressions/a-la-va-comme-je-te-pousse){ target="_blank" }
+
+

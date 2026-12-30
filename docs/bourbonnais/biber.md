@@ -6,13 +6,17 @@
 
 *Le Jean-Marie, il bibait son œuf avant d'partir au jardin.*
 
-> « Mon accolyte, avant toute intervention potagère, à l'absorption d'un œuf cru, dispensant ainsi la poêle de ses fonctions et son entourage du moindre désir de l'imiter. »
+> « Mon estimable acolyte Jean-Marie avait coutume, préalablement à toute intervention potagère, de procéder à l'absorption d'un œuf cru, dispensant ainsi la poêle de l'exercice de ses fonctions et son entourage du moindre désir de l'imiter. »
 
 ## On dit aussi
 
-Gober, avaler d'un trait
+Gober, avaler d'un trait, avaler tout rond, engloutir
+
+## Voir aussi
+
+[Piche](./piche.md), [niau](./niau.md), [écaler](./écaler.md), [s'anosser](./s-anosser.md)
 
 ## Pour aller plus loin
 
-* [« Biber » : gober — Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/b.htm){ target="_blank" }
-* [« Biber » : gober un œuf — Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }
+* [Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/b.htm){ target="_blank" }
+* [Patois bourbonnais de Saint-Ennemond – « Biber » : gober un œuf](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }

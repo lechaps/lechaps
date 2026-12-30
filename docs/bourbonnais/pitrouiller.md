@@ -12,4 +12,4 @@ Le mot a les mains sales rien qu'à le prononcer. Ça farfouille, ça écrase, �
 
 ## On dit aussi
 
-Farfouiller, tripoter, patouiller, trifouiller, [tripatouiller](./tripatouiller.md)
+Farfouiller, tripoter, patouiller, trifouiller, tripatouiller

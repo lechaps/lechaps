@@ -6,16 +6,16 @@
 
 *A y t'là, on est pas mal.*
 
-> « Je ne saurais dire si c'est moi qui prends de l'âge ou si la marche du Massey Ferguson s'accroît, mais me voici finalement parvenu à m'installer au commande à mon aise. »
+> « Je ne saurais dire si c'est moi qui prends de l'âge ou si le marchepied du Massey Ferguson gagne chaque année quelques centimètres d'altitude, mais me voici enfin confortablement installé aux commandes de l'engin. »
 
 ## On dit aussi
 
-Ça y est, j'y suis, enfin !
+Ça y est, j'y suis, nous y voilà, enfin, voilà qui est fait, on y est arrivé
 
-## Le souvenir
+## Voir aussi
 
-C'était le soupir de mon grand-père quand il se laissait tomber dans le siège du tracteur, après s'être hissé à bord. « A y t'là ! » C'était son soupir à lui, même s'il le lançait haut et fort, presque soulagé, comme ces hommes qui ne disent pas qu'ils sont contents : ils lâchent trois syllabes, et débrouillez-vous avec le reste. Il y avait là de la fierté, du soulagement aussi, cette satisfaction discrète de ceux qui savent qu'une journée peut vous manger tout cru pour peu qu'un outil décide de faire des siennes.  
+[S'accatoufler](./s-accatoufler.md), [se culter](./se-culter.md), [se siter](./se-siter.md)
 
-Les travaux des champs demandaient une concentration d'horloger suisse dans des bottes pleines de boue : retourner une parcelle difficile, reculer une remorque dans la grange sans arracher la porte du hangar ni tuer le chien, ce qui constituait déjà, en soi, une réussite technique remarquable.  
+## Souvenir
 
-Et quand l'affaire était faite, le mot revenait. Tout seul. Une manière de relâcher enfin ce qui avait été tenu jusque-là. « A y t'là ! » Pas pour quelqu'un en particulier. Pour lui. Pour le ciel. Pour personne. Puis le tracteur repartait dans une explosion de sensations, le bleu de la fumée, le gras du gasoil, le chaud du moteur et ce formidable tremblement qui vous faisait participer jusqu'aux molaires à la mécanisation de l'agriculture.
+C'était le soupir de mon grand-père quand il se laissait tomber sur le siège du tracteur, après s'être hissé à bord. « A y t'là ! » Un soupir qu'il lançait haut et fort, à la manière de ces hommes qui ne disent pas qu'ils sont contents. Ils lâchent trois syllabes et débrouillez-vous avec le reste. Il y avait là de la fierté, du soulagement aussi, cette satisfaction discrète de ceux qui savent qu'une journée peut vous manger tout cru pour peu qu'un outil décide de faire des siennes. Les travaux des champs demandaient une concentration d'horloger suisse dans des bottes pleines de boue. Retourner une parcelle difficile, reculer une remorque dans la grange sans arracher la porte ni tuer le chien, ce qui constituait déjà, en soi, une réussite technique remarquable. Et quand l'affaire était faite, le mot revenait. Tout seul. Une manière de relâcher enfin ce qui avait été tenu jusque-là. « A y t'là ! » Pas pour quelqu'un en particulier. Pour lui. Pour le ciel. Pour personne. Puis le tracteur repartait, avec le bleu de la fumée, le gras du gasoil, le chaud du moteur et ce formidable tremblement qui vous faisait participer jusqu'aux molaires à la mécanisation de l'agriculture.

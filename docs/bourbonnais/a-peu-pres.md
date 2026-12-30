@@ -4,13 +4,17 @@
 
 ## Exemple
 
-*Oh lui c'est un gars à-peu-près, mais l'autre c'est un arcandier.*
+*Oh lui c'est un gars à-peu-près, mais l'aut' c'est un arcandier.*
 
 > « Certes, cet individu présente des qualités relativement honorables et un comportement globalement acceptable, mais je demeure infiniment plus circonspect quant à la probité et au sérieux de son compagnon. »
 
 ## On dit aussi
 
-Passable, convenable, moyen, pas si mal, correct
+Passable, convenable, acceptable, correct, potable, moyen, pas si mal, sans plus.
+
+## Voir aussi
+
+[Arcandier](./arcandier.md), [marquer bien](./marquer.md).
 
 ## Pour aller plus loin
 

@@ -1,6 +1,6 @@
 # Ajouter
 
-**Ajouter** les vaches, c'est tout simplement les traire. Voilà un de ces mots magnifiques qui semblent avoir pris un chemin de traverse pendant que le français officiel regardait ailleurs. On n'ajoute pourtant rien à la vache, ni pièce détachée, ni option, ni supplément crème. On lui soustrait même quelques litres de lait, ce qui prouve une fois encore que le bourbonnais n'a jamais attendu la permission de la logique. « Faut aller ajouter les vaches » voulait surtout dire que l'heure était venue : celle de l'étable, du seau, des mains au travail et de ce rituel quotidien auquel les bêtes, elles, n'accordaient aucun congé dominical.
+**Ajouter** les vaches, c'est tout simplement les traire. Voilà un de ces mots magnifiques qui semblent avoir pris un chemin de traverse pendant que le français officiel regardait ailleurs. On n'ajoute pourtant rien à la vache, ni pièce détachée, ni option, ni supplément crème. On lui soustrait même quelques litres de lait, ce qui prouve une fois encore que le bourbonnais n'a jamais attendu la permission de la logique. « Faut aller ajouter les vaches » signifie surtout dire que l'heure est venue. Celle de l'étable, du *siau*, des mains au travail et de ce rituel quotidien auquel les bêtes, elles, n'accordent aucun congé dominical.
 
 ## Exemple
 
@@ -10,12 +10,16 @@
 
 ## On dit aussi
 
-Traire
+Traire, faire la traite, ajuter, adzuter
+
+## Voir aussi
+
+[Siau](./siau.md), [tine](./tine.md), [bassie](./bassie.md)
 
 ## Pour aller plus loin
 
-* [Définition de « ajouter » - Académie française (sens général du verbe)](https://www.dictionnaire-academie.fr/article/A9A1047){ target="_blank" }
-* [Un témoignage bourbonnais autour de « ajouter les vaches »](https://aln03.eklablog.com/c-comme-chant-du-mai-2-a88950909){ target="_blank" }
-* [Paul Duchon - *Grammaire et dictionnaire du patois bourbonnais* (1904) : « Adzuter ou ajuter : traire ; Moulins : ajuter ou ajouter »](https://archive.org/stream/grammaireetdicti00duchuoft/grammaireetdicti00duchuoft_djvu.txt){ target="_blank" }
-* [Lexique français-bourbonnais - « traire : ajouter »](https://micbourbonnais.free.fr/lexique.htm){ target="_blank" }
-* [Bourbonnais (dialectes) - petit lexique : « ajouter : traire »](https://fr.wikipedia.org/wiki/Bourbonnais_%28dialectes%29){ target="_blank" }
+* [Paul Duchon – Grammaire et dictionnaire du patois bourbonnais (1904) – Adzuter ou ajuter](https://archive.org/stream/grammaireetdicti00duchuoft/grammaireetdicti00duchuoft_djvu.txt){ target="_blank" }
+* [Lexique français-bourbonnais – Traire : ajouter](https://micbourbonnais.free.fr/lexique.htm){ target="_blank" }
+* [Un témoignage bourbonnais autour d'« ajouter les vaches »](https://aln03.eklablog.com/c-comme-chant-du-mai-2-a88950909){ target="_blank" }
+* [Bourbonnais (dialectes) – Petit lexique](https://fr.wikipedia.org/wiki/Bourbonnais_%28dialectes%29){ target="_blank" }
+* [Définition de l'Académie française – Sens général du verbe ajouter](https://www.dictionnaire-academie.fr/article/A9A1047){ target="_blank" }
