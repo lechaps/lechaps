@@ -2,7 +2,7 @@
 
 La **biaude**, c'est la seconde peau du paysan, avec cet avantage sur la première qu'on peut la raccommoder sans faire venir le médecin. Une grande blouse de travail, ample, solide, généralement bleue à l'achat, et qui finit par prendre, au fil des années, cette couleur indéfinissable que les fabricants de peinture appelleraient aujourd'hui « Terre du Bourbonnais » et vendraient vingt-huit euros le litre.
 
-Elle sent le foin, la sueur séchée, l'huile de moteur et le gasoil, dans des proportions variables selon les saisons, les travaux et l'état général du tracteur. Dans les poches, un couteau, trois pointes, un bout de ficelle, quelques miettes de pain et cet écrou dont on ne sait plus très bien d'où il vient, mais dont la seule présence entretient une certaine inquiétude quant à la solidité de l'ensemble du matériel agricole.
+Elle sent le foin, la sueur séchée, l'huile de moteur et le gasoil, dans des proportions variables selon les saisons, les travaux et l'état général du tracteur. Dans les poches, un couteau, trois pointes, un bout de ficelle, quelques miettes de pain et cet écrou dont on ne connaït plus très bien d'où il vient, mais dont la seule présence entretient une certaine inquiétude quant à la solidité de l'ensemble du matériel agricole.
 
 Il suffit d'ailleurs d'examiner la biaude le soir pour reconstituer assez fidèlement l'emploi du temps du bonhomme. Une traînée de graisse sur le ventre, de la terre aux manches, un accroc dans le dos, quelques brins de paille obstinément accrochés à une couture. Toute la journée est là, jusque dans les détails qu'il aurait éventuellement préféré passer sous silence. Une biaude propre, le matin, fait honneur à la lessive. Le soir, elle oblige le bonhomme à fournir un alibi.
 

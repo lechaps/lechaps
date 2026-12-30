@@ -4,7 +4,7 @@
 
 On referme la porte de la remise avec ce sentiment du devoir accompli que seule vient troubler la chute tardive d'un objet derrière celle-ci. L'objet repose désormais quelque part, confié à la poussière et à la mémoire familiale, deux administrations dont les archives laissent parfois à désirer.
 
-## Exemples
+## Exemple
 
 *Après le revari, tout ça a été rouché là !*
 

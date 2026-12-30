@@ -2,7 +2,7 @@
 
 **Ajouter** les vaches, c'est tout simplement les traire. Voilà un de ces mots magnifiques qui semblent avoir pris un chemin de traverse pendant que le français officiel regardait ailleurs. On n'ajoute pourtant rien à la vache, ni pièce détachée, ni option, ni supplément crème. On lui soustrait même quelques litres de lait, ce qui prouve une fois encore que le bourbonnais n'a jamais attendu la permission de la logique.
 
-« Faut aller ajouter les vaches » signifie surtout dire que l'heure est venue. Celle de l'étable, du *siau*, des mains au travail et de ce rituel quotidien auquel les bêtes, elles, n'accordent aucun congé dominical.
+« Faut aller ajouter les vaches » signifie surtout que l'heure est venue. Celle de l'étable, du *siau*, des mains au travail et de ce rituel quotidien auquel les bêtes, elles, n'accordent aucun congé dominical.
 
 ## Exemple
 

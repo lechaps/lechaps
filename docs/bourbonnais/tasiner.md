@@ -4,7 +4,7 @@
 
 La victoire du *tasineur* est complète lorsque sa victime consent à faire en dix minutes ce qu'elle refuse depuis six mois, uniquement pour lui fermer sa gueule.
 
-## Exemples
+## Exemple
 
 *Arrête de la tasiner, tu vois bien que t'l'intéresses pas.*
 

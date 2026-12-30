@@ -4,7 +4,7 @@ La **bachole**, chez nous, c'est l'auge à cochon. Un récipient trapu, solide, 
 
 Puis, comme il arrive aux mots qui traînent dans les cours de ferme, elle est passée de la soue au comptoir. Le raisonnement était sain : dans les deux cas, on la remplit, on y plonge le nez et on ne la quitte que vidée. Elle désigne désormais le verre qu'on vous tend. Pas le cristal des réceptions huppées, le canon honnête, celui qu'on remplit « juste pour goûter » et qui vous fait évoquer votre jeunesse avec cette liberté qu'autorise la disparition progressive des témoins.
 
-C'est un mot qui a du ventre et des manières franchement porcines (dit avec tendresse, les cochons étant souvent de meilleure compagnie que bien des convives). Une bachole, on ne se vide jamais seul, ni tristement.
+C'est un mot qui a du ventre et des manières franchement porcines (dit avec tendresse, les cochons étant souvent de meilleure compagnie que bien des convives). Une bachole, ne se vide jamais seul, ni tristement.
 
 ## Exemples
 

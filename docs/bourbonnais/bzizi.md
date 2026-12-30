@@ -4,7 +4,7 @@
 
 Il arrive avec sa meule, son attirail, parfois une carriole brinquebalante, et surtout cette musique particulière des métiers de passage, un appel lancé fort, un peu chanté, impossible à confondre avec celui du facteur ou du marchand de chiffons. On lui apporte les couteaux de cuisine, les outils, les vieux ciseaux qu'on garde parce qu'« ils sont encore bons », formule familiale signifiant généralement qu'ils ont déjà servi sous trois Républiques.
 
-Bref, quand le **bzizi** sort, il travaille, frotte, chauffe et repart. Et le **bzizi** revient, on le rappelle car il affute bien. Parfois il fatigue, il fait des étincelles et demande un peu d'huile. Quand le **bzizi** passe au village, tout le monde sort les lames.
+Bref, quand le **bzizi** sort, il travaille, frotte, chauffe et repart. Et le **bzizi** revient, on le rappelle car il affûte bien. Parfois il fatigue, il fait des étincelles et demande un peu d'huile. Quand le **bzizi** passe au village, tout le monde sort les lames.
 
 ## Exemple
 

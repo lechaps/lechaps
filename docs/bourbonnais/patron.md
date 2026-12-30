@@ -25,7 +25,7 @@ On entend d'ailleurs beaucoup plus souvent « Faut que j'en parle à la patronne
 
 ## Voir aussi
 
-[Bounhoume](./bounhoumme.md), [fumelle](./fumelle.md)
+[Bounhoumme](./bounhoumme.md), [fumelle](./fumelle.md)
 
 ## Pour aller plus loin
 

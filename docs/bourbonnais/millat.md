@@ -22,8 +22,6 @@ Clafoutis, mia, millard
 
 ## Souvenir
 
-## Souvenir
-
 Je me souviens du millat posé au milieu de la table, encore tiède, avec ses greutes qui perçaient la pâte comme des perles rouges. On nous répétait de faire attention aux noyaux, ce qui n'empêchait pas les adultes de croquer dans leur part tout en parlant, preuve que les conseils sont surtout destinés aux enfants.
 
 La pâte avait pris le jus des cerises, un peu aigre, un peu sucré, et collait légèrement aux dents. Il n'en restait jamais pour le lendemain. La tradition a parfois bon dos, mais elle a surtout bon appétit.
@@ -51,7 +49,7 @@ Mélangez le sucre, la farine, les œufs et l'eau de fleur d'oranger. Incorporez
 
 Beurrez généreusement un grand plat allant au four, répartissez-y les fruits, puis versez la pâte par-dessus. Les voilà sous leur couverture, ventrus, serrés, peinards. Les noyaux restent à leur poste. Prévenez les convives, histoire que la dégustation ne se termine pas chez le dentiste.
 
-Enfournez à four chaud à 180 °C et comptez une bonne demi-heure de cuisson, davantage si le millat est épais. Le dessus doit être doré et la pâte prise à cœur. Trente minutes, c'assez pour ranger la cuisine, mettre les assiettes et demander trois fois si c'est bientôt prêt.
+Enfournez à four chaud à 180 °C et comptez une bonne demi-heure de cuisson, davantage si le millat est épais. Le dessus doit être doré et la pâte prise à cœur. Trente minutes, c'est assez pour ranger la cuisine, mettre les assiettes et demander trois fois si c'est bientôt prêt.
 
 Pendant ce temps, les fruits rendent leur jus, la pâte gonfle et l'odeur gagne la maison. Même celui qui jurait n'avoir plus faim vient examiner la situation, par pure conscience professionnelle.
 

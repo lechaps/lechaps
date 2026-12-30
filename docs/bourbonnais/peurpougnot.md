@@ -18,4 +18,4 @@ Quidam, homme quelconque, illustre inconnu, passant, pauvre bougre, individu san
 
 ## Voir aussi
 
-[Épicher](./epicher.md), [bounhoume](./bounhoumme.md), [client](./client.md), [moi-moi](./moi-moi.md)
+[Épicher](./epicher.md), [bounhoumme](./bounhoumme.md), [client](./client.md), [moi-moi](./moi-moi.md)

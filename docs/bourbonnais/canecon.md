@@ -1,6 +1,6 @@
 # Caneçon
 
-Le **caneçon**, c'est le caleçon du bounhoume. Pas celui des publicités, avec ces grands gaillards huilés qui contemplent l'horizon comme s'ils s'apprêtaient à déclarer la guerre à la Scandinavie. Non. Le vrai caneçon, c'est le sous-vêtement honnête, parfois reprisé, avec un élastique qui a connu des jours meilleurs et des tours de taille plus raisonnables. On lui demande de tenir propre, de tenir chaud et, dans la mesure du possible, de tenir en place.
+Le **caneçon**, c'est le caleçon du bounhoumme. Pas celui des publicités, avec ces grands gaillards huilés qui contemplent l'horizon comme s'ils s'apprêtaient à déclarer la guerre à la Scandinavie. Non. Le vrai caneçon, c'est le sous-vêtement honnête, parfois reprisé, avec un élastique qui a connu des jours meilleurs et des tours de taille plus raisonnables. On lui demande de tenir propre, de tenir chaud et, dans la mesure du possible, de tenir en place.
 
 Et puis viennent les premières gelées. Le caneçon prend alors de la longueur. C'est le **caneçon long**, aussi appelé **caneçon à manche longue**, qui, refusant de s'arrêter à mi-cuisse comme tout sous-vêtement raisonnable, poursuit sa carrière jusqu'aux chevilles. La langue bourbonnaise, assez libérale en matière d'anatomie, a décidé que les jambes pouvaient parfaitement avoir des manches.
 

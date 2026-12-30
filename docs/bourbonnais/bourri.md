@@ -4,8 +4,6 @@ Le **bourri**, d'abord, c'est l'*âne*. La bête aux longues oreilles, au dos so
 
 L'homme, trouvant sans doute que son **bourri** n'avançait pas assez vite, en a fabriqué un en bois qui, lui, n'avance pas du tout. C'est ce *banc d'atelier* sur lequel on s'installe à califourchon pour travailler le bois. On y immobilise la pièce, on empoigne la plane, cette lame munie de deux poignées que l'on ramène vers son ventre, et le bois commence à se déshabiller en longs rubans blonds qui viennent s'entortiller entre les sabots. On tire, on souffle, on recommence. On ferme un œil pour examiner son ouvrage, on passe le pouce sur une irrégularité que personne d'autre au monde n'aurait remarquée et l'on repart pour une bonne demi-heure, avec l'obstination d'un homme décidé à faire entendre raison à un morceau de chêne. Et le soir venu, le bonhomme, fourbu mais satisfait du devoir accompli, va donner son foin à l'autre bourri. Celui qu'il trouve têtu.
 
-## Exemple
-
 ## Exemples
 
 ### Celui qui brait

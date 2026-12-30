@@ -16,7 +16,7 @@ Radin, pingre, grippe-sou, avare, rat, chiche, radin comme un pou, près de ses 
 
 ## Voir aussi
 
-[Chiassoux](./chiassoux.md), [bézef](./bezef.md), [en pour](./en-pour.md)
+[Chiassoux](./chiassoux.md), [bezef](./bezef.md), [en pour](./en-pour.md)
 
 ## Pour aller plus loin
 

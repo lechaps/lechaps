@@ -1,6 +1,6 @@
 # Adober ou Adouber
 
-**Adober**, ça ne se dit rarement sans ce fameux *y* devant, planté là comme un clou tordu qu'on refuse d'arracher parce qu'il tient encore la baraque. Car **adober**, c'est le verbe des réparations rapides ou approximatives. C'est arranger comme on peut ce qui cloche, avec ce qu'on a sous la main et un peu de jugeote.
+**Adober**, ça se dit rarement sans ce fameux *y* devant, planté là comme un clou tordu qu'on refuse d'arracher parce qu'il tient encore la baraque. Car **adober**, c'est le verbe des réparations rapides ou approximatives. C'est arranger comme on peut ce qui cloche, avec ce qu'on a sous la main et un peu de jugeote.
 
 On adobe une chaise bancale, une porte qui ferme mal, mais aussi une histoire compliquée ou une panne qui tombe au mauvais moment. Le mot sent l'atelier, les vieux outils et les solutions bricolées qui tiennent parfois vingt ans. Il y a dedans l'idée qu'on va bien finir par s'en sortir, sans même envisager la perfection.
 

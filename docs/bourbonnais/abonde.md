@@ -4,7 +4,7 @@
 
 Le Bourbonnais aime certes l'abondance, mais il se réserve le droit d'en apprécier différemment les manifestations selon qu'elles sortent de la marmite ou de la bouche du voisin.
 
-## Exemple
+## Exemples
 
 ### Ce qui profite
 

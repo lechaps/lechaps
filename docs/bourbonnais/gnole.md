@@ -1,14 +1,14 @@
-# Gnole
+# Gnôle
 
-La **gnole**, c'est l'eau-de-vie, celle qui dort dans une bouteille sans étiquette, au fond du buffet, entre les verres à liqueur et les papiers qu'on ne jette jamais. Elle sent la prune, la poire, parfois le feu de bois et souvent l'autorité. On en verse un doigt, vieille mesure du pays qui présente sur le centilitre l'avantage considérable de pouvoir s'épaissir avec l'amitié. On en prend pour se réchauffer, digérer, désinfecter ou célébrer, car un même flacon peut servir la médecine, la diplomatie et les fins de repas.
+La **gnôle**, c'est l'eau-de-vie, celle qui dort dans une bouteille sans étiquette, au fond du buffet, entre les verres à liqueur et les papiers qu'on ne jette jamais. Elle sent la prune, la poire, parfois le feu de bois et souvent l'autorité. On en verse un doigt, vieille mesure du pays qui présente sur le centilitre l'avantage considérable de pouvoir s'épaissir avec l'amitié. On en prend pour se réchauffer, digérer, désinfecter ou célébrer, car un même flacon peut servir la médecine, la diplomatie et les fins de repas.
 
-Celui qui la sert ne boit jamais tout de suite. Il attend. Il existe chez le propriétaire d'une bonne **gnole** un plaisir presque supérieur à celui de la boire, celui de regarder les autres la découvrir. Les connaisseurs y retrouvent la prune, la poire, la mirabelle. Le novice, lui, retrouve surtout la respiration.
+Celui qui la sert ne boit jamais tout de suite. Il attend. Il existe chez le propriétaire d'une bonne **gnôle** un plaisir presque supérieur à celui de la boire, celui de regarder les autres la découvrir. Les connaisseurs y retrouvent la prune, la poire, la mirabelle. Le novice, lui, retrouve surtout la respiration.
 
 Il arrive même qu'au fond du dernier verre remontent quelques souvenirs, un prénom, une vieille peine, des choses qu'on croyait depuis longtemps enterrées. C'est extraordinaire, tout ce qu'une poire, convenablement travaillée, peut savoir de la vie d'un homme.
 
 ## Exemple
 
-*Verse donc une goutte de gnole, ça nous r'mettra d'aplomb.*
+*Verse donc une goutte de gnôle, ça nous r'mettra d'aplomb.*
 
 > « Auriez-vous l'extrême obligeance de nous administrer une modeste rasade de cette estimable production de l'alambic, afin de restituer à nos personnes quelque vigueur, à nos esprits un peu de légèreté et à l'existence une part de l'intérêt qu'elle semble avoir momentanément perdu ? »
 

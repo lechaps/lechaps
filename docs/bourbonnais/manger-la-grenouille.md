@@ -14,7 +14,7 @@ Quand la bestiole disparaît, il reste les livres de comptes, quelques factures 
 
 ### Ce qui ferme boutique
 
-*C'était pas bézef, il a mangé la grenouille.*
+*C'était pas bezef, il a mangé la grenouille.*
 
 > « Les ressources financières de cet établissement, déjà d'une discrétion remarquable, ont fini par atteindre un degré de confidentialité tel que même les créanciers les plus persévérants ont dû renoncer à en retrouver la trace. »
 
@@ -25,7 +25,7 @@ Quand la bestiole disparaît, il reste les livres de comptes, quelques factures 
 
 ## Voir aussi
 
-[Bézef](./bezef.md), [denré](./denre.md), [arcandier](./arcandier.md)
+[Bezef](./bezef.md), [denré](./denre.md), [arcandier](./arcandier.md)
 
 ## Pour aller plus loin
 

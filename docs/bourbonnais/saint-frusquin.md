@@ -1,6 +1,6 @@
 # Saint-frusquin
 
-Le **saint-frusquin**, c'est tout ce qu'on possède, tout ce qu'on transporte, tout ce qu'on traîne derrière soi, les biens, les hardes, les outils, les sacs, les boîtes et cette quantité considérable de bazars ou bordels auxquelles la propriété confère une valeur sentimentale.
+Le **saint-frusquin**, c'est tout ce qu'on possède, tout ce qu'on transporte, tout ce qu'on traîne derrière soi, les biens, les hardes, les outils, les sacs, les boîtes et cette quantité considérable de bazars ou bordels auxquels la propriété confère une valeur sentimentale.
 
 Quand quelqu'un arrive avec tout son **saint-frusquin**, il ne vient pas les mains dans les poches. Il débarque avec la maison, la cave, le grenier, trois objets sans utilité connue et une chaise pliante « au cas où ». Au cas où quoi, personne ne le sait, mais enfin, le jour où le cas se présente, autant être assis.
 

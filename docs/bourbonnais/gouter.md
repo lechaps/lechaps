@@ -4,7 +4,7 @@ Le **goûter**, ce n'est pas la tartine de quatre heures avec son carré de choc
 
 Dans le Bourbonnais, le goûter a du lard, du pain, du vin et une solide responsabilité dans la suite de la journée. Passer du lard aux biscuits, du litre de rouge au verre de Banga et de la table des moissonneurs au cartable des écoliers, il y a tout de même des mots qui connaissent de singulières fins de carrière.
 
-## Exemples
+## Exemple
 
 *Viens donc goûter, la soupe va refr'dir.*
 

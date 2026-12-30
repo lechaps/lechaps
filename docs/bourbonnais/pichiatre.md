@@ -8,7 +8,7 @@ Le **pichiâtre**, c'est celui qu'on va voir quand la tête fait des siennes, qu
 
 *Y paraît qu'il va voir un pichiâtre, ça lui fera peut-être du bien.*
 
-> « Il semblerait que notre estimable voisin ait résolu de confier ses tourments à un spécialiste de la médecine de l'esprit. Puisse cet homme de science obtenir de lui une réponse un peu plus circonstanciée que le traditionnel “Ça va” dont il gratifie son entourage depuis que, manifestement, rien ne va plus. »
+> « Il semblerait que notre estimable voisin ait résolu de confier ses tourments à un spécialiste de la médecine de l'esprit. Puisse cet homme de science obtenir de lui une réponse un peu plus circonstanciée que le traditionnel « Ça va » dont il gratifie son entourage depuis que, manifestement, rien ne va plus. »
 
 ## On dit aussi
 

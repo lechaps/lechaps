@@ -16,4 +16,4 @@ Patraque, mal fichu, mal en point, affaibli, épuisé, raplapla, flagada, à pla
 
 ## Voir aussi
 
-[Quетou](./quetou.md), [ensuqué](./ensuque.md), [piouzouné](./piouzoune.md), [fiat](./fiat.md).
+[Quetou](./quetou.md), [ensuqué](./ensuque.md), [piouzouné](./piouzoune.md), [fiat](./fiat.md).

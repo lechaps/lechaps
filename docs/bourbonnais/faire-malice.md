@@ -1,6 +1,6 @@
 # Faire malice
 
-**Faire malice**, c'est contrarier, déplaire, causer cette peine mêlée d'irritation qui vous reste en travers sans devenir tout à fait de la colère. Il suffit parfois, pour vous **faire malice**, d'un de ces petits désastres domestiques dont l'Histoire se fout éperdument et qui vous gâchent pourtant la journée. Une averse sur du foin prêt à rentrer, une parole injuste, un service rendu dont on vous prête de mauvaises intentions, quelqu'un qui doute de vous alors que vous dites vrai.
+**Faire malice**, c'est contrarier, déplaire, causer cette peine mêlée d'irritation qui vous reste en travers sans devenir tout à fait de la colère. Il suffit parfois, pour vous **faire malice**, d'un de ces petits désastres domestiques dont l'Histoire se fout éperdument et qui vous gâchent pourtant la journée. Une averse sur du foin prêt à rentrer, une parole injuste, un service rendu pour lequel on vous prête de mauvaises intentions, quelqu'un qui doute de vous alors que vous dites vrai.
 
 On apporte à un voisin un panier de poires, les plus belles, celles qu'on cueille à la main pour ne pas les taler. Huit jours plus tard, elles pourrissent dans le panier. Des poires, après tout, il en reste plein l'arbre. Seulement, celles-là, on les choisit une à une.
 
@@ -12,7 +12,7 @@ Il y a quelquefois un rapport assez étroit entre la peine qu'on se donne et cel
 
 *Ça m'fait malice que tu m'croies pas.*
 
-> « Je ne vous dissimulerai pas combien il m'est douloureux de constater que ma parole, que je croyais jusqu'ici suffisamment estimable à vos yeux, ait désormais besoin de témoins pour être tenue pour sincère. »
+> « Je ne vous dissimulerai pas combien il m'est douloureux de constater que ma parole, que je croyais jusqu'ici suffisamment estimable à vos yeux, a désormais besoin de témoins pour être tenue pour sincère. »
 
 ### Ce qui fait honte
 

@@ -4,7 +4,7 @@
 
 Car **arquer**, c'est aussi marcher, besogner, tenir debout sa journée. Le mot a pris le chemin du dos : à force de plier sous la charge, on a fini par appeler **arquer** tout ce qui demande qu'on se courbe sans se plaindre.
 
-Alors, un jour, on entend : « J'peux plus arquer. » Ce n'est pas une plainte, presque un faire-part. C'est le bulletin météo du corps humain, et ça n'a jamais été démenti, contrairement à celui de la télé.
+Alors, un jour, on entend : « J'peux plus arquer ». Ce n'est pas une plainte, presque un faire-part. C'est le bulletin météo du corps humain, et ça n'a jamais été démenti, contrairement à celui de la télé.
 
 ## Exemple
 

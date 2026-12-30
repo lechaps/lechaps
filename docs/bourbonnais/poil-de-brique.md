@@ -2,7 +2,7 @@
 
 Un **poil de brique**, c'est un roux, quelqu'un dont les cheveux tirent sur le cuivre, la tuile chaude ou le feu de cheminée quand il commence à bien prendre. Le compliment relève davantage de la cour de récréation que de celle de Versailles, mais il possède cette précision colorée des villages où l'on baptise les gens d'après leur taille, leur métier, leur démarche ou, en l'occurrence, cette chevelure qui s'allume au soleil comme un toit neuf après la pluie.
 
-Les peintres parlent de cuivre, de fauve, de terre de Sienne brûlée. Au village, on fait plus court. On regarde le gamin, on regarde la grange d'en faceet, sans avoir fait les Beaux-Arts, on trouve exactement la nuance.
+Les peintres parlent de cuivre, de fauve, de terre de Sienne brûlée. Au village, on fait plus court. On regarde le gamin, on regarde la grange d'en face et, sans avoir fait les Beaux-Arts, on trouve exactement la nuance.
 
 ## Exemple
 

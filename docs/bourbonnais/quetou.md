@@ -25,7 +25,7 @@ On lui demande où il a mal. Il répond « partout », avec cette imprécision g
 
 ## Voir aussi
 
-[Acaboueler](./acaboueler.md), [faire le peutou](./faire-le-peutou.md), [hourser](./hourser.md), [gougner](./gougner.md), [fiat](./fiat.md)
+[Acabouéler](./acaboueler.md), [faire le peutou](./faire-le-peutou.md), [hourser](./hourser.md), [gougner](./gougner.md), [fiat](./fiat.md)
 
 ## Pour aller plus loin
 

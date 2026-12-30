@@ -1,6 +1,6 @@
 # Se dresser
 
-**Se dresser**, où plutot se **dersser**, le *r* profitant lui aussi de l'occasion pour changer de rang, c'est prendre de grands airs, bomber le torse et regarder le voisinage depuis une hauteur que la naissance, la fortune ou la simple réalité ne justifient pas toujours.
+**Se dresser**, ou plutot se **dersser**, le *r* profitant lui aussi de l'occasion pour changer de rang, c'est prendre de grands airs, bomber le torse et regarder le voisinage depuis une hauteur que la naissance, la fortune ou la simple réalité ne justifient pas toujours.
 
 Le geste est d'abord physique. Le menton s'élève, le regard s'abaisse sur ses contemporains et l'homme gagne soudain trois centimètres d'importance. L'orgueil lui monte aux épaules avec la satisfaction d'un coq qui prend l'altitude de son tas de fumier pour une élévation personnelle.
 

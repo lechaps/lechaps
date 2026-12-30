@@ -4,7 +4,7 @@
 
 Ça tient, oui, mais comme un ivrogne tient son discours, avec aplomb, beaucoup de mouvements et très peu de garanties. Le plus remarquable, c'est que certaines affaires qui ne **tiennent que du branle** depuis quarante ans survivent à des gaillards qui paraissaient pourtant beaucoup mieux charpentés.
 
-## Exemples
+## Exemple
 
 *C'est à peu près, ton bazar, ça tient qu'du branle.*
 

@@ -4,11 +4,11 @@ La barne, c'est le tonneau de cinquante litres, honorable unité de mesure du bo
 
 Les contenances du pays :
 
-* un baril (ou barricot) : 5L
-* une barne : 50L
-* un quart : 100L
-* la pièce : 250L
-* la tonne : au dessus de 250L
+* un baril (ou barricot) : 5 L
+* une barne : 50 L
+* un quart : 100 L
+* la pièce : 250 L
+* la tonne : au-dessus de 250 L
 
 Il reste enfin une unité de mesure commune à toutes ces contenances, du *barricot* à la *tonne*, et dont aucun décret de la République n'a jamais réussi à fixer le volume : le petit dernier.
 
