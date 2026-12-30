@@ -8,20 +8,31 @@ Mais avoir la **corgnole** en pente, c'est posséder une géographie intérieure
 
 Le mystère, car il en reste un pour la science, c'est que sur une pente aussi prononcée le vin descend tout seul, tandis que, pour le même trajet, l'eau semble avoir à remonter une côte.
 
-## Exemple
+## Exemples
+
+### Ce qui gratte
+
+*Avec c'te foutue crève, j'ai la corgnole en feu.*
+
+> « Les manifestations inflammatoires qui affectent actuellement mon arrière-gorge me donnent la désagréable impression d'avoir procédé, à mon insu, à l'absorption d'une poignée de braises insuffisamment refroidies. »
+
+### Ce qui descend
 
 *Alors lui, il a la corgnole en pente !*
 
-> « Il me paraît judicieux de signaler que ce monsieur présente une disposition anatomique particulièrement favorable à l'écoulement des boissons fermentées, et cela avec une constance qui force le respect. »
+> « Cet estimable personnage présente une configuration anatomique particulièrement favorable à l'écoulement des boissons fermentées, la déclivité naturelle de son conduit pharyngé semblant, par une singulière fantaisie de la nature, s'accentuer considérablement à l'approche des grands crus. »
 
 ## On dit aussi
 
-Gorge, gosier, glotte, cou
+1. Gorge, gosier, arrière-gorge, goulot, [garganat](./garganat.md)
+2. Avoir le gosier en pente, avoir une bonne descente, avoir le coude léger, avoir une sacrée descente, lever volontiers le coude
+
+## Voir aussi
+
+[Jabireux](./jabireux.md), [chesseresse](./chesseresse.md), [chabrot](./chabrot.md), [s'arsouiller](./s-arsouiller.md), [s'anosser](./s-anosser.md)
 
 ## Pour aller plus loin
 
-* [Définition du Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1C0152.html){ target="_blank" }
-* [Définition du Wiktionnaire - corgnole](https://fr.wiktionary.org/wiki/corgnole){ target="_blank" }
-* [Définition du Wiktionnaire - corniaule](https://fr.wiktionary.org/wiki/corniaule){ target="_blank" }
-* [Définition de La langue française - corgnole](https://www.lalanguefrancaise.com/dictionnaire/definition/corgnole){ target="_blank" }
-* [Définition de La langue française - corniaule](https://www.lalanguefrancaise.com/dictionnaire/definition/corniaule){ target="_blank" }
+* [Dictionnaire des régionalismes de France : « corgnole », variantes orthographiques et expressions associées](https://drf.4h-conseil.fr/pages/D1C0152.html){ target="_blank" }
+* [Définition du Wiktionnaire, notamment l'expression « avoir la corgnole en pente »](https://fr.wiktionary.org/wiki/corgnole){ target="_blank" }
+* [Définition de La langue française](https://www.lalanguefrancaise.com/dictionnaire/definition/corgnole){ target="_blank" }

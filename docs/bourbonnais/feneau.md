@@ -6,13 +6,17 @@ On y monte par une échelle, on y entre courbé et, si l'on oublie pourquoi, la 
 
 ## Exemple
 
-*Viens m'aider à démarner le fnau.*
+*Viens m'aider à démarner le fneau.*
 
-> « Je sollicite votre concours afin de procéder au déplacement méthodique du foin, des sacs et des reliques des moissons passées accumulées dans les hauteurs de cette vénérable dépendance. »
+> « Je sollicite votre concours afin de procéder au déménagement méthodique des réserves fourragères et des diverses antiquités agricoles entreposées dans les hauteurs de cette vénérable dépendance, dont le plancher semble, depuis quelque temps, nourrir quelques réserves quant à la poursuite de ses fonctions. »
 
 ## On dit aussi
 
-Fenil, grenier à foin
+Fenil, grenier à foin, grenier à fourrage
+
+## Voir aussi
+
+[Démarner](./demarner.md), [luzarne](./luzarne.md), [pourpot](./pourpot.md), [liron](./liron.md), [maro](./maro.md), [tenir que du branle](./tenir-que-du-branle.md)
 
 ## Souvenir
 
@@ -20,8 +24,9 @@ Je me souviens du fneau comme de mon parc d'attractions à moi, un Disneyland de
 
 Les seuls désagréments tenaient aux brins de foin qui se glissaient dans le cou, aux poutres basses et à cette poussière qui vous faisait éternuer longtemps après la fermeture du parc. Je redescendais les cheveux pleins de foin, les bras rouges à force de me gratter, mais toujours disposé à refaire un tour.
 
-Le fneau n'avait ni manèges ni marchands de barbe à papa. Il avait mieux que cela : l'été entier rangé sous le toit.
+Le dernier inconvénient de ce parc d'attractions, c'est qu'à mesure que l'hiver avançait, les vaches en mangeaient les installations.
 
 ## Pour aller plus loin
 
-* [Dictionnaire bourbonnais - Projet Babel](https://projetbabel.org/diou/f.htm){ target="_blank" }
+* [« Feneau » – Fenil, grenier à foin, dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/f.htm){ target="_blank" }
+* [Glossaire du parler de Diou (Allier), p. 54 – Graphie, prononciation et exemple d'emploi](https://projetbabel.org/diou/diou_2016.pdf#page=54){ target="_blank" }

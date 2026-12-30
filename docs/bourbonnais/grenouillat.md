@@ -10,12 +10,17 @@ On prétend volontiers que la campagne est un endroit silencieux. C'est une opin
 
 *Va pas patauger dans l'grenouillat, tu vas encore rentrer crotté jusqu'aux oreilles.*
 
-> « Je vous déconseille vivement d'explorer cette modeste dépression aquatique, sous peine de regagner le foyer dans un état de souillure tel qu'il faudrait envisager votre décrassage comme une opération de salubrité à part entière. »
+> « Je vous déconseille vivement d'entreprendre l'exploration de cette modeste dépression aquatique, faute de quoi vous risquez de regagner le domicile familial dans un état de souillure tel que votre mère, avant même d'envisager votre identification, devra procéder à d'importants travaux de terrassement. »
 
 ## On dit aussi
 
-Mare, flaque d'eau, [gouillat](./gouillat.md), trou d'eau
+Mare, petite mare, flaque d'eau, trou d'eau, grenouillère, [gouillat](./gouillat.md)
+
+## Voir aussi
+
+[Patouille](./patouille.md), [catole](./catole.md), [riau](./riau.md), [pleue](./pleue.md), [barbillon](./barbillon.md)
 
 ## Pour aller plus loin
 
-* [Grenouillat - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [Grenouillat, « flaque d'eau » - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [Grenouillat, « petite mare », prononcé guernouillat - Petit lexique des dialectes bourbonnais](https://fr.wikipedia.org/wiki/Bourbonnais_%28dialectes%29){ target="_blank" }

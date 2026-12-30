@@ -12,10 +12,15 @@ Le fer gratte la pierre, une bûche s'affaisse, la braise rougit. Il suffit d'un
 
 ## On dit aussi
 
-Tisonnier, pique-feu
+Tisonnier, pique-feu, fourgon, crochet à feu, attise-feu
+
+## Voir aussi
+
+[Feurgner](./feurgner.md), [pitrouiller](./pitrouiller.md), [penoufle](./penoufle.md), [piau](./piau.md), [quetouffe](./quetouffe.md)
 
 ## Pour aller plus loin
 
-* [Feurgon - Dictionnaire bourguignon](https://www.dicobourguignon.fr/index.php?lang=bourguignon&recherche=feurgon){ target="_blank" }
-* [Définition de « tisonnier » - CNRTL](https://www.cnrtl.fr/definition/tisonnier){ target="_blank" }
-* [Définition de « fourgonner » - Académie française](https://www.dictionnaire-academie.fr/article/A9F1419){ target="_blank" }
+* [« Feurgon » – Tisonnier, dictionnaire du patois bourguignon](https://www.dicobourguignon.fr/index.php?lang=bourguignon&recherche=feurgon){ target="_blank" }
+* [« Feurgon » – Dictionnaire des patois romans de la Moselle, 1924](https://fr.wikisource.org/wiki/Dictionnaire_des_patois_romans_de_la_Moselle/Articles/Feurgon){ target="_blank" }
+* [Définition de « tisonnier » au CNRTL](https://www.cnrtl.fr/definition/tisonnier){ target="_blank" }
+* [Définition de « fourgonner » – Académie française](https://www.dictionnaire-academie.fr/article/A9F1419){ target="_blank" }

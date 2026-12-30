@@ -6,10 +6,14 @@ La cueillette des mûres offre, dans ce domaine, d'excellentes occasions de se f
 
 ## Exemple
 
-*Hein donc ! Le chti est revenu tout erranyé, il a encore voulu passer au travers des ronces.*
+*Hein donc ! Le ch'tit est revenu tout erranyé, il a encore voulu passer au travers des ronces.*
 
-> « Allons bon ! Le jeune aventurier nous revient couvert de griffures, conséquence prévisible de sa décision téméraire et parfaitement irréfléchie de négocier un passage direct à travers une végétation épineuse. »
+> « Allons bon ! Notre jeune explorateur nous revient porteur d'un nombre considérable de signatures végétales, attestant qu'il a, une nouvelle fois, entrepris de négocier un droit de passage auprès d'un massif de ronces manifestement opposé à toute forme de concession. »
 
 ## On dit aussi
 
-Griffé, éraflé, égratigné, rayé, écorché
+Griffer, érafler, égratigner, écorcher, griffer jusqu'au sang, s'arracher la peau
+
+## Voir aussi
+
+[Écaler](./ecaler.md), [piau](./piau.md), [picorgnet](./picorgnet.md), [trasse](./trasse.md), [échailler](./echailler.md), [déniaper](./deniaper.md)

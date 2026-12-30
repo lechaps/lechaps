@@ -10,9 +10,13 @@ Sous les doigts, les brins humides prennent leur courbe, le panier prend du vent
 
 ## Exemple
 
-*Fait attention à ce qu't'fais dans l'écurie, y'a les vises qui trempent en attendant de finir les paniers.*
+*Fais attention à ce qu't'fais dans l'écurie, y a les vises qui trempent en attendant de finir les paniers.*
 
-> « Veuillez mesurer vos gestes dans cette écurie : les brins d'osier y prennent leur bain en attendant que l'on achève les paniers, et il serait fâcheux que vos manœuvres de pachyderme juvénile transforment cette paisible préparation en naufrage de vannerie. »
+> « Veuillez mesurer vos gestes dans cette écurie, les brins d'osier y prenant leur bain en attendant que l'on achève les paniers. Il serait particulièrement fâcheux que vos manœuvres de pachyderme juvénile transforment cette paisible préparation en naufrage de vannerie. »
+
+## On dit aussi
+
+Osier, brin d'osier, baguette de saule
 
 ## Souvenir
 
@@ -24,9 +28,9 @@ Aujourd'hui, j'utilise toujours ses paniers, qui ont traversé les années sans 
 
 ## Pour aller plus loin
 
-* [« Vise » : osier utilisé en vannerie — Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/uvyz.htm){ target="_blank" }
-* [« Vise » au sens de van en osier en Bourbonnais — Folklore paysan, mai 1938 (PDF)](https://bibliotheque.idbe.bzh/data/cle_265/folklore_paysan_1938_05.pdf){ target="_blank" }
-* [L'osier : matériau, culture et préparation — Wikipédia](https://fr.wikipedia.org/wiki/Osier_(mat%C3%A9riau)){ target="_blank" }
-* [Définition et étymologie du mot « osier » — CNRTL](https://www.cnrtl.fr/definition/osier){ target="_blank" }
-* [Culture de l'osier et métier de vannier — Coopérative de vannerie de Villaines-les-Rochers](https://www.vannerie.com/){ target="_blank" }
-* [Objets, patrimoine et savoir-faire vannier — Espace culturel Osier Vannerie de Villaines-les-Rochers](https://www.villaines-les-rochers.fr/lespace-culturel-osier-vannerie/){ target="_blank" }
+* [« Vise », osier utilisé en vannerie - Petit Recueil du parler de Diou](https://projetbabel.org/diou/uvyz.htm){ target="_blank" }
+* [« Vise » au sens de van en osier en Bourbonnais - Folklore paysan, octobre 1938, n° 5 (PDF)](https://bibliotheque.idbe.bzh/data/cle_265/folklore_paysan_1938_05.pdf#page=12){ target="_blank" }
+* [L'osier, culture et préparation - Wikipédia](https://fr.wikipedia.org/wiki/Osier_(mat%C3%A9riau)){ target="_blank" }
+* [Définition et étymologie de « osier » - CNRTL](https://www.cnrtl.fr/definition/osier){ target="_blank" }
+* [Culture de l'osier et métier de vannier - Coopérative de vannerie de Villaines-les-Rochers](https://www.vannerie.com/){ target="_blank" }
+* [Patrimoine et savoir-faire vannier - Espace culturel Osier Vannerie de Villaines-les-Rochers](https://www.villaines-les-rochers.fr/lespace-culturel-osier-vannerie/){ target="_blank" }

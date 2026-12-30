@@ -12,11 +12,15 @@ Le résultat est net, court, parfois franchement rasibus. Ce qui dépasse ne dé
 
 ## On dit aussi
 
-Couper, tailler, raser, tondre, couper à ras, [racta](./racta.md)
+Couper, tailler, raser, tondre, couper à ras, mettre à nu, faire place nette
+
+## Voir aussi
+
+[Racta](./racta.md), [gouillard](./gouillard.md), [gouillette](./gouillette.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9R0586){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/ratiboiser){ target="_blank" }
-* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/ratiboiser/66627){ target="_blank" }
-* [« Ratiboiser » dans le patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }
+* [Définition de « ratiboiser » - Académie française](https://www.dictionnaire-academie.fr/article/A9R0586){ target="_blank" }
+* [Définition de « ratiboiser » - Wiktionnaire](https://fr.wiktionary.org/wiki/ratiboiser){ target="_blank" }
+* [Définition de « ratiboiser » - Larousse](https://www.larousse.fr/dictionnaires/francais/ratiboiser/66627){ target="_blank" }
+* [« Ratiboiser » au sens d'« anéantir » - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }

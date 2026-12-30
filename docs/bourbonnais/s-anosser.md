@@ -8,14 +8,19 @@ Les anciens disent ça avec gravité et sans panique excessive. « Attends… il
 
 ## Exemple
 
-*C'est sec cet'affaire, je m'suis anossé.*
+*C'est sec, c't'affaire, je m'suis anossé.*
 
-> « Il semblerait que ce mets manque quelque peu de moelleux, car je me suis légèrement étranglé en le dégustant. »
+> « Je me permets d'attirer votre attention sur la remarquable sécheresse de cette préparation culinaire, dont l'ingestion vient de compromettre à ce point la continuité de mes fonctions respiratoires que j'ai cru, l'espace de quelques secondes, devoir quitter définitivement la table ainsi qu'un certain nombre de mes contemporains. »
 
 ## On dit aussi
 
-S'étrangler, s'étouffer, avaler de travers, s'engouer
+S'étrangler, s'étouffer, avaler de travers, s'engouer, s'étrangler en mangeant
+
+## Voir aussi
+
+[Corgnole](./corgnole.md), [garganat](./garganat.md), [jabireux](./jabireux.md), [miater](./miater.md), [matouiller](./matouiller.md)
 
 ## Pour aller plus loin
 
-* [Définition du Wiktionnaire : énosser](https://fr.wiktionary.org/wiki/%C3%A9nosser){ target="_blank" }
+* [Forme apparentée « s'énosser » - Wiktionnaire](https://fr.wiktionary.org/wiki/s%E2%80%99%C3%A9nosser){ target="_blank" }
+* [« Ennosser », « s'ennosser » et « énosser » - Nouveau Glossaire genevois de Jean Humbert, 1852](https://www.gutenberg.org/cache/epub/41843/pg41843-images.html){ target="_blank" }

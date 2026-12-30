@@ -4,7 +4,7 @@
 
 On referme la porte de la remise avec ce sentiment du devoir accompli que seule vient troubler la chute tardive d'un objet derrière celle-ci. L'objet repose désormais quelque part, confié à la poussière et à la mémoire familiale, deux administrations dont les archives laissent parfois à désirer.
 
-## Exemple
+## Exemples
 
 *Après le revari, tout ça a été rouché là !*
 
@@ -12,8 +12,14 @@ On referme la porte de la remise avec ce sentiment du devoir accompli que seule 
 
 ## On dit aussi
 
-Poser, jeter, balancer, ranger, lancer
+1. Poser, déposer, ranger, remiser, entasser, fourrer
+2. Lancer, jeter, balancer, flanquer, envoyer, asséner
+
+## Voir aussi
+
+[Faire le revari](./faire-le-revari.md), [grevicher](./grevicher.md), [en pisse de chien](./en-pisse-de-chien.md), [ravauderie](./ravauderie.md), [cafergnon](./cafergnon.md)
 
 ## Pour aller plus loin
 
 * [« Routser ou roucher » au sens de « lancer ou asséner » - Grammaire et dictionnaire du patois bourbonnais de Paul Duchon](https://archive.org/details/grammaireetdicti00duchuoft){ target="_blank" }
+* [Autres acceptions de « roucher » et « se roucher » - Glossaire du parler de Diou, page 90](https://projetbabel.org/diou/diou_2016.pdf#page=90){ target="_blank" }

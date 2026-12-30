@@ -12,10 +12,14 @@ Le plus extraordinaire reste la quantité d'objets masiblés qu'on rencontre dan
 
 ## On dit aussi
 
-Abîmer, casser, esquinter, détériorer, cribler de coups
+Abîmer, casser, [esquinter](./esquinter.md), détériorer, endommager, amocher, [bousiller](./bousiller.md), blesser, mettre en pièces
+
+## Voir aussi
+
+[Dégueniller](./degueniller.md), [déniaper](./deniaper.md), [écaler](./ecaler.md), [se casser la margoulette](./margoulette.md)
 
 ## Pour aller plus loin
 
-* [« Masibler » dans un lexique du patois bourbonnais](https://www.zerotrois.fr/baignereau/bourbonnais/patois){ target="_blank" }
-* [« Masibler » dans le parler bourbonnais de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
-* [« Masibler » dans le patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }
+* [« Masibler », abîmer, casser - Le parler bourbonnais de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
+* [« Masibler », blesser, esquinter - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }
+* [« Masibler », abîmer, casser - Quelques mots de patois bourbonnais, ZeroTrois](https://www.zerotrois.fr/baignereau/bourbonnais/patois){ target="_blank" }

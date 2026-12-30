@@ -8,11 +8,21 @@ Il arrive enfin que le mot quitte la soue pour entrer dans le vocabulaire galant
 
 Il suffit parfois d'un mot pour que le groin change de propriétaire.
 
-## Exemple
+## Exemples
+
+### Celle qui nourrit
+
+*La coche a fait douze p'tits c'te nuit, va falloir surveiller tout ça.*
+
+> « Notre respectable pensionnaire porcine vient, au cours de la nuit, d'enrichir le patrimoine familial de douze nouveaux contribuables dont les exigences alimentaires nécessiteront désormais une surveillance particulièrement attentive. »
+
+### Celui qui régale
 
 *Ah, on a un joli coche, ça va être fête à bras pour la Saint-Cochon.*
 
-> « Nous sommes manifestement en présence d'un porc d'une remarquable constitution ; il est à prévoir que la prochaine Saint-Cochon mobilisera nos forces avec une intensité quasi militaire. »
+> « Nous sommes manifestement en présence d'un représentant de l'espèce porcine d'une constitution remarquable, dont les généreuses proportions laissent présager, à l'occasion de la prochaine Saint-Cochon, une mobilisation familiale d'une ampleur quasi militaire. »
+
+### Celui qui ferait mieux de se taire
 
 *T'as vu la coche du bistrot ? Toujours en train de brailler sur tout l'monde.*
 
@@ -20,10 +30,16 @@ Il suffit parfois d'un mot pour que le groin change de propriétaire.
 
 ## On dit aussi
 
-Truie, cochon, gorette, cochette, [treue](./treue.md)
+1. Truie, mère cochonne, gorette, [treue](./treue.md)
+2. Cochon, porc, goret
+3. Vieille truie, vieille peau, mégère, [carne](./carne.md)
+
+## Voir aussi
+
+[Bachole](./bachole.md), [bayard](./bayard.md), [fête à bras](./fete-a-bras.md), [grillon](./grillon.md), [sanguette](./sanguette.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie Française](https://www.dictionnaire-academie.fr/article/A9C2738){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/coche){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/coche){ target="_blank" }
+* [Définition de l'Académie française, sens animal et figuré](https://www.dictionnaire-academie.fr/article/A9C2738){ target="_blank" }
+* [Définition du Wiktionnaire, notamment le quatrième nom commun](https://fr.wiktionary.org/wiki/coche){ target="_blank" }
+* [Synonymes de « coche » au CNRTL](https://www.cnrtl.fr/synonymie/coche){ target="_blank" }

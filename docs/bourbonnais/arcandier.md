@@ -18,7 +18,7 @@ Bon à rien, mauvais sujet, vaurien, margoulin, fripouille, filou, roublard, aig
 
 ## Voir aussi
 
-[À-peu-près](./a-peu-pres.md), [denré](./denré.md), [tortin](./tortin.md), [pignouf](./pignouf.md)
+[À-peu-près](./a-peu-pres.md), [denré](./denre.md), [tortin](./tortin.md), [pignouf](./pignouf.md)
 
 ## Pour aller plus loin
 

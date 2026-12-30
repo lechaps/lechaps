@@ -6,14 +6,14 @@ La **pleue** mouille le linge, colle les chemins, gonfle les fossés et donne so
 
 ## Exemple
 
-*An z'y dépêchons-nous avant la pleue.*
+*An z'y, dépêchons-nous avant la pleue !*
 
-> « Mettons-nous donc en mouvement sans davantage différer, avant que les cieux ne jugent opportunde déverser sur nos personnes, nos outils et notre linge encore étendu une quantité d'eau manifestement disproportionnée. »
+> « Mettons-nous donc en mouvement sans davantage différer, avant que les cieux ne jugent opportun de déverser sur nos personnes, nos outils et notre linge encore étendu une quantité d'eau manifestement disproportionnée au regard de nos besoins immédiats d'humidification. »
 
 ## On dit aussi
 
-Pluie
+Pluie, flotte, flotte du ciel
 
-## Pour aller plus loin
+## Voir aussi
 
-* [« Pleue » au sens de « pluie » - Petit Recueil du parler de Diou](https://projetbabel.org/diou/p.htm){ target="_blank" }
+[Saucée](./saucee.md), [bergniace](./bregniace.md), [patouille](./patouille.md), [piasser](./piasser.md), [grenouillat](./grenouillat.md)

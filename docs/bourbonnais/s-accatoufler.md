@@ -8,14 +8,14 @@ S'asseoir, c'est encore un geste. **S'accatoufler**, c'est laisser la pesanteur 
 
 ## Exemple
 
-*J'me suis accatoufler là, comme une merde.*
+*J'me suis accatouflé là, comme une merde.*
 
-> « Je me suis effondré en ces lieux, tel un être totalement dénué de prestance. »
+> « Je me suis laissé choir en cet endroit avec toute la distinction, la fermeté et les perspectives de redressement d'une déjection bovine fraîchement déposée au milieu d'un chemin communal. »
 
 ## On dit aussi
 
-Tomber, s'écrouler, s'affaler, se vautrer, [s'élarder](./s-elarder.md), [s'éboueller](./éboueller.md)
+Tomber, s'écrouler, s'affaler, s'effondrer, s'avachir, se laisser choir, se vautrer, tomber comme une masse, [s'élarder](./s-elarder.md), [s'éboueller](./s-eboueller.md)
 
-## Pour aller plus loin
+## Voir aussi
 
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/accatoufler){target="_blank" }
+[Se culter](./se-culter.md), [se siter](./se-siter.md), [margoulette](./margoulette.md), [catole](./catole.md)

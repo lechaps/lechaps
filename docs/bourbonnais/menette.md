@@ -6,14 +6,14 @@ La **menette**, c'est du caractère sur quatre pattes, deux cornes et cette conv
 
 ## Exemple
 
-*La menette est encore montée su l'muret, va donc la chercher.*
+*Agadon la menette, elle est encore en train d'bouffer mon tablier !*
 
-> « Notre caprine domestique ayant une nouvelle fois investi les hauteurs du mur de clôture avec l'aplomb d'une souveraine en visite officielle, je vous saurais gré d'aller négocier son retour parmi les créatures raisonnables. »
+> « Observez donc cette estimable représentante de la gent caprine qui, en dépit de l'abondance des ressources fourragères mises à sa disposition, semble avoir développé une préférence gastronomique particulièrement regrettable pour les articles de confection. »
 
 ## On dit aussi
 
-Chèvre, biquette
+Chèvre, chevrette, biquette, [chiève ou chièbe](./chieve.md)
 
 ## Pour aller plus loin
 
-* [« Menette » dans le *Glossaire du parler de Diou*](https://projetbabel.org/diou/diou_2016.pdf){ target="_blank" }
+* [« Menette », chèvre, chevrette - Petit Recueil du parler de Diou, Roger Gilliet, page 70](https://projetbabel.org/diou/diou_2016.pdf#page=70){ target="_blank" }

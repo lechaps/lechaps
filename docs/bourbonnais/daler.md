@@ -12,13 +12,17 @@ Reste l'homme, ce grand malin équipé d'un chapeau mou et d'une nuque rouge, qu
 
 *Ça dâle rudement, j'ai la langue qui pèle !*
 
-> « La température atteint un degré d'hostilité tel que mon organisme, privé de toute humidité raisonnable, semble entreprendre une reconversion progressive en morceau de cuir. »
+> « La température atteint aujourd'hui un degré d'hostilité tel que mon organisme, progressivement dépouillé de ses réserves hydriques, semble envisager une reconversion professionnelle dans la maroquinerie. »
 
 ## On dit aussi
 
-Chauffer, brûler, dessécher, taper fort, cogner
+Ça cogne, ça tape, ça chauffe, ça plombe, ça grille, ça cagnarde, il fait une chaleur à crever, il fait un soleil de plomb, le soleil tape dur
+
+## Voir aussi
+
+[Chagne](./chagne.md), [faire prenière](./faire-preniere.md), [bregniace](./bregniace.md), [pleue](./pleue.md), [topette](./topette.md), [chesseresse](./chesseresse.md)
 
 ## Pour aller plus loin
 
-* [Le parler bourbonnais - Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
-* [Quelques mots de patois bourbonnais - ZeroTrois](https://zerotrois.fr/bourbonnais/patois){ target="_blank" }
+* [« Dâler » – Le parler bourbonnais, commune de Bransat (Allier)](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
+* [« Dâler » – Quelques mots de patois bourbonnais, ZeroTrois](https://zerotrois.fr/baignereau/bourbonnais/patois){ target="_blank" }

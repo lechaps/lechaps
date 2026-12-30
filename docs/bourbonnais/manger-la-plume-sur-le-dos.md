@@ -6,13 +6,17 @@ Dire **« Il ne va pas me manger la plume sur le dos ! »**, c'est annoncer qu'o
 
 ## Exemple
 
-*J'te l'dit, il va pas me manger la plume sur le dos.*
+*J'te l'dis, il va pas me manger la plume sur le dos !*
 
-> « Qu'il se le tienne pour acquis : cet individu aurait grand tort de confondre ma courtoisie avec de la faiblesse, car je n'entends nullement me laisser dépouiller avec la résignation d'une volaille offerte aux appétits du premier venu. »
+> « Qu'il se le tienne pour dit ! Cet individu aurait grand tort de confondre ma courtoisie avec de la faiblesse, car je n'entends nullement me laisser dépouiller avec la résignation d'une volaille de basse-cour. J'ai, Dieu merci, conservé de cette dernière quelques dispositions à donner du bec. »
 
 ## On dit aussi
 
-Ne pas se laisser faire, ne pas se laisser plumer, ne pas être né de la dernière pluie, ne pas se laisser marcher sur les pieds
+Ne pas se laisser faire, ne pas se laisser plumer, ne pas se laisser manger la laine sur le dos, ne pas se laisser marcher sur les pieds, ne pas être né de la dernière pluie, ne pas s'en laisser conter
+
+## Voir aussi
+
+[Denré](./denre.md), [arcandier](./arcandier.md), [démarpigner](./se-demarpigner.md)
 
 ## Pour aller plus loin
 

@@ -4,7 +4,15 @@
 
 **Marquer mal**, au contraire, c'est provoquer l'un de ces grands silences de table au cours desquels douze personnes découvrent simultanément un intérêt considérable pour les motifs du papier peint. On peut être malade, maladroit ou simplement né sous une mauvaise étoile digestive. Devant le monde, pourtant, **ça marque mal**. Et le monde, cette vieille commère, ne perd jamais une miette.
 
-## Exemple
+## Exemples
+
+### Ce qui fait honneur à la maison
+
+*Il a ben marqué, le p'tiot, il a dit bonjour à tout l'monde.*
+
+> « Ce jeune représentant de notre lignée s'est acquitté de ses obligations de courtoisie avec une distinction telle que ses parents peuvent momentanément envisager leur œuvre éducative avec une certaine satisfaction. »
+
+### Ce qui fait regarder le mur
 
 *Il a pas pu s'empêcher de faire une réflexion, ça marque mal devant l'monde.*
 
@@ -12,12 +20,16 @@
 
 ## On dit aussi
 
-Faire bon effet, faire mauvais effet, ça fait bien, ça fait mal
+1. Faire bon effet, faire bonne impression, présenter bien, faire honneur, avoir de la tenue
+2. Faire mauvais effet, faire mauvaise impression, ça fait mauvais genre, ça fait désordre, faire honte, se faire remarquer
+
+## Voir aussi
+
+[Faire malice](./faire-malice.md), [faire le peutou ou le pouter](./faire-le-peutou.md), [hourser](./hourser.md)
 
 ## Pour aller plus loin
 
-* [Expressions « marquer bien » et « marquer mal »Académie française, article « marquer »](https://www.dictionnaire-academie.fr/article/A9M1186){ target="_blank" }
-* [« Marquer bien » et « marquer mal »Lexique français-bourbonnais](https://micbourbonnais.free.fr/lexique.htm){ target="_blank" }
+* [Expressions « marquer bien » et « marquer mal » - Académie française, article « marquer »](https://www.dictionnaire-academie.fr/article/A9M1186){ target="_blank" }
+* [« Marquer mal ou bien », emplois familiers et anciens - CNRTL](https://www.cnrtl.fr/definition/marquer){ target="_blank" }
 * [Entrée « marque-mal » - Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1M0036.html){ target="_blank" }
-* [Définition de « effet » - CNRTL](https://www.cnrtl.fr/lexicographie/effet){ target="_blank" }
-* [Attestation historique de « marquer mal » - Dictionnaire historique d'argot](https://fr.wikisource.org/wiki/Dictionnaire_historique_d%E2%80%99argot_/%C3%89dition_Dentu/1881/M){ target="_blank" }
+* [Attestation historique de « marquer mal » - Dictionnaire historique d'argot, 1881](https://fr.wikisource.org/wiki/Dictionnaire_historique_d%E2%80%99argot_/%C3%89dition_Dentu/1881/M){ target="_blank" }

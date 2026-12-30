@@ -10,11 +10,15 @@ Quant au bouton, il tient généralement jusqu'au fromage. Après quoi, discrèt
 
 *C'est qu't'as mis la culotte à manger la viande ?!*
 
-> « Ma foi, vous avez revêtu votre pantalon d'apparat, celui des repas dominicaux et des cérémonies familiales où l'on expose son honorabilité textile aux périls considérables du jus de rôti. »
+> « Aurais-je bien vu ? Vous auriez donc revêtu votre pantalon d'apparat, celui des repas dominicaux et des cérémonies familiales où l'on expose son honorabilité textile aux périls considérables du jus de rôti ? »
 
 ## On dit aussi
 
-Pantalon du dimanche, habits du dimanche, tenue des grands jours, culotte propre
+Pantalon du dimanche, habits du dimanche, habits de fête, tenue des grands jours, pantalon de cérémonie, beau pantalon, culotte propre
+
+## Voir aussi
+
+[Souliers à manger la viande](./souliers-a-manger-la-viande.md), [mangement](./mangement.md), [biaude](./biaude.md), [marquer bien](./marquer.md)
 
 ## Souvenir
 

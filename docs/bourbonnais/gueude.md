@@ -8,13 +8,18 @@ Quand on est **gueude**, on recule sa chaise, on pose les deux mains sur son ven
 
 *J'mange pu, j'suis gueude !*
 
-> « Je dois décliner toute nourriture supplémentaire, mon organisme ayant atteint un degré de satiété tel que l'introduction d'une simple miette menacerait l'équilibre général de ma personne. »
+> « Je me vois dans la regrettable obligation de décliner toute proposition alimentaire supplémentaire, mon organisme ayant atteint un degré de saturation tel que l'admission d'un simple petit pois nécessiterait au préalable l'expulsion d'un occupant. »
 
 ## On dit aussi
 
-Plein, repu, rassasié, gavé, avoir son compte, [gonfle](./gonfle.md)
+Plein, repu, rassasié, gavé, bourré, avoir son compte, être plein comme un œuf, avoir la peau du ventre bien tendue, [gonfle](./gonfle.md)
+
+## Voir aussi
+
+[Beuille](./beuille.md), [cabine](./cabine.md), [garganat](./garganat.md), [mangement](./mangement.md), [goûter](./gouter.md), [faire prenière](./faire-preniere.md)
 
 ## Pour aller plus loin
 
+* [Gueude, « rassasié, repu » - Petit Recueil du parler de Diou, page 63](https://projetbabel.org/diou/diou_2016.pdf#page=63){ target="_blank" }
 * [Gueudé, « rassasié, repu » - Dictionnaire bourguignon](https://www.dicobourguignon.fr/index.php?lang=bourguignon&recherche=gueud%C3%A9){ target="_blank" }
 * [Guédé, « repu, rempli » - Dictionnaire manchois](https://www.wikimanche.fr/Gu%C3%A9d%C3%A9){ target="_blank" }

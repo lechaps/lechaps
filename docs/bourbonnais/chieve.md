@@ -6,11 +6,11 @@ Il existe également une variété de **chiève** parfaitement domestiquée, sil
 
 Il faut tout de même rendre hommage à l'ingéniosité paysanne. Après des siècles de tentatives infructueuses, l'homme finit par obtenir d'une chèvre qu'elle reste où on la met. Il faut simplement la fabriquer en bois.
 
-## Exemple
+## Exemples
 
-### Ce qui broutte
+### Ce qui broute
 
-*La chièbe est encore montée sur l'muret, s'te carne.*
+*La chièbe est encore montée sur l'muret, c'te carne.*
 
 > « Cette caprine, manifestement persuadée d'appartenir à la noble lignée des bouquetins alpins, a une fois encore entrepris l'ascension du muret avec une assurance et une insolence qui excèdent très largement les prérogatives ordinaires de son espèce. »
 
@@ -18,9 +18,13 @@ Il faut tout de même rendre hommage à l'ingéniosité paysanne. Après des si�
 
 *Pose les bûches sur la chièbe, j'va m'en occuper.*
 
-> « Je vous prie de disposer ces pièces de bois sur le chevalet afin que nous procédions à leur débitage dans des conditions dignes. »
+> « Je vous saurais gré de disposer ces respectables fragments de patrimoine forestier sur le chevalet prévu à cet effet, afin que je puisse procéder personnellement à leur réduction aux dimensions réglementaires de notre foyer domestique. »
 
 ## On dit aussi
 
-1. Chèvre
-2. Chevalet, tréteau à bois, support de sciage
+1. Chèvre, [menette](./menette.md), biquette
+2. Chevalet de sciage, chevalet à bûches, tréteau à bois, chèvre de sciage
+
+## Voir aussi
+
+[Bourri](./bourri.md), [étampiot](./etampiot.md), [chapouter](./chapouter.md), [carne](./carne.md)

@@ -12,8 +12,16 @@ La **soupe électrique**, c'est la soupe lyophilisée en sachet, celle qu'on pr�
 
 ## On dit aussi
 
-Soupe en sachet, soupe instantanée, potage déshydraté
+Soupe en sachet, soupe instantanée, soupe en poudre, potage déshydraté, potage instantané
+
+## Voir aussi
+
+[Chabrot](./chabrot.md), [goûter](./gouter.md), [fusil à mouche](./fusil-a-mouche.md), [lampe à Eugène](./lampe-a-eugene.md)
 
 ## Souvenir
 
-C'est mon grand-père qui appelait ça la soupe électrique. Il en achetait pour dépanner, pour les soirs sans courage ou les visites arrivées à l'improviste. Il savait bien que la recette devait davantage à la blouse blanche du chimiste qu'au tablier de la cuisinière. Il versait la poudre dans l'eau bouillante avec une résignation tranquille, puis goûtait en faisant cette moue des hommes qui ont déjà pardonné avant même d'être déçus. « C'est pas fameux, mais ça rend service », disait-il. Et chez lui, rendre service excusait bien des défauts, même un potage vaguement poireau qui avait surtout le goût du sachet.
+C'est mon grand-père qui appelait ça la soupe électrique. Il en achetait pour dépanner, pour les soirs sans courage ou les visites arrivées à l'improviste. Il savait bien que la recette devait davantage à la blouse blanche du chimiste qu'au tablier de la cuisinière.
+
+Il versait la poudre dans l'eau bouillante avec une résignation tranquille, puis goûtait en faisant cette moue des hommes qui ont déjà pardonné avant même d'être déçus. « C'est pas fameux, mais ça rend service », disait-il de ce potage vaguement poireau qui avait surtout le goût du sachet.
+
+Et chez lui, rendre service excusait bien des défauts.

@@ -6,21 +6,29 @@ Mais la **couelle**, c'est aussi la corne de bœuf que le faucheur porte à la c
 
 Le matin, la **couelle** fait claquer le bois sur la pierre. Un peu plus tard, au milieu du pré, elle fait chanter la pierre sur le fer. Il suffit de fermer les yeux pour savoir où en est le bonhomme de sa journée.
 
-## Exemple
+## Exemples
 
-### Ce qui calque
+### Ce qui claque
 
 *Enfile ta couelle, on va aux champs.*
 
-> « Veuillez chausser sans délai vos respectables embarcations de bois, car les travaux agricoles réclament notre présence dans les terres. »
+> « Veuillez chausser sans délai vos respectables embarcations de bois, les nécessités impérieuses de l'exploitation agricole exigeant désormais notre présence au milieu des terres cultivables. »
 
-### Ce qui garde la pierre
+### Ce qui fait chanter le fer
 
 *Passe-moi la pierre, elle est dans la couelle.*
 
-> « Veuillez extraire de son vénérable étui de corne la pierre nécessaire à l'entretien de ma lame : la prairie attend, et je tiens à lui adresser une réponse convenablement affûtée. »
+> « Veuillez extraire de son vénérable étui de corne la pierre nécessaire à l'entretien de ma lame. La prairie attend, et je tiens à lui adresser une réponse convenablement affûtée. »
 
 ## On dit aussi
 
-1. Sabots, paire de sabots
-2. Porte-pierre à aiguiser
+1. Sabots, paire de sabots, souliers de bois
+2. Coffin, porte-pierre, étui à pierre à aiguiser, corne de faucheur
+
+## Voir aussi
+
+[Pinasse](./pinasse.md), [arpion](./arpion.md), [daille](./daille.md), [voulant](./voulant.md), [gouillard](./gouillard.md)
+
+## Pour aller plus loin
+
+* [Définition du « coffin » au CNRTL, étui destiné à la pierre à aiguiser du faucheur](https://www.cnrtl.fr/definition/coffin){ target="_blank" }

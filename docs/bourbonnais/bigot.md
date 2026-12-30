@@ -18,7 +18,7 @@ Pioche à deux dents, houe à dents, houe fourchue, bigos
 
 ## Voir aussi
 
-[Tartouffe](./tartouffe.md), [mare](./marre.md), [détaper](./détaper.md), [entaper](./entaper.md), [grevicher](./grevicher.md), [arquer](./arquer.md)
+[Tartouffe](./tartouffe.md), [mare](./mare.md), [détaper](./detaper.md), [entaper](./entaper.md), [grevicher](./grevicher.md), [arquer](./arquer.md)
 
 ## Pour aller plus loin
 

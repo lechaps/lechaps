@@ -8,15 +8,15 @@ On inscrit l'offense dans un petit livre de comptes intérieur, à la rubrique d
 
 *Marche ! J'y garde un chien de ma chienne, et ça se retrouvera ben un jour.*
 
-> « Poursuivez donc votre existence avec cette insouciance admirable ; pour ma part, je conserve dans les archives les plus ombrageuses de ma mémoire le souvenir exact de son forfait, lequel, à l'heure opportune, recevra la compensation solennelle qu'exigent l'honneur, la justice et peut-être un bon coup de pied au derrière. »
+> « Que cet individu poursuive donc son existence dans la bienheureuse illusion de l'impunité. J'ai personnellement inscrit le montant de ses indélicatesses au grand livre de mes ressentiments et me réserve le plaisir de lui en présenter la facture, intérêts compris, à une échéance dont je lui laisse l'agrément de la surprise. »
 
 ## On dit aussi
 
-Ne rien perdre  pour attendre, garder un chien de sa chienne, avoir la mémoire longue
+Attends un peu, tu ne perds rien pour attendre, je te revaudrai ça, ça se retrouvera, garder un chien de sa chienne, avoir la mémoire longue, avoir la rancune tenace
 
 ## Pour aller plus loin
 
-* [Définition de « marche » - Académie française (autre sens : déplacement à pied)](https://www.dictionnaire-academie.fr/article/A9M1053){ target="_blank" }
+* [« Marche ! », interjection exprimant une menace - Petit Recueil du parler de Diou, Roger Gilliet, page 69](https://projetbabel.org/diou/diou_2016.pdf#page=69){ target="_blank" }
 * [Définition de « garder un chien de sa chienne » - Wiktionnaire](https://fr.wiktionary.org/wiki/garder_un_chien_de_sa_chienne){ target="_blank" }
 * [Expression « ne rien perdre pour attendre » - Expressio](https://www.expressio.fr/expressions/ne-rien-perdre-pour-attendre){ target="_blank" }
 * [Attestations de « garder un chien de sa chienne » - Bob, dictionnaire d'argot](https://www.languefrancaise.net/Bob/12130){ target="_blank" }

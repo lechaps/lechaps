@@ -12,9 +12,14 @@ On vous recommande de la laisser tranquille. Conseil admirable. Encore faudrait-
 
 ## On dit aussi
 
-Ampoule, cloque, boursouflure
+Ampoule, cloque, boursouflure, catoufle, bourronfle
+
+## Voir aussi
+
+[Piau](./piau.md), [dévorer](./devorer.md), [pitrouiller](./pitrouiller.md), [écaler](./ecaler.md), [erranyer](./erranyer.md)
 
 ## Pour aller plus loin
 
+* [« Quetouffe », cloque, boursouflure - Glossaire du parler de Diou, page 83](https://projetbabel.org/diou/diou_2016.pdf#page=83){ target="_blank" }
 * [« Quetoufles » au sens d'« ampoules, cloques » - Commune de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
 * [« Quetouffes » au sens de « cloques » - Chevagnes en Sologne bourbonnaise](https://association-csb.fr/un-patois/){ target="_blank" }

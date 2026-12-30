@@ -4,17 +4,20 @@
 
 La victoire du *tasineur* est complète lorsque sa victime consent à faire en dix minutes ce qu'elle refuse depuis six mois, uniquement pour lui fermer sa gueule.
 
-## Exemple
+## Exemples
 
 *Arrête de la tasiner, tu vois bien que t'l'intéresses pas.*
 
-> « Je vous invite à renoncer à cette entreprise de séduction dont les perspectives de succès paraissent désormais relever de la pure spéculation ; l'intéressée manifeste à votre endroit une absence d'inclination d'une limpidité difficilement contestable. »
+> « Je vous invite à renoncer à cette entreprise de séduction dont les perspectives de succès paraissent désormais relever de la pure spéculation, l'intéressée manifestant à votre endroit une absence d'inclination d'une limpidité difficilement contestable. »
 
 ## On dit aussi
 
-Tanner, asticoter, enquiquiner, importuner, casser les pieds
+Tanner, asticoter, enquiquiner, importuner, harceler, tarabuster, houspiller, bassiner, casser les pieds, rebattre les oreilles, emmerder
+
+## Voir aussi
+
+[Jargeoter](./jargeoter.md), [rougner](./rougner.md), [faire malice](./faire-malice.md), [feurgner](./feurgner.md), [de guingouin](./guingouin.md)
 
 ## Pour aller plus loin
 
-* [Le parler bourbonnais - Lexique de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
-* [Définition de « tanner » - CNRTL, pour un sens voisin](https://www.cnrtl.fr/definition/tanner){ target="_blank" }
+* [Définition et attestations de « tanner » au sens d'importuner avec insistance - CNRTL](https://www.cnrtl.fr/definition/tanner){ target="_blank" }

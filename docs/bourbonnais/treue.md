@@ -6,12 +6,17 @@ La **treue**, c'est la truie, une grosse nature pourvue d'une horloge intérieur
 
 *La treue a eu des petits cette nuit.*
 
-> « Durant les heures nocturnes, notre estimable femelle porcine a mené à bien la délicate entreprise de mettre au monde une nombreuse descendance, sans assistance médicale, sans communiqué officiel et avec davantage de courage que bien des gouvernements. »
+> « À la faveur de l'obscurité nocturne, notre estimable représentante de la gent porcine a donné le jour à une nombreuse descendance, assumant désormais des responsabilités maternelles dont la seule organisation des repas donnerait à réfléchir aux familles les plus courageuses. »
 
 ## On dit aussi
 
-Truie, cochon, gorette, cochette, [coche](./coche.md)
+Truie, mère treue, gorette, [coche](./coche.md)
+
+## Voir aussi
+
+[Bachole](./bachole.md), [garganat](./garganat.md), [gueude](./gueude.md)
 
 ## Pour aller plus loin
 
-* [Définition de « treue » du Wiktionnaire](https://fr.wiktionary.org/wiki/treue){ target="_blank" }
+* [« Treue » ou « mère treue », au sens de « truie » - Glossaire du parler de Diou](https://projetbabel.org/diou/diou_2016.pdf#page=97){ target="_blank" }
+* [« Treue », variante tourangelle de « truie » - Wiktionnaire](https://fr.wiktionary.org/wiki/treue){ target="_blank" }

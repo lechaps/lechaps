@@ -18,12 +18,6 @@ Petit barbeau, jeune barbeau
 
 [Riau](./riau.md), [gouillat](./gouillat.md)
 
-## Pour aller plus loin
-
-* [Définition de l'Académie française – Petit barbeau](https://www.dictionnaire-academie.fr/article/A9B0397){ target="_blank" }
-* [Définition du CNRTL – Barbillon](https://www.cnrtl.fr/definition/barbillon){ target="_blank" }
-* [DORIS – Le barbeau commun (Barbus barbus)](https://doris.ffessm.fr/Especes/Barbeau-commun3){ target="_blank" }
-
 ## Souvenir
 
 Il m'est resté un après-midi de pêche, de ceux qui commencent bien avant la rivière. D'abord le pré, puis la chasse à la sauterelle. Accroupi dans l'herbe haute, je rabattais mes paumes à des endroits que les sauterelles venaient tout juste de quitter, avec l'obstination de ceux qui croient qu'à force d'arriver trop tard, on finira par arriver à l'heure. Quand enfin j'en tenais une, elle me chatouillait si fort le creux de la main que le plus difficile était de ne pas la rendre au ciel. Mon grand-père soulevait le couvercle du bocal d'un doigt, juste assez pour que j'y glisse ma prise. Nous avions déjà beaucoup pêché avant d'avoir vu l'eau.
@@ -35,3 +29,9 @@ J'avais oublié le fil. Il a cassé au lancer suivant.
 Le reste de l'après-midi s'est passé à renouer le fil qui cassait pour un rien et à rafistoler notre vieux matériel, sous l'œil placide de mon grand-père, qui ne perdait jamais patience, ou ne le montrait pas. Nous n'avions pas de permis et les gardes-pêche faisaient peser sur notre équipée une menace délicieuse. On guettait le chemin, le cœur battant, en jouant à cache-cache avec eux.
 
 Le soir, nous sommes remontés avec notre unique poisson, celui de la première minute. De quelle espèce il était, je serais bien en peine de le dire. Ce jour-là, j'ai surtout appris à faire des nœuds.
+
+## Pour aller plus loin
+
+* [Définition de l'Académie française – Petit barbeau](https://www.dictionnaire-academie.fr/article/A9B0397){ target="_blank" }
+* [Définition du CNRTL – Barbillon](https://www.cnrtl.fr/definition/barbillon){ target="_blank" }
+* [DORIS – Le barbeau commun (Barbus barbus)](https://doris.ffessm.fr/Especes/Barbeau-commun3){ target="_blank" }

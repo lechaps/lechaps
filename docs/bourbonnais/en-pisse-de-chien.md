@@ -10,13 +10,18 @@ Il faut tout de même admirer ces jardiniers qui mettent un soin considérable �
 
 *Ça m'fait malice qu'on laisse les outils en pisse de chien comm' ça.*
 
-> « Je confesse que cette manière de laisser le matériel épars, selon une logique dont le principe nous échappe entièrement, heurte profondément mon sens de l'organisation et donne à l'ensemble des allures de débâcle logistique. »
+> « Je ne vous dissimulerai pas la profonde contrariété que m'inspire cette singulière méthode de rangement, laquelle consiste manifestement à répartir les instruments aratoires sur l'ensemble de la propriété, dans l'espoir assez déraisonnable qu'ils finiront par y prendre racine. »
 
 ## On dit aussi
 
-En désordre, bout-ci bout-là, [à la va-comme-je-te-pousse](./a-la-va-comme-j-te-pousse.md), à l'abandon, sens dessus dessous
+En désordre, bout-ci, bout-là, pêle-mêle, en vrac, à la débandade, à l'abandon, sens dessus dessous, à la traîne, éparpillé aux quatre vents
+
+## Voir aussi
+
+[À la va-comme-je-te-pousse](./a-la-va-comme-j-te-pousse.md), [de guingouin](./guingouin.md), [roucher](./roucher.md), [zgueudegueu](./zgueudegueu.md), [faire le revari](./faire-le-revari.md), [faire malice](./faire-malice.md)
 
 ## Pour aller plus loin
 
-* [Dictionnaire bourbonnais - Projet Babel](https://projetbabel.org/diou/p.htm){ target="_blank" }
-* [Expressions bourbonnaises - Projet Babel](https://projetbabel.org/diou/expressions.htm){ target="_blank" }
+* [« En pisse de chien » – En désordre, sans soin, dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/p.htm){ target="_blank" }
+* [Expressions et locutions bourbonnaises du parler de Diou](https://projetbabel.org/diou/expressions.htm){ target="_blank" }
+* [Glossaire du parler de Diou (Allier), p. 38 – Définition et exemple d'emploi](https://projetbabel.org/diou/diou_2016.pdf#page=38){ target="_blank" }

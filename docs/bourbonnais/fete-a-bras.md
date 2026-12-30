@@ -10,8 +10,12 @@ Puis on passe à table. Après avoir remué la moitié du pays, l'homme aime qu'
 
 *J'sors pas ce soir, y'a fête à bras demain matin.*
 
-> « Je renonce prudemment aux divertissements nocturnes, une entreprise de labeur physique considérable devant mobiliser dès l'aube mes membres supérieurs, mon courage et probablement l'ensemble de mes vertèbres. »
+> « Je me vois contraint de décliner toute invitation aux réjouissances nocturnes, étant moi-même convié dès demain à l'aube à des festivités agricoles dont le programme prévoit une participation particulièrement active de mes membres supérieurs et ne semble ménager aucune place aux simples spectateurs. »
 
 ## On dit aussi
 
-Gros ouvrage, rude journée, coup de collier, avoir du pain sur la planche
+Gros ouvrage, gros travaux, rude journée, travail de force, coup de collier, grosse besogne, corvée, avoir du pain sur la planche
+
+## Voir aussi
+
+[Brandillon](./brandillon.md), [esquinter](./esquinter.md), [démarner](./demarner.md), [coche](./coche.md), [mangement](./mangement.md), [faire prenière](./faire-preniere.md), [décaniller](./decaniller.md)

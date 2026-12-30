@@ -22,7 +22,11 @@ Cogner, heurter, accrocher, emboutir, cabosser, bosseler, bugner
 
 ## Souvenir
 
-Je revois encore ma sœur pour son tout premier essai de conduite dans la cour des grands-parents. La vieille 4L tremblotait déjà avant même de démarrer, avec cette odeur de tissu chauffé au soleil, d'essence et de poussière sèche qu'avaient toutes les voitures honnêtes de cette époque. Mon grand-père lui avait dit : « Allez, fais juste une marche arrière, doucement… y a de la place. » Évidemment, il n'y avait pas tant de place que ça. Entre le stress, les pédales qu'elle cherchait comme une pianiste débutante et mon grand-père qui donnait ses indications trois secondes trop tard, la 4L a fini par beugner le grillage dans un grand bruit de ferraille vexée. Ma sœur s'est arrêtée net, les deux mains crispées sur le volant, persuadée d'avoir déclenché une catastrophe nationale. Mon grand-père a regardé le grillage tordu, puis la nouvelle marque sur l'aile de la voiture, qui en comptait déjà trois autres, avant de hausser les épaules avec un demi-sourire. « Oh ben… ça l'empêchera pas de rouler. »
+Je revois encore ma sœur pour son tout premier essai de conduite dans la cour des grands-parents. La vieille 4L tremblotait déjà avant même de démarrer, avec cette odeur de tissu chauffé au soleil, d'essence et de poussière sèche qu'avaient toutes les voitures honnêtes de cette époque.
+
+Mon grand-père lui avait dit : « Allez, fais juste une marche arrière, doucement… y a de la place. » Évidemment, il n'y avait pas tant de place que ça. Entre le stress, les pédales qu'elle cherchait comme une pianiste débutante et mon grand-père qui donnait ses indications trois secondes trop tard, la 4L a fini par beugner le grillage dans un grand bruit de ferraille vexée.
+
+Ma sœur s'est arrêtée net, les deux mains crispées sur le volant, persuadée d'avoir déclenché une catastrophe nationale. Mon grand-père a regardé le grillage tordu, puis la nouvelle marque sur l'aile de la voiture, qui en comptait déjà trois autres, avant de hausser les épaules avec un demi-sourire. « Oh ben… ça l'empêchera pas de rouler. »
 
 ## Pour aller plus loin
 

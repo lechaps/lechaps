@@ -8,8 +8,12 @@ Le mot a les mains sales rien qu'à le prononcer. Ça farfouille, ça écrase, �
 
 *Arrête d'y pitrouiller sans cesse, c'est pas propre.*
 
-> « Je vous prie de mettre un terme à cette manipulation incessante, dont le caractère à la fois inutile, insalubre et obstinément tactile compromet désormais la propreté de l'objet comme celle de vos mains. »
+> « Je vous prie de mettre un terme à ces investigations digitales incessantes, dont les conséquences sanitaires deviennent d'autant plus préoccupantes qu'il m'est désormais impossible de déterminer si ce sont vos mains qui souillent l'objet ou l'objet qui contribue encore à l'aggravation de l'état de vos mains. »
 
 ## On dit aussi
 
-Farfouiller, tripoter, patouiller, trifouiller, tripatouiller
+Tripoter, trifouiller, tripatouiller, farfouiller, patouiller, manipuler, tâter, fourrager
+
+## Voir aussi
+
+[Feurgner](./feurgner.md), [masibler](./masibler.md), [esquinter](./esquinter.md), [gigougner](./gigougner.md)

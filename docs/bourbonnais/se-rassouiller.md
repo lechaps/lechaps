@@ -8,15 +8,19 @@ L'accueil familial est généralement à la hauteur du désastre. « Reste donc 
 
 *J'me suis rassouillé en rentrant.*
 
-> « Ayant négligé de me munir d'une protection imperméable, j'ai offert l'intégralité de ma personne à des précipitations si généreuses que mes vêtements pourraient désormais être essorés au même titre que le linge de la lessive. »
+> « Sur le chemin du retour, j'ai offert l'intégralité de ma personne à des précipitations d'une telle générosité que je me trouve désormais dans cet état d'imprégnation avancée où la distinction entre le linge à étendre et celui qui le porte devient essentiellement administrative. »
 
 ## On dit aussi
 
-Se tremper, se mouiller, prendre une [saucée](./saucee.md)
+Se tremper, se mouiller, se faire tremper, être trempé jusqu'aux os, être mouillé comme une soupe, ne pas avoir un fil de sec, prendre une [saucée](./saucee.md)
+
+## Voir aussi
+
+[Pleue](./pleue.md), [s'arsouiller](./s-arsouiller.md), [bergniace](./bregniace.md), [patouille](./patouille.md), [piasser](./piasser.md), [écarter](./ecarter.md)
 
 ## Pour aller plus loin
 
-* [« Se rassouiller » dans le Petit Recueil du parler de Diou](https://projetbabel.org/diou/r.htm){ target="_blank" }
+* [« Se rassouiller », se tremper, recevoir une forte pluie sur le dos - Petit Recueil du parler de Diou](https://projetbabel.org/diou/r.htm){ target="_blank" }
 * [« Se rassouiller » dans le parler bourbonnais de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
 * [« Se rassouiller » dans le patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais/){ target="_blank" }
-* [« Rassouiller » dans quelques mots de patois bourbonnais](https://zerotrois.fr/bourbonnais/patois){ target="_blank" }
+* [« Rassouiller » dans quelques mots de patois bourbonnais - ZeroTrois](https://zerotrois.fr/bourbonnais/patois){ target="_blank" }

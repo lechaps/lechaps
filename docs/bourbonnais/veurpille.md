@@ -8,12 +8,17 @@ Il paraît qu'elle a davantage peur de nous que nous d'elle. Voilà une affirmat
 
 *Attention, y a une veurpille dans le jardin !*
 
-> « Je vous recommande la plus extrême vigilance, un reptile venimeux ayant jugé opportun d'établir ses quartiers au milieu de nos cultures, sans autorisation municipale ni considération particulière pour la tranquillité des jardiniers. »
+> « Je vous recommande la plus extrême vigilance, un représentant venimeux de la gent ophidienne ayant élu domicile parmi nos plantations, circonstance qui confère soudain au modeste exercice du désherbage une dimension héroïque que je ne lui soupçonnais guère. »
 
 ## On dit aussi
 
 Vipère, verpi
 
+## Voir aussi
+
+[Lisette](./lisette.md), [niaquer](./niaquer.md), [trasse](./trasse.md), [picorgnet](./picorgnet.md)
+
 ## Pour aller plus loin
 
-* [Mots usuels du patois bourbonnais - Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« Verpi » au sens de « vipère » - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« Verpi », vipère ou, plus généralement, serpent - Petit Recueil du parler de Diou](https://projetbabel.org/diou/uvyz.htm){ target="_blank" }

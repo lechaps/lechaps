@@ -12,14 +12,21 @@ Molière, à une lettre près, en fait un hypocrite. Dans le Bourbonnais, on lui
 
 ## On dit aussi
 
-Patate, pomme de terre
+Pomme de terre, patate, treffe
+
+## Voir aussi
+
+[Entaper](./entaper.md), [détaper](./detaper.md), [grevicher](./grevicher.md), [mare](./mare.md), [grillon](./grillon.md), [pompe](./pompe.md)
 
 ## Souvenir
 
-Mon grand-père mangeait une tartouffe tous les jours, cuite au four jusqu'à ce que la peau se fripe et craque sous les doigts. Il l'ouvrait en deux, soufflait dessus, ajoutait une noix de beurre qui fondait aussitôt dans la chair brûlante, puis il mangeait sans parler. À côté, il y avait presque toujours un morceau de lard, épais, salé, dont le gras transparent commençait à fondre. Ça sentait la cendre, le lard et la pomme de terre chaude, avec cette odeur de terre qu'elle n'abandonne jamais tout à fait. La tartouffe n'avait rien de noble, mais avec un morceau de lard à ses côtés, elle tenait parfaitement son rang.
+Mon grand-père mangeait une tartouffe tous les jours, cuite au four jusqu'à ce que la peau se fripe et craque sous les doigts. Il l'ouvrait en deux, soufflait dessus, ajoutait une noix de beurre qui disparaissait aussitôt dans la chair brûlante, puis il mangeait sans parler. À côté, il y avait presque toujours un morceau de lard, épais, salé, dont le gras transparent commençait à fondre. Ça sentait la cendre, le lard et la pomme de terre chaude, avec cette odeur de terre qu'elle n'abandonne jamais tout à fait.
+
+La tartouffe n'avait rien de noble, mais avec un morceau de lard à ses côtés, elle tenait parfaitement son rang.
 
 ## Pour aller plus loin
 
-* [Le parler bourbonnais - Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
-* [Dictionnaire bourbonnais - Le parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }
-* [Pâté aux tartouffes - Guide des hôtels et restaurants de l'Allier](https://www.allier-hotels-restaurants.com/recette/pate-aux-tartouffes-tourton-bourbonnais/){ target="_blank" }
+* [« Tartouffe » au sens de « pomme de terre » - Le parler bourbonnais de Bransat](https://www.bransat.fr/page/patois_dialecte_parler_bourbonnais_lexique){ target="_blank" }
+* [« Tartouffe », « treffe » et « patate » - Petit Recueil du parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }
+* [Recette traditionnelle du pâté aux pommes de terre - Confrérie du Pâté aux Pommes de Terre Bourbonnais](https://www.confrerie-bourbonnais.com/la-recette/){ target="_blank" }
+* [Pâté aux tartouffes ou tourton bourbonnais - Guide des hôtels et restaurants de l'Allier](https://www.allier-hotels-restaurants.com/recette/pate-aux-tartouffes-tourton-bourbonnais/){ target="_blank" }

@@ -4,14 +4,18 @@ Le **chiassoux**, c'est le radin, le pingre, le près-de-ses-sous, celui qui ser
 
 Chez lui, les olives de l'apéritif sont si peu nombreuses qu'on finit par s'attacher à chacune d'elles. Il coupe le saucisson en tranches d'une transparence remarquable et verse le rouge avec le poignet d'un pharmacien qui prépare des gouttes pour les yeux. Le bouchon, d'ailleurs, il le garde dans la main. Une manière discrète de vous renseigner sur la durée des festivités.
 
-Il donne volontiers son avis. C'est d'ailleurs à peu près le seul de ses biens dont il accepte de se séparer sans discussion, et généralement celui dont on a le moins besoin.
+Il donne volontiers son avis. C'est à peu près le seul de ses biens dont il accepte de se séparer sans discussion, et généralement celui dont on a le moins besoin.
 
 ## Exemple
 
-*Ils sont chiassoux là-bas, t'auras pas un canon si t'es pas du village.*
+*Ils sont chiassoux, là-bas, t'auras pas un canon si t'es pas du village.*
 
-> « L'accueil réservé aux étrangers dans cette contrée semble régi par une économie affective d'une rectitude telle qu'un simple verre de vin y relève presque du privilège diplomatique. »
+> « Les habitants de cette localité pratiquent une politique de redistribution des richesses viticoles si rigoureusement protectionniste que l'obtention d'un simple verre de vin semble subordonnée à la justification d'une résidence communale, sinon d'une ascendance indigène sur plusieurs générations. »
 
 ## On dit aussi
 
-Radin, grippe-sou, pingre
+Radin, grippe-sou, pingre, avare, avaricieux, rat, pince, Harpagon, près de ses sous, [rapiat](./rapiat.md)
+
+## Voir aussi
+
+[Bezef](./bezef.md), [bachole](./bachole.md), [bitard](./bitard.md), [culot](./culot.md)

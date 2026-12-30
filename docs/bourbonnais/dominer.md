@@ -8,15 +8,19 @@ Alors on fend du bois, on retourne le jardin, on répare une clôture. Les mains
 
 *C'te pauv' femme, de savoir ses deux gars à la guerre, ça la domine.*
 
-> « Cette malheureuse mère, sachant ses deux fils exposés aux brutalités du front, se trouve envahie par une angoisse si profonde qu'elle gouverne désormais chacune de ses pensées, chacune de ses heures, et jusqu'au silence de sa maison. »
+> « Cette malheureuse mère, sachant ses deux fils exposés aux brutalités du front, se trouve envahie par une angoisse si profonde qu'elle gouverne désormais chacune de ses pensées, chacune de ses heures et jusqu'au silence de sa maison. »
 
 ## On dit aussi
 
-Tourmenter, tracasser, inquiéter, travailler l'esprit, ronger, hanter, [gougner](./gougner.md)
+Tourmenter, tracasser, inquiéter, préoccuper, travailler l'esprit, ronger, hanter, obséder, miner, [gougner](./gougner.md)
+
+## Voir aussi
+
+[Se taler](./se-taler.md), [marmouner](./marmouner.md), [quetou](./quetou.md)
 
 ## Pour aller plus loin
 
-* [Dictionnaire bourbonnais - Projet Babel](https://projetbabel.org/diou/d.htm){ target="_blank" }
-* [Définition de l'Académie Française](https://www.dictionnaire-academie.fr/article/A9D3005){ target="_blank" }
+* [« Dominer » – Occuper entièrement l'esprit, inquiéter vivement, tourmenter, dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/d.htm){ target="_blank" }
+* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9D3005){ target="_blank" }
 * [Définition du CNRTL](https://www.cnrtl.fr/definition/dominer){ target="_blank" }
-* [Définition de Larousse](https://www.larousse.fr/dictionnaires/francais/dominer/26384){ target="_blank" }
+* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/dominer/26384){ target="_blank" }

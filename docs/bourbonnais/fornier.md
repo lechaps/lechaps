@@ -6,18 +6,31 @@ Le mot dit le départ sans grands violons. On grandit, on s'en va, la chambre se
 
 **Fornier**, c'est voler de ses propres ailes. On quitte la maison avec de grands projets, des rêves plein la tête et la ferme intention de ne rien devoir à personne. On repart le dimanche suivant avec six œufs, un poulet, deux bocaux de haricots verts et cinquante euros que le père vous glisse dans la poche en recommandant de ne rien dire à la mère, qui vient d'en faire autant.
 
-## Exemple
+## Exemples
+
+### Ceux qui ont des ailes
+
+*J'entends pus les hirondelles sous l'hangar, elles ont dû fornier.*
+
+> « Le silence inhabituel qui règne désormais sous la charpente me porte à croire que nos jeunes pensionnaires à plumes ont acquis une maîtrise suffisante des lois de l'aérodynamique pour renoncer aux avantages considérables du logement familial. »
+
+### Ceux qui ont des casseroles
 
 *Ça fait que, ce coup-là, le dernier de vos gars a fornié aussi ?*
 
-> « Dois-je comprendre que votre benjamin a, lui aussi, quitté le nid familial pour s'élancer dans l'existence autonome, abandonnant derrière lui une chambre vide, quelques chaussettes orphelines et des parents partagés entre la fierté et le silence ? »
+> « Dois-je comprendre que votre benjamin a, lui aussi, quitté le nid familial pour s'élancer dans une existence autonome, abandonnant derrière lui une chambre vide, quelques chaussettes orphelines et des parents partagés entre la fierté et le silence ? »
 
 ## On dit aussi
 
-Prendre son envol, quitter le nid, prendre son indépendance, s'émanciper, voler de ses propres ailes, quitter la maison
+1. Quitter le nid, prendre son envol, s'envoler, forgner, dépiter
+2. Quitter la maison, prendre son indépendance, s'émanciper, voler de ses propres ailes, quitter le foyer familial
+
+## Voir aussi
+
+[Démarner](./demarner.md), [s'en rentourner](./se-rentourner.md), [décaniller](./decaniller.md)
 
 ## Pour aller plus loin
 
-* [Fornier - Dictionnaire bourbonnais de Projet Babel](https://projetbabel.org/diou/f.htm){ target="_blank" }
+* [Fornier - Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/f.htm){ target="_blank" }
 * [Fornier et forgner - Patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
-* [Forniat - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [Forniat, jeune oiseau sortant du nid - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }

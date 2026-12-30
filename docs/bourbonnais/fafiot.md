@@ -10,12 +10,16 @@ Le **fafiot** dispose généralement de toutes ses facultés mentales, avec cett
 
 *T'vois bien qu't'es complètement fafiot ?*
 
-> « Vous voyez bien vous-même que votre entendement semble avoir pris, depuis quelque temps, des libertés considérables avec les exigences élémentaires de la raison. »
+> « Ne convenez-vous pas vous-même que votre entendement emprunte depuis quelque temps des itinéraires d'une originalité telle que la raison, pourtant partie en même temps que vous, semble avoir définitivement renoncé à vous rejoindre ? »
 
 ## On dit aussi
 
-Fou, cinglé, timbré, [bredin](./bredin.md), dérangé, [tacaro](./tacaro.md), [brelot](./brelot.md)
+Fou, cinglé, timbré, frappé, dérangé, détraqué, siphonné, zinzin, doux dingue, avoir une araignée au plafond, [jarrot](./jarrot.md)
+
+## Voir aussi
+
+[Bredin](./bredin.md), [brelot](./brelot.md), [dagougneau](./dagougneau.md), [tacaro](./tacaro.md), [pichiâtre](./pichiatre.md)
 
 ## Pour aller plus loin
 
-* [Fafiot - Patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
+* [« Fafiot » – Fou, lexique du patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }

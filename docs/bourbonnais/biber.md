@@ -14,7 +14,7 @@ Gober, avaler d'un trait, avaler tout rond, engloutir
 
 ## Voir aussi
 
-[Piche](./piche.md), [niau](./niau.md), [écaler](./écaler.md), [s'anosser](./s-anosser.md)
+[Piche](./piche.md), [niau](./niau.md), [écaler](./ecaler.md), [s'anosser](./s-anosser.md)
 
 ## Pour aller plus loin
 

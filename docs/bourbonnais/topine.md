@@ -8,12 +8,16 @@ Ce n'est pas un légume de cérémonie. C'est une nourriture terrienne, douce et
 
 *Va ch'cher la mare pour butter les topines.*
 
-> « Veuillez donc rapporter l'instrument nécessaire afin que nous puissions ramener convenablement la terre au pied de ces respectables tubercules, dont la physionomie tourmentée ne saurait toutefois les dispenser des exigences élémentaires de l'agriculture. »
+> « Veuillez donc rapporter l'instrument aratoire nécessaire afin que nous puissions ramener convenablement la terre au pied de ces respectables tubercules, dont la physionomie tourmentée ne saurait toutefois les dispenser des exigences élémentaires de l'agriculture. »
 
 ## On dit aussi
 
-Topinambour, topine de Hambourg (heureusement que ce n'est pas de Moncuq)
+Topinambour, topine de Hambourg (heureusement que ce n'est pas de Montcuq)
+
+## Voir aussi
+
+[Mare](./mare.md), [tartouffe](./tartouffe.md), [perlouse](./perlouse.md), [lâcher une Louise](./lacher-une-louise.md)
 
 ## Pour aller plus loin
 
-* [Topine - Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }
+* [« Topine », abréviation de « topinambour » - Petit Recueil du parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }

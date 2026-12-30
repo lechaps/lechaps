@@ -8,13 +8,17 @@ Lourde à vide, traîtresse une fois pleine, elle occupe la cour avec l'aplomb d
 
 *Remplis la tine d'eau pour les bêtes.*
 
-> « Je te saurais gré d'emplir généreusement ce vénérable récipient de bois afin que notre cheptel, dont les exigences hydriques deviennent chaque jour plus impérieuses, puisse se désaltérer avec tout le confort dû à ses bons et loyaux services. »
+> « Je vous saurais gré d'emplir généreusement ce vénérable récipient de bois, afin que notre cheptel, dont les exigences hydriques deviennent chaque jour plus impérieuses, puisse se désaltérer avec tout le confort dû à ses bons et loyaux services. »
 
 ## On dit aussi
 
-Baquet, cuve, charge
+Baquet, cuve, tonneau ouvert
+
+## Voir aussi
+
+[Siau](./siau.md), [bachole](./bachole.md), [barne](./barne.md), [barricot](./barricot.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9T1225){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/tine){ target="_blank" }
+* [Définition de « tine » - Académie française](https://www.dictionnaire-academie.fr/article/A9T1225){ target="_blank" }
+* [Définition et étymologie de « tine » - CNRTL](https://www.cnrtl.fr/definition/tine){ target="_blank" }

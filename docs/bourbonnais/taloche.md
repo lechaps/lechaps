@@ -8,15 +8,19 @@ On lui prêtait le pouvoir de corriger les mauvaises manières, de redresser les
 
 *T'vas prendre une taloche si t'continues comme ça.*
 
-> « Persiste encore un instant dans cette conduite insensée, mon jeune ami, et je me verrai contraint de confier au plat de ma main la mission pédagogique que mes paroles, pourtant d'une clarté impériale, n'ont manifestement pas su remplir. »
+> « Persistez encore un instant dans cette conduite insensée, mon jeune ami, et je me verrai dans la regrettable obligation de confier au plat de ma main la délicate mission pédagogique que mes paroles, pourtant d'une limpidité exemplaire, n'ont manifestement pas réussi à accomplir. »
 
 ## On dit aussi
 
-Gifle, claque, baffe, calotte, tape, soufflet, [bigne](./bigne.md), [mournifle](./mournifle.md)
+Gifle, claque, baffe, calotte, tape, soufflet, beigne, mandale, torgnole, [bigne](./bigne.md), [mournifle](./mournifle.md)
+
+## Voir aussi
+
+[Hourser](./hourser.md), [se pigner](./se-pigner.md), [se démarpigner](./se-demarpigner.md), [se taler](./se-taler.md), [margoulette](./margoulette.md)
 
 ## Pour aller plus loin
 
-* [Définition de « taloche » - Académie française (coup de la main)](https://www.dictionnaire-academie.fr/article/A9T0158){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/taloche){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/taloche){ target="_blank" }
-* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/taloche/76487){ target="_blank" }
+* [Définition de « taloche » - Académie française](https://www.dictionnaire-academie.fr/article/A9T0158){ target="_blank" }
+* [Définition et étymologie de « taloche », dérivé de « taler » - CNRTL](https://www.cnrtl.fr/definition/taloche){ target="_blank" }
+* [Définition de « taloche » - Wiktionnaire](https://fr.wiktionary.org/wiki/taloche){ target="_blank" }
+* [Définition de « taloche » - Larousse](https://www.larousse.fr/dictionnaires/francais/taloche/76487){ target="_blank" }

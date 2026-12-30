@@ -6,17 +6,20 @@ Mais c'est devant un morceau de bouilli particulièrement coriace que le verbe p
 
 ## Exemple
 
-*Ça fait dix minutes que tu matouilles ton bout de lard, c'est pas un chewing gum !*
+*Ça fait dix minutes que tu matouilles ton bout de lard, c'est pas un chewing-gum !*
 
-> « Cela fait maintenant dix minutes que vous infligez à cette respectable pièce de salaison un traitement masticatoire dont la durée commence à excéder toute nécessité gastronomique ; il serait opportun de conclure enfin cette entreprise, ladite victuaille n'ayant pas été conçue pour résister indéfiniment à l'assaut de vos maxillaires. »
+> « Cela fait maintenant dix minutes que vous infligez à cette respectable pièce de salaison un traitement masticatoire dont la durée commence à excéder toute nécessité gastronomique. Je vous serais reconnaissant de bien vouloir l'avaler avant que l'animal dont elle provient ne soit mort une seconde fois de vieillesse. »
 
 ## On dit aussi
 
-Mâchonner, mâchouiller, mordiller, ruminer, [miater](./miater.md)
+Mâchonner, mâchouiller, mordiller, ruminer, mastiquer, [miater](./miater.md)
+
+## Voir aussi
+
+[Chagnotte](./chagnotte.md), [margoulette](./margoulette.md), [crougnon](./crougnon.md), [garganat](./garganat.md)
 
 ## Pour aller plus loin
 
-* [« Matouiller » dans un lexique du patois bourbonnais](https://syt58.fr/genealogie/patois.php){ target="_blank" }
-* [« Mâtouiller » dans le *Glossaire du parler de Diou*](https://projetbabel.org/diou/diou_2016.pdf){ target="_blank" }
-* [« Matouiller » dans un dictionnaire de patois poitevin](https://chemindepapier.blogspot.com/2016/04/dictionnaire-de-patois-poitevin.html){ target="_blank" }
-
+* [« Matouiller », mâchouiller - Patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
+* [« Mâtouiller », mâchonner - Petit Recueil du parler de Diou, Roger Gilliet, page 69](https://projetbabel.org/diou/diou_2016.pdf#page=69){ target="_blank" }
+* [« Matouiller ou matrouiller », mâcher sans avaler - Dictionnaire de patois poitevin](https://chemindepapier.blogspot.com/2016/04/dictionnaire-de-patois-poitevin.html){ target="_blank" }

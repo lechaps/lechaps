@@ -14,13 +14,16 @@ Quant aux deux mites, elles finissent généralement par se rencontrer au fond d
 
 ## On dit aussi
 
-Mitaines, gants de laine, moufles
+Mitaines, gants de laine, moufles, gants tricotés
+
+## Voir aussi
+
+[Caneçon](./canecon.md), [fluches](./fluches.md), [gounelle](./gounelle.md)
 
 ## Pour aller plus loin
 
-* [Définition de « mite »Académie française (autre sens : acarien ou teigne)](https://www.dictionnaire-academie.fr/article/A9M2373){ target="_blank" }
-* [Définition de « mitaine »Académie française](https://www.dictionnaire-academie.fr/article/A9M2370){ target="_blank" }
-* [Étymologie de « mitaine » et ancien français « mite »CNRTL](https://www.cnrtl.fr/etymologie/mitaine){ target="_blank" }
-* [Usages régionaux de « mitaine » et attestation de « mite »Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1M0078.html){ target="_blank" }
-* [« Mite » au sens de mitaine ou gant tricotéGlossaire du parler de Diou](https://projetbabel.org/diou/diou_2016.pdf){ target="_blank" }
-* [Correspondance « mitaine, mite »Lexique français-bourbonnais](https://micbourbonnais.free.fr/lexique.htm){ target="_blank" }
+* [« Mite », mitaine ou gant tricoté - Petit Recueil du parler de Diou, Roger Gilliet, page 71](https://projetbabel.org/diou/diou_2016.pdf#page=71){ target="_blank" }
+* [Usages régionaux de « mitaine » et attestation de « mite » - Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1M0078.html){ target="_blank" }
+* [Étymologie de « mitaine » et ancien français « mite » - CNRTL](https://www.cnrtl.fr/etymologie/mitaine){ target="_blank" }
+* [Définition et étymologie de « mitaine » - Académie française](https://www.dictionnaire-academie.fr/article/A9M2370){ target="_blank" }
+* [Définition de « mite », la dévoreuse de laine - Académie française](https://www.dictionnaire-academie.fr/article/A9M2373){ target="_blank" }

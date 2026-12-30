@@ -6,13 +6,17 @@ Une **pompe**, ça se coupe en parts épaisses, ça se mange avec les doigts et 
 
 ## Exemple
 
-*Mange don' un bout de pompe, avec ton canon.*
+*Mange don' un bout de pompe avec ton canon.*
 
-> « Je vous engage à accompagner cette honorable libation de quelque portion de cette estimable préparation boulangère, afin que les plaisirs du gosier ne s'exercent point dans une solitude préjudiciable à l'équilibre général. »
+> « Je vous engage vivement à accompagner cette honorable libation d'une généreuse portion de notre estimable préparation boulangère, afin que les plaisirs du gosier ne s'exercent point dans une solitude préjudiciable à l'équilibre général de votre personne et aux intérêts supérieurs de la convivialité. »
 
 ## On dit aussi
 
-Gâteau, brioche, pompe aux gratons
+Gâteau, brioche, galette
+
+## Voir aussi
+
+[Grillon](./grillon.md), [millat](./millat.md), [sanciau](./sanciau.md), [goûter](./gouter.md), [mangement](./mangement.md)
 
 ## Pour aller plus loin
 

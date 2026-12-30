@@ -6,10 +6,14 @@ Il existe des circonstances où la langue de Molière, malgré ses quarante faut
 
 ## Exemple
 
-*Fi d'putain, j'm'en va chercher la masse pour casser s'te noix.*
+*Fi d'putain, j'm'en va chercher la masse pour casser c'te noix.*
 
-> « Puisque ce fruit à coque persiste, avec une insolence manifestement préméditée, à résister aux méthodes ordinaires, je vais requérir l'intervention d'un instrument de percussion dont la puissance devrait mettre un terme définitif à cette négociation. »
+> « Puisque ce fruit à coque persiste, avec une insolence manifestement préméditée, à résister aux méthodes ordinaires, je me vois contraint de recourir à des moyens de percussion dont chacun comprendra que la préservation du cerneau ne constitue désormais plus l'objectif prioritaire. »
 
 ## On dit aussi
 
-Diantre, saperlipopette, sapristi, foutre, nom d'un chien, mille milliards de mille sabords
+Putain, nom de Dieu, bordel de Dieu, cré nom de Dieu, bon sang de bonsoir, foutre, nom d'un chien, sapristi, diantre, saperlipopette, mille milliards de mille sabords
+
+## Voir aussi
+
+[Pardi](./pardi.md), [peuh](./peuh.md), [peuhu](./peuhu.md), [rougner](./rougner.md), [bousiller](./bousiller.md), [masibler](./masibler.md)

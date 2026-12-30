@@ -12,20 +12,26 @@ Le mot, lui, possède la sécheresse et le tranchant de l'acier fraîchement aff
 
 *Va m'cher la daille, je vais t'y couper racta !*
 
-> « Veuillez me rapporter sans délai cet instrument de fauchage à lame courbe, car la végétation présente manifeste une insolence chlorophyllienne qu'il convient de corriger avec fermeté. »
+> « Veuillez me rapporter sans délai cet instrument de fauchage à lame courbe, la végétation environnante manifestant une insolence chlorophyllienne à laquelle je me propose de mettre un terme aussi radical que définitif. »
 
 ## On dit aussi
 
-Faux
+Faux, faux à main, faux à herbe
+
+## Voir aussi
+
+[Couelle](./couelle.md), [racta](./racta.md), [voulant](./voulant.md), [gouillard](./gouillard.md), [luzarne](./luzarne.md), [terziaux](./terziaux.md)
 
 ## Souvenir
 
-Je me souviens de la daille comme d'un outil qu'on ne touchait pas sans avoir d'abord compris qu'on n'était pas là pour faire le zouave. Elle reposait parfois contre un mur, longue, maigre, silencieuse, avec cette élégance dangereuse des vieilles lames qui ont fait bien des campagnes sans jamais réclamé de médaille. Les anciens la prenaient d'un geste simple, presque doux, puis venaient ces mouvements réguliers dans l'herbe, ce balancement du corps, cette respiration du champ qu'on ne commande pas. On l'accompagne. Et quand la pierre passait sur le fil, dans un léger chuintement, on aurait dit que le pré tout entier retenait son souffle avant de reprendre la coupe.
+Je me souviens de la daille comme d'un outil qu'on ne touchait pas sans avoir d'abord compris qu'on n'était pas là pour faire le zouave. Elle reposait parfois contre un mur, longue, maigre, silencieuse, avec cette élégance dangereuse des vieilles lames qui ont fait bien des campagnes sans jamais réclamer de médaille.
+
+Les anciens la prenaient d'un geste simple, presque doux. Puis venaient ces mouvements réguliers dans l'herbe, ce balancement du corps, cette respiration du champ qu'on ne commande pas. On l'accompagne. Et quand la pierre passait sur le fil, avec ce petit bruit d'acier qu'on reconnaissait de loin, on aurait dit que le pré tout entier retenait son souffle avant de reprendre la coupe.
 
 ## Pour aller plus loin
 
-* [Définition du Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1D0001.html){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/dail){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/daille){ target="_blank" }
-* [Définition du Littré - dail](https://www.littre.org/definition/dail){ target="_blank" }
-* [Définition du Littré - daille](https://www.littre.org/definition/daille){ target="_blank" }
+* [Dictionnaire des régionalismes de France : « dail » et « daille », avec mention explicite de l'Allier](https://drf.4h-conseil.fr/pages/D1D0001.html){ target="_blank" }
+* [Définition du CNRTL, variantes et étymologie](https://www.cnrtl.fr/definition/dail){ target="_blank" }
+* [Définition du Wiktionnaire – daille](https://fr.wiktionary.org/wiki/daille){ target="_blank" }
+* [Définition du Littré – dail](https://www.littre.org/definition/dail){ target="_blank" }
+* [Définition du Littré – daille](https://www.littre.org/definition/daille){ target="_blank" }

@@ -12,9 +12,13 @@ On reconnaît le véritable **tortin** à ce qu'après une heure de discussion, 
 
 ## On dit aussi
 
-Retors, rusé, malin, têtu, entêté, espiègle
+Retors, rusé, malin, têtu, entêté, roublard, matois
+
+## Voir aussi
+
+[Bredin](./bredin.md), [ch'tit](./ch-tit.md), [arcandier](./arcandier.md)
 
 ## Pour aller plus loin
 
-* [Tortin - Dictionnaire bourbonnais du parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }
-* [Mots usuels du patois bourbonnais - Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« Tortin », retors, à la fois malin et têtu - Petit Recueil du parler de Diou](https://projetbabel.org/diou/t.htm){ target="_blank" }
+* [« Tortin », entêté - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }

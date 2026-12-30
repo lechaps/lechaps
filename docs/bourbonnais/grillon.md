@@ -8,20 +8,26 @@ Il faut tout de même rendre hommage au cochon. Même lorsqu'on décide de mange
 
 ## Exemple
 
-*Mange pas les grillons dans le poêlon ; je les garde pour adober la salade de pissenlits.*
+*Mange pas les grillons dans le poêlon, je les garde pour adober la salade de pissenlits.*
 
 > « Je vous prie de ne point dérober ces fragments de lard croustillant, leur destinée supérieure étant d'apporter à notre salade de pissenlits l'onction charcutière sans laquelle elle ne serait qu'une modeste assemblée de feuilles contrariées. »
 
 ## On dit aussi
 
-Grattons, fritons, rillons, lard grillé
+Lardon, lard frit, lard grillé, grattons, fritons, rillons
+
+## Voir aussi
+
+[Adober](./adober.md), [coche](./coche.md), [bitard](./bitard.md), [berlette de gouja](./berlette-de-gouja.md), [goûter](./gouter.md)
 
 ## Souvenir
 
-Je me souviens des grillons encore chauds dans le poêlon, luisants de graisse, avec cette odeur qui venait me chercher jusque dans la cour. Il était défendu d'y toucher avant la salade, défense parfaitement claire et par conséquent difficile à respecter. J'en chipais parfois un du bout des doigts, trop chaud, trop salé, délicieux, puis je soufflais dessus avec la discrétion d'un voleur débutant. Quand ils arrivaient enfin sur les pissenlits, le vinaigre versé dessus crépitait encore. Toute la cuisine prenait alors cette odeur de printemps, mêlée à celle de la friture, qui annonçait les beaux jours.
+Je me souviens des grillons encore chauds dans le poêlon, luisants de graisse, avec cette odeur qui venait me chercher jusque dans la cour. Il était défendu d'y toucher avant la salade, défense parfaitement claire et par conséquent difficile à respecter.
+
+J'en chipais parfois un du bout des doigts, trop chaud, trop salé, délicieux, puis je soufflais dessus avec la discrétion d'un voleur débutant. Quand ils arrivaient enfin sur les pissenlits, le vinaigre versé dessus crépitait encore. Toute la cuisine prenait alors cette odeur de printemps mêlée à celle de la friture, qui annonçait les beaux jours.
 
 ## Pour aller plus loin
 
-* [Définition de « grillon » - Académie française (autre sens : insecte)](https://www.dictionnaire-academie.fr/article/A9G1505){ target="_blank" }
-* [Définition du Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1G0082.html){ target="_blank" }
-* [Grillon - Dictionnaire bourbonnais de Projet Babel](https://projetbabel.org/diou/g.htm){ target="_blank" }
+* [Grillon, petite tranche de lard frit et pressé - Petit Recueil du parler de Diou, page 62](https://projetbabel.org/diou/diou_2016.pdf#page=62){ target="_blank" }
+* [Grillon, notamment au sens de lardon dans l'Allier - Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1G0082.html){ target="_blank" }
+* [Définition de « grillon » - Académie française, au sens de l'insecte](https://www.dictionnaire-academie.fr/article/A9G1505){ target="_blank" }

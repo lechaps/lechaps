@@ -1,6 +1,8 @@
 # À la va comme j'te pousse
 
-C'est faire le boulot sans trop regarder si ça tient droit, un peu dans l'urgence, un peu dans la fatigue, souvent avec cette idée qu'on verra bien après. C'est le gros œuvre mené au courage plus qu'au cordeau, le mur qu'on redresse à l'œil, les finitions qu'on remet à demain, la clôture réparée avec trois bouts de fil de fer et un peu de bonne volonté. Ce n'est pas forcément mal fait, mais ce n'est certainement pas très bien réalisé. C'est surtout fait comme on peut.
+C'est faire le boulot sans trop regarder si ça tient droit, un peu dans l'urgence, un peu dans la fatigue, souvent avec cette idée qu'on verra bien après. C'est le gros œuvre mené au courage plus qu'au cordeau, le mur qu'on redresse à l'œil, les finitions qu'on remet à demain, la clôture réparée avec trois bouts de fil de fer et un peu de bonne volonté.
+
+Ce n'est pas forcément mal fait, mais ce n'est certainement pas très bien réalisé. C'est surtout fait comme on peut.
 
 ## Exemple
 

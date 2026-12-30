@@ -8,15 +8,20 @@ Quelques dizaines de centimètres de bois les séparent, différence négligeabl
 
 ## Exemple
 
-*Prends donc le voulant, y a deux trois ronces à couper derrière la grange.*
+*Prends donc le voulant, y a deux-trois ronces à couper derrière la grange.*
 
 > « Je vous invite à vous munir de cette faucille à manche court afin de procéder à l'élimination méthodique de quelques végétaux épineux qui, profitant manifestement d'un relâchement de notre autorité, ont entrepris de coloniser l'arrière du bâtiment agricole. »
 
 ## On dit aussi
 
-Faucille, serpette, [gouillard](./gouillard.md) pour l'outil apparenté à manche long, [gouillette](./gouillette.md)
+Faucille, serpette, voulan, volant
+
+## Voir aussi
+
+[Gouillard](./gouillard.md), [gouillette](./gouillette.md), [picorgnet](./picorgnet.md), [repeller](./repeller.md), [ratiboiser](./ratiboiser.md)
 
 ## Pour aller plus loin
 
-* [« Voulan » - forme bourbonnaise de *faucille*, citée par le Wiktionnaire](https://fr.wiktionary.org/wiki/faucille){ target="_blank" }
-* [« Vula, volant, voulant » - faucille à herbe du Morvan, Patrimoine du Morvan](https://www.patrimoinedumorvan.org/objets-du-patrimoine/faucille-herbe){ target="_blank" }
+* [« Voulant », faucille - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« Voulan », appellation bourbonnaise de la faucille - Wiktionnaire](https://fr.wiktionary.org/wiki/voulan){ target="_blank" }
+* [La faucille à herbe et ses appellations régionales - Patrimoine du Morvan](https://www.patrimoinedumorvan.org/objets-du-patrimoine/faucille-herbe){ target="_blank" }

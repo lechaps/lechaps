@@ -4,13 +4,17 @@ Le **maro**, c'est le chat, celui de la maison, de la grange ou du voisin. Disti
 
 ## Exemple
 
-*Le maro chasse le liron dans le f'nau.*
+*Le maro chasse le liron dans le fneau.*
 
-> « Notre félin domestique poursuit actuellement, dans les hauteurs parfumées du grenier à foin, un rongeur nocturne dont l'imprudence confine au suicide et dont l'espérance de vie vient de subir une révision particulièrement défavorable. »
+> « Notre félin domestique vient d'entreprendre, dans les hauteurs parfumées du fenil, la poursuite d'un rongeur de belle constitution, manifestant ainsi, à notre grande satisfaction, qu'il conserve quelque souvenir des obligations contractuelles qui justifient sa présence et sa pension complète. »
 
 ## On dit aussi
 
-Chat, matou, minet
+Chat, matou, minet, minou, greffier
+
+## Voir aussi
+
+[Liron](./liron.md), [feneau](./feneau.md), [chinasse](./chinasse.md)
 
 ## Souvenir
 
@@ -20,5 +24,5 @@ Mon autre grand-père, lui, s'occupait de tant de chats qu'il avait renoncé à 
 
 ## Pour aller plus loin
 
-* [Attestation de « maro » au sens de matou dans le Cher, l'Indre et la Creuse - *La création métaphorique en français et en roman*](https://archive.org/stream/lacrationmtapho00goog/lacrationmtapho00goog_djvu.txt){ target="_blank" }
-* [Étude mentionnant « marot » parmi les noms dialectaux du chat - *Le français dialectal et marginal*](https://www.jstor.org/stable/44592777){ target="_blank" }
+* [« Maro », matou dans le Cher, l'Indre et la Creuse - La création métaphorique en français et en roman, Lazare Sainéan](https://restitutio.bcub.ro/storage/item/2024/Aug/la-creation-metaphorique/5ylWjFJEcRZx14dIgzO0zo9FhL8kmmKBFBzrQEOs.pdf#page=22){ target="_blank" }
+* [« Marro » et « maro », noms patois du chat mâle - La création métaphorique en français et en roman, Lazare Sainéan](https://restitutio.bcub.ro/storage/item/2024/Aug/la-creation-metaphorique/5ylWjFJEcRZx14dIgzO0zo9FhL8kmmKBFBzrQEOs.pdf#page=85){ target="_blank" }

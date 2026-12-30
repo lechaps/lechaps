@@ -10,8 +10,12 @@ Elle appartient à la maison au même titre que l'horloge et le buffet. À cette
 
 *La chinasse est encore partie après les poules.*
 
-> « Cette créature canine, manifestement gouvernée par un instinct de poursuite irrépressible, a de nouveau semé la panique parmi les volailles domestiques. »
+> « Cette créature canine, manifestement gouvernée par un instinct de poursuite irrépressible, vient de compromettre une nouvelle fois la sérénité de la communauté gallinacée, dont les occupations ordinaires ne la prédisposaient nullement à de tels exercices physiques. »
 
 ## On dit aussi
 
-Chienne, chien de ferme
+Chienne, cabote, chienne de ferme
+
+## Voir aussi
+
+[Maro](./maro.md), [piche](./piche.md), [jau](./jau.md), [niaquer](./niaquer.md)

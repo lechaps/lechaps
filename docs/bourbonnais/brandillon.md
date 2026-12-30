@@ -16,11 +16,17 @@ Bras maigres, bras d'allumettes, bras de poulet, baguettes, ficelles, tiges de f
 
 ## Voir aussi
 
-[Cannes de serin](./canne-de-serin.md), [grelé de taupière](./grelé-de-taupiere.md), [fête à bras](./fete-a-bras.md), [feneau](./feneau.md), [quetouffe](./quetouffe.md)
+[Cannes de serin](./canne-de-serin.md), [grelé de taupière](./grele-de-taupiere.md), [fête à bras](./fete-a-bras.md), [feneau](./feneau.md), [quetouffe](./quetouffe.md)
 
 ## Souvenir
 
-Je me souviens de ces étés où je donnais un coup de main à mon grand-père pour rentrer les bottes de foin. De ces longues journées de chaleur où la poussière vous collait à la peau, où les brins de foin vous piquaient jusque sous la chemise et où toute la campagne embaumait l'herbe sèche. J'étais alors adolescent, épais comme une tige de frein, mais persuadé d'avoir la force d'un homme fait. Avec toute la fougue de mon âge, j'empoignai une première botte de foin, bien décidé à montrer de quoi j'étais capable. Seulement, la bougresse était sensiblement plus lourde que prévu et faillit bien m'envoyer les quatre fers en l'air. Mon grand-père, qui n'avait rien perdu du spectacle, partit d'un grand éclat de rire. Avisant mes maigres bras, il me lança : « Ah ben, avec des brandillons pareils ! » Il n'en fallait pas davantage pour piquer mon orgueil, seule partie de mon anatomie qui eût alors atteint des proportions adultes. Toute la journée, je m'obstinai à soulever ces fichues bottes, quitte à y laisser le peu de forces que j'avais. Le soir venu, j'avais des courbatures jusque dans les oreilles, les mains couvertes d'ampoules et mes brandillons me faisaient un mal de chien. Je ne les aurais pourtant échangés contre les bras de personne. Ils avaient travaillé toute une journée avec ceux de mon grand-père.
+Je me souviens de ces étés où je donnais un coup de main à mon grand-père pour rentrer les bottes de foin. De ces longues journées de chaleur où la poussière vous collait à la peau, où les brins de foin vous piquaient jusque sous la chemise et où toute la campagne embaumait l'herbe sèche.
+
+J'étais alors adolescent, épais comme une tige de frein, mais persuadé d'avoir la force d'un homme fait. Avec toute la fougue de mon âge, j'empoignai une première botte de foin, bien décidé à montrer de quoi j'étais capable. Seulement, la bougresse était sensiblement plus lourde que prévu et faillit bien m'envoyer les quatre fers en l'air.
+
+Mon grand-père, qui n'avait rien perdu du spectacle, partit d'un grand éclat de rire. Avisant mes maigres bras, il me lança : « Ah ben, avec des brandillons pareils ! » Il n'en fallait pas davantage pour piquer mon orgueil, seule partie de mon anatomie qui eût alors atteint des proportions adultes. Toute la journée, je m'obstinai à soulever ces fichues bottes, quitte à y laisser le peu de forces que j'avais.
+
+Le soir venu, j'avais des courbatures jusque dans les oreilles, les mains couvertes d'ampoules et mes brandillons me faisaient un mal de chien. Je ne les aurais pourtant échangés contre les bras de personne. Ils avaient travaillé toute une journée avec ceux de mon grand-père.
 
 ## Pour aller plus loin
 

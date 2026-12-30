@@ -8,12 +8,20 @@ Le terre-neuve, avec ses allures de veau auquel on aurait appris à aboyer, sert
 
 *Ah, quand j'étais gamin, je mangeais autant qu'un chien d'Terre-Neuve !*
 
-> « Durant mes jeunes années, mon organisme exigeait un approvisionnement alimentaire si considérable qu'un grand chien de sauvetage maritime aurait pu, à mes côtés, passer pour une petite nature vaguement souffrante. »
+> « Durant mes jeunes années, les exigences alimentaires de mon organisme étaient telles qu'un terre-neuve adulte, au retour d'une éprouvante journée de sauvetage en haute mer, aurait pu passer à mes côtés pour un animal de constitution délicate, affecté d'un regrettable manque d'appétit. »
 
 ## On dit aussi
 
-Avoir un appétit d'ogre, manger comme quatre, avoir un estomac sans fond
+Avoir un appétit d'ogre, manger comme quatre, avoir un estomac sans fond, avoir une faim de loup, avoir un solide coup de fourchette
+
+## Voir aussi
+
+[Mangement](./mangement.md), [garganat](./garganat.md), [jabireux](./jabireux.md), [gueude](./gueude.md), [gonfle](./gonfle.md)
 
 ## Souvenir
 
-Mon père ressort cette expression en regardant ses petits-enfants dévorer à table avec cet appétit splendide et parfaitement indécent qu'ont les enfants quand ils n'ont pas encore appris à faire semblant de ne plus avoir faim. Il les regarde reprendre du plat, saucer, réclamer encore, et lâche avec un sourire : « Ah, moi, à leur âge, je mangeais autant qu'un chien d'Terre-Neuve. » C'est sa manière à lui de défendre leur gloutonnerie, presque de l'anoblir, comme si finir trois assiettes releve moins de la gourmandise que d'une saine tradition familiale.  Sur le moment, on rit surtout du chien, de sa taille supposée, de l'image un peu énorme. J'y entends la voix de mon père, cette façon qu'il a de glisser un morceau de sa jeunesse au milieu du repas, sans prévenir, entre le pain et le fromage. Et pendant quelques secondes, à travers l'appétit de ses petits-enfants, il redevient lui aussi un gamin affamé.
+Mon père ressort cette expression en regardant ses petits-enfants dévorer à table avec cet appétit splendide et parfaitement indécent qu'ont les enfants quand ils n'ont pas encore appris à faire semblant de ne plus avoir faim.
+
+Il les regarde reprendre du plat, saucer, réclamer encore, et lâche avec un sourire : « Ah, moi, à leur âge, je mangeais autant qu'un chien d'Terre-Neuve. » C'est sa manière à lui de défendre leur gloutonnerie, presque de l'anoblir, comme si finir trois assiettes relevait moins de la gourmandise que d'une saine tradition familiale.
+
+Sur le moment, on rit surtout du chien, de sa taille supposée, de l'image un peu énorme. J'y entends la voix de mon père, cette façon qu'il a de glisser un morceau de sa jeunesse au milieu du repas, sans prévenir, entre le pain et le fromage. Et pendant quelques secondes, à travers l'appétit de ses petits-enfants, il redevient lui aussi un gamin affamé.

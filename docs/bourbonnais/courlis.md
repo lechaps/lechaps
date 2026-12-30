@@ -10,16 +10,20 @@ Le plus vexant, c'est que le bougre mange comme quatre. On le regarde reprendre 
 
 *T'es sec comme un courlis.*
 
-> « Votre silhouette présente un degré d'amincissement si remarquable que l'on croirait voir un échassier mélancolique égaré dans un buffet de famille sans avoir touché au pâté. »
+> « Votre constitution présente une telle économie de matière qu'au regard des quantités alimentaires que je vous ai personnellement vu absorber, je demeure profondément perplexe quant à la destination finale de vos approvisionnements. »
 
 ## On dit aussi
 
-Maigre comme un clou, sec comme un coup de trique, décharné, échalas [avoir des cannes de serin](./canne-de-serin.md)
+Maigre comme un clou, sec comme un coup de trique, maigre comme un échalas, sec comme un hareng saur, décharné, squelettique, efflanqué, épais comme une tige de frein
+
+## Voir aussi
+
+[Avoir des cannes de serin](./canne-de-serin.md), [brandillon](./brandillon.md), [guedailler](./guedailler.md), [beuille](./beuille.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie Française](https://www.dictionnaire-academie.fr/article/A9C4632){ target="_blank" }
+* [« Sec comme un courlis » – Glossaire du parler de Diou (Allier), p. 104](https://projetbabel.org/diou/diou_2016.pdf#page=104){ target="_blank" }
+* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9C4632){ target="_blank" }
 * [Définition du CNRTL](https://www.cnrtl.fr/definition/courlis){ target="_blank" }
 * [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/courlis){ target="_blank" }
-* [Définition de Larousse](https://www.larousse.fr/dictionnaires/francais/courlis/19921){ target="_blank" }
-
+* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/courlis/19921){ target="_blank" }

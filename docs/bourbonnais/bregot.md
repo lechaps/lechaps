@@ -27,7 +27,7 @@ Le Bourbonnais a tout de même eu cette idée admirable de donner le même nom �
 
 ## Voir aussi
 
-[Bigne](./bigne.md), [parpillon](./parpillon.md), [mase](./mase.md), [fi d'putain](./fi-d-putain.md), [décaniller](./décaniller.md)
+[Bigne](./bigne.md), [parpillon](./parpillon.md), [mase](./mase.md), [fi d'putain](./fi-d-putain.md), [décaniller](./decaniller.md)
 
 ## Pour aller plus loin
 

@@ -8,14 +8,19 @@ Dans certaines vieilles fermes, on renonce d'ailleurs à redresser quoi que ce s
 
 *Agadon, ça peut pas t'nir, c'est tout de guingouin !*
 
-> « Considérez donc cette construction : son inclinaison générale, son absence manifeste d'aplomb et son mépris presque philosophique des lois de l'équilibre ne permettent guère d'envisager une stabilité durable. »
+> « Considérez donc cette construction dont l'inclinaison générale, l'absence manifeste d'aplomb et le mépris presque philosophique des lois de l'équilibre ne permettent guère d'envisager une stabilité durable, sauf intervention providentielle ou modification substantielle des principes de la gravitation universelle. »
 
 ## On dit aussi
 
-[À la va comme j'te pousse](a-la-va-comme-j-te-pousse.md), de guingois, de travers, de biais, de bricole
+De guingois, de travers, de biais, de bricole, de traviole, de traversin, tout de berlingue, mal fichu, bancal, [à la va comme j'te pousse](./a-la-va-comme-j-te-pousse.md)
+
+## Voir aussi
+
+[Dré](./dre.md), [agaler](./agaler.md), [tenir que du branle](./tenir-que-du-branle.md), [éboueller](./s-eboueller.md), [bousiller](./bousiller.md)
 
 ## Pour aller plus loin
 
+* [De gingouin, « de guingois, de travers » - Petit Recueil du parler de Diou, page 60](https://projetbabel.org/diou/diou_2016.pdf#page=60){ target="_blank" }
 * [Définition de « guingois » - Académie française](https://www.dictionnaire-academie.fr/article/A9G1759){ target="_blank" }
 * [Définition et étymologie de « guingois » - CNRTL](https://www.cnrtl.fr/definition/guingois){ target="_blank" }
 * [Définition de « de guingois » - Wiktionnaire](https://fr.wiktionary.org/wiki/de_guingois){ target="_blank" }

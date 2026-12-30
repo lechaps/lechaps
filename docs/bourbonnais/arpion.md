@@ -19,7 +19,7 @@ Le mot est goguenard, un peu vulgaire, presque affectueux. Il appartient aux fin
 
 ## Voir aussi
 
-[Ergo](./ergo.md), [molton](./molton.md), [couelle](./couelle.md), [pinasse](./pinasse.md), [mettre les souliers à manger la viande](./mettre-les-souliers-a-manger-la-viande.md)
+[Ergo](./ergo.md), [molton](./molton.md), [couelle](./couelle.md), [pinasse](./pinasse.md), [souliers à manger la viande](./souliers-a-manger-la-viande.md)
 
 ## Pour aller plus loin
 

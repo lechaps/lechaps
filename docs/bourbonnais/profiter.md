@@ -10,11 +10,15 @@ Profiter, c'est grandir, se développer, prendre de la force, des joues et quelq
 
 ## On dit aussi
 
-Grandir, pousser, se développer, prendre de la force
+Grandir, pousser, se développer, forcir, prendre de la force, s'étoffer, prendre du poids
+
+## Voir aussi
+
+[Fiat](./fiat.md), [guedailler](./guedailler.md), [grelé de taupière](./grele-de-taupiere.md)
 
 ## Pour aller plus loin
 
 * [Définition de « profiter » - Académie française, 8e édition](https://www.dictionnaire-academie.fr/article/A8P2823){ target="_blank" }
-* [Définition et attestations de « profiter » - CNRTL](https://www.cnrtl.fr/definition/profiter){ target="_blank" }
+* [Définition et attestations historiques de « profiter » - CNRTL](https://www.cnrtl.fr/definition/profiter){ target="_blank" }
 * [Définition de « profiter » - Wiktionnaire](https://fr.wiktionary.org/wiki/profiter){ target="_blank" }
 * [Définition de « profiter » - Larousse](https://www.larousse.fr/dictionnaires/francais/profiter/64177){ target="_blank" }

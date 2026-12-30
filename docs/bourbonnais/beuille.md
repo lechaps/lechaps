@@ -2,7 +2,9 @@
 
 La **beuille**, c'est le ventre qui arrive dans une pièce une demi-seconde avant le bonhomme. Pas forcément énorme, non. Mais installé. Confortable. Un ventre de bon vivant, de ceux qui ont mangé, trinqué, recommencé.
 
-Dans le Bourbonnais, la **beuille** raconte souvent davantage la vie d'un homme que ses discours : les repas du dimanche, les casse-croûtes au saucisson, les litres de rouge bus debout dans les granges froides et les desserts « juste pour finir ». On s'en moque beaucoup, d'ailleurs. Affectueusement, bien sûr (enfin… la plupart du temps). Parce que quand quelqu'un prend de la **beuille**, ça devient immédiatement une affaire publique, commentée avec la délicatesse d'un troupeau de sangliers dans un potager. Et celui qui vous fait remarquer que vous avez pris de la beuille rentre généralement la sienne le temps de finir sa phrase.
+Dans le Bourbonnais, la **beuille** raconte souvent davantage la vie d'un homme que ses discours : les repas du dimanche, les casse-croûtes au saucisson, les litres de rouge bus debout dans les granges froides et les desserts « juste pour finir ». On s'en moque beaucoup, d'ailleurs. Affectueusement, bien sûr (enfin… la plupart du temps).
+
+Parce que quand quelqu'un prend de la **beuille**, ça devient immédiatement une affaire publique, commentée avec la délicatesse d'un troupeau de sangliers dans un potager. Et celui qui vous fait remarquer que vous avez pris de la beuille rentre généralement la sienne le temps de finir sa phrase.
 
 ## Exemple
 

@@ -10,8 +10,12 @@ Occupation sans rendement déclaré, mais d'une importance considérable dans la
 
 *T'as donc fini de roisser par les rues ? Rentre, la soupe est su' la table.*
 
-> « Auriez-vous enfin achevé cette interminable déambulation sans objet apparent, afin de regagner le domicile familial avant que le potage, la patience de la maisonnée et le peu de réputation qu'il vous reste ne soient définitivement refroidis ? »
+> « Auriez-vous enfin l'obligeance de mettre un terme à vos interminables pérégrinations et de regagner le domicile familial, la température du potage diminuant désormais dans des proportions rigoureusement inverses à celle du tempérament de la cuisinière ? »
 
 ## On dit aussi
 
-Traîner, rôder, déambuler, battre les rues, baguenauder
+Traîner, rôder, déambuler, battre les rues, baguenauder, flâner, musarder, vadrouiller, aller de-ci de-là, tourner en rond
+
+## Voir aussi
+
+[Feurgner](./feurgner.md), [épicher](./epicher.md), [jargeoter](./jargeoter.md)

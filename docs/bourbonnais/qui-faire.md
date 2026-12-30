@@ -8,13 +8,17 @@
 
 *Qui faire que t'as fait ça ?*
 
-> « Auriez-vous l'obligeance de m'expliquer par quel remarquable enchaînement de raisonnements vous en êtes venu à juger cette initiative opportune ? »
+> « Auriez-vous l'obligeance de m'expliquer par quel remarquable enchaînement de raisonnements vous en êtes venu à juger cette initiative opportune, et à quel moment précis de votre réflexion la perspective de vous abstenir a cessé de vous paraître envisageable ? »
 
 ## On dit aussi
 
-Pourquoi, dans quel but, à cause que, comment que ça se fait
+Pourquoi, pour quelle raison, dans quel but, à cause que, comment que ça se fait, qu'est-ce qui t'a pris
+
+## Voir aussi
+
+[Là-vou](./la-vou.md), [qui que](./qui-que.md)
 
 ## Pour aller plus loin
 
-* [« Qui faire ? » dans le Petit Recueil du parler de Diou](https://projetbabel.org/diou/f.htm){ target="_blank" }
-* [« Qui faire ? » dans la grammaire du parler bourbonnais de Diou](https://projetbabel.org/diou/grammaire.htm){ target="_blank" }
+* [« Qui faire ? » au sens de « pourquoi ? » - Petit Recueil du parler de Diou, page 17](https://projetbabel.org/diou/diou_2016.pdf#page=17){ target="_blank" }
+* [Les tournures interrogatives et les différentes manières de dire « pourquoi » - Grammaire du parler bourbonnais de Diou](https://projetbabel.org/diou/grammaire.htm){ target="_blank" }

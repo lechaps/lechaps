@@ -8,18 +8,23 @@ La différence entre un outil **esquinté** et son propriétaire tient essentiel
 
 ## Exemple
 
-*J'ai esquinté la brouette et du coup j'me suis esquinté l'dos en voulant la r'lever.*
+*J'ai esquinté la brouette et, du coup, j'me suis esquinté l'dos en voulant la r'lever.*
 
-> « Dans une tentative aussi courageuse que techniquement discutable pour redresser ce véhicule à propulsion humaine, j'ai simultanément compromis son intégrité mécanique et gravement contrarié l'ensemble de ma charpente lombaire. »
+> « Après avoir malencontreusement compromis l'intégrité mécanique de ma brouette, j'ai jugé opportun, en tentant de la redresser, d'étendre les conséquences de cet incident à ma propre colonne vertébrale, de sorte que nous sommes désormais deux à nécessiter l'intervention d'un spécialiste. »
 
 ## On dit aussi
 
-Abîmer, endommager, détériorer, blesser, amocher, éreinter
+1. Abîmer, endommager, détériorer, amocher, démolir, [masibler](./masibler.md), [bousiller](./bousiller.md)
+2. Blesser, meurtrir, éreinter, épuiser, exténuer, mettre sur les rotules, casser les reins
+
+## Voir aussi
+
+[Berouette](./berouette.md), [arquer](./arquer.md), [agaler](./agaler.md), [se taler](./se-taler.md), [piouzouné](./piouzoune.md), [fête à bras](./fete-a-bras.md)
 
 ## Pour aller plus loin
 
 * [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9E2650){ target="_blank" }
 * [Définition du CNRTL](https://www.cnrtl.fr/definition/esquinter){ target="_blank" }
-* [Étymologie du CNRTL](https://www.cnrtl.fr/etymologie/esquinter){ target="_blank" }
+* [Étymologie du CNRTL, origine provençale et latine du verbe](https://www.cnrtl.fr/etymologie/esquinter){ target="_blank" }
 * [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/esquinter){ target="_blank" }
-* [Définition de Larousse](https://www.larousse.fr/dictionnaires/francais/esquinter/31073){ target="_blank" }
+* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/esquinter/31073){ target="_blank" }

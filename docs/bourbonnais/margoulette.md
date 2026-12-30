@@ -12,7 +12,12 @@ La **margoulette**, c'est la bouche, la mâchoire et, par une de ces extensions 
 
 ## On dit aussi
 
-Se casser la figure, la gueule, la binette, le nez (au choix, ou tout en même temps)
+1. Bouche, mâchoire, menton, figure, trogne, gueule, museau, binette
+2. Se casser la figure, la gueule, la binette, le nez (au choix, ou tout en même temps)
+
+## Voir aussi
+
+[S'éboueller](./s-eboueller.md), [s'élarder](./s-elarder.md), [s'entraver](./s-entraver.md), [écaler](./ecaler.md), [esquinter](./esquinter.md)
 
 ## Souvenir
 
@@ -20,8 +25,9 @@ Moi, la margoulette, je l'ai souvent menée au ras du gravier, surtout à vélo,
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9M1096){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/margoulette){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/margoulette){ target="_blank" }
-* [Expression « se casser la margoulette » - Wiktionnaire](https://fr.wiktionary.org/wiki/se_casser_la_margoulette){ target="_blank" }
-* [Origine et sens de l'expression - Expressio](https://www.expressio.fr/expressions/se-casser-la-margoulette/page-6){ target="_blank" }
+* [« Margot », pie et excès de boisson - Petit Recueil du parler de Diou, Roger Gilliet, page 69](https://projetbabel.org/diou/diou_2016.pdf#page=69){ target="_blank" }
+* [Mention de « margot », ancien nom d'oiseau - Académie française, étymologie de « margotter »](https://www.dictionnaire-academie.fr/article/A9M1093){ target="_blank" }
+* [Définition et étymologie de « margot » - CNRTL](https://www.cnrtl.fr/lexicographie/margot){ target="_blank" }
+* [Définition de « margot » - Wiktionnaire](https://fr.wiktionary.org/wiki/margot){ target="_blank" }
+* [« Prendre une margot », « tenir une margot », s'enivrer, être ivre - Bob, dictionnaire d'argot](https://www.languefrancaise.net/Bob/32664){ target="_blank" }
+* [« Margot », usages du Lyonnais et du Massif central - Le Jean-foutre et la Marie-salope, Maurice Gillet](https://www.languefrancaise.net/dev6/uploads/Argot/G/Gillet2013/youblisher.com-591393-Le_jean_foutre_et_la_marie_salope_2013.pdf#page=289){ target="_blank" }

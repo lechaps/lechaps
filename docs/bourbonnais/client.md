@@ -8,14 +8,18 @@ Il vous regarde charger la remorque, les deux mains dans les poches, dont il ne 
 
 *Tiens, v'là encore un client qui débarque.*
 
-> « Voici qu'apparaît une nouvelle personnalité manifestement persuadée que mon emploi du temps possède la souplesse administrative d'un retraité un jour férié. »
+> « Voici qu'apparaît un nouvel ambassadeur du désœuvrement, manifestement convaincu que mes occupations professionnelles constituent une regrettable entrave à la satisfaction de ses besoins conversationnels. »
 
 ## On dit aussi
 
-Visiteur, quémandeur, importun, emmerdeur (quand la journée était déjà mal partie)
+Importun, gêneur, visiteur intempestif, solliciteur, quémandeur, casse-pieds, emmerdeur (quand la journée est déjà mal partie)
+
+## Voir aussi
+
+[Jargeoter](./jargeoter.md), [beugueuyou](./beugueuyou.md), [tasiner](./tasiner.md), [arpelou](./arpelou.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie Française](https://www.dictionnaire-academie.fr/article/A9C2589){ target="_blank" }
-* [Définition du wiktionnaire](https://fr.wiktionary.org/wiki/client){ target="_blank" }
+* [Définition du Wiktionnaire, notamment le sens ironique et familier](https://fr.wiktionary.org/wiki/client){ target="_blank" }
+* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9C2589){ target="_blank" }
 * [Définition du CNRTL](https://www.cnrtl.fr/definition/client){ target="_blank" }

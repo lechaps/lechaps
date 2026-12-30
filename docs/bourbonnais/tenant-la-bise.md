@@ -8,16 +8,23 @@ Quand les haricots donnent **à tenant la bise**, on en mange le midi, on en éq
 
 *Y'en a à t'nant la bise !*
 
-> « La profusion atteint désormais des proportions telles que l'abondance elle-même, débordée par ses propres excès, envisage sérieusement de solliciter le renfort des autorités cantonales. »
+> « La production atteint désormais des proportions si considérables que les capacités de récolte, de conservation et d'absorption de la communauté familiale se trouvent simultanément dépassées, malgré le concours appréciable de quelques beaux-frères particulièrement bien disposés du côté de l'appétit. »
 
 ## On dit aussi
 
-À tenant la bise, [abonde](./abonde.md)
+À foison, en abondance, à profusion, à volonté, à plein, à gogo, à ne plus savoir qu'en faire, [abonde](./abonde.md)
+
+## Voir aussi
+
+[Esmailler](./esmailler.md), [entaper](./entaper.md), [détaper](./detaper.md), [grevicher](./grevicher.md), [greute](./greute.md)
 
 ## Souvenir
 
-J'entendais cette expression au moment des récoltes, quand les paniers de pommes s'alignaient dans la remise et qu'on ne savait déjà plus où poser les suivants. Mon grand-père regardait tout ça, puis disait : « Ah ben c't'année, y'en a à t'nant la bise », avec la satisfaction grave d'un ministre annonçant l'excédent national. Ça sentait le fruit mûr et la paille. Restait à rentrer les derniers paniers, et l'abondance devenait alors une affaire de reins.
+J'entendais cette expression au moment des récoltes, quand les paniers de pommes s'alignaient dans la remise et qu'on ne savait déjà plus où poser les suivants. Mon grand-père regardait tout ça, puis disait « Ah ben c't'année, y'en a à t'nant la bise », avec la satisfaction grave d'un ministre annonçant l'excédent national.
+
+Ça sentait le fruit mûr et la paille. Restait à rentrer les derniers paniers, et l'abondance devenait alors une affaire de reins.
 
 ## Pour aller plus loin
 
-* [Lexique dauphinois - entrée « tenant la bise »](https://www.electriccafe.org/dauphinois/list.php?char=T){ target="_blank" }
+* [« À tenant la bise », au sens de « sans s'arrêter, avec énergie » - Lexique dauphinois](https://www.electriccafe.org/dauphinois/lexique.pdf#page=71){ target="_blank" }
+* [« À tenant la bise » et les expressions de durée et d'intensité dans les parlers régionaux - Centre d'études francoprovençales, page 123](https://www.centre-etudes-francoprovencales.eu/d/634/actes-2014_735.pdf#page=123){ target="_blank" }

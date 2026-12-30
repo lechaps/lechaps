@@ -10,14 +10,17 @@ Mais **rougner** n'est pas se plaindre ! Se plaindre, c'est espérer une amélio
 
 *T'en as pas marre de rougner ?*
 
-> « N'éprouvez-vous donc aucune lassitude à renouveler vos doléances? »
+> « N'éprouvez-vous donc aucune lassitude à renouveler, avec une régularité qui force l'admiration, l'inventaire exhaustif des contrariétés que l'univers, dans son obstination manifeste à fonctionner sans votre consentement, vous inflige quotidiennement ? »
 
 ## On dit aussi
 
-Être en rogne, ronchonner, maugréer, râler, rouspéter, [marmouner](./marmouner.md).
+Être en rogne, ronchonner, maugréer, râler, rouspéter, grommeler, grogner, bougonner, pester, récriminer, [marmouner](./marmouner.md)
+
+## Voir aussi
+
+[Chaboui](./chaboui.md), [hurler comme un abrase](./hurler-comme-un-abrase.md), [beugler](./beugler.md), [trouver mauvais](./trouver-mauvais.md)
 
 ## Pour aller plus loin
 
-* [*Petit Recueil du parler de Diou*, à l'entrée « reugner ou rougner »](https://projetbabel.org/diou/r.htm){ target="_blank" }.
-* [Bulletin municipal de Saint-Setiers, n° 7 (PDF)](https://www.st-setiers.fr/_files/ugd/240766_cb186b56740940f3b7f4efaa0e795a1b.pdf){ target="_blank" }.
-* [Émile Littré, *Dictionnaire de la langue française*, à l'entrée « rogner »](https://littre.fr-academic.com/60634/rogner){ target="_blank" }.
+* [« Reugner ou rougner », être en rogne, en colère - Glossaire du parler de Diou, page 89](https://projetbabel.org/diou/diou_2016.pdf#page=89){ target="_blank" }
+* [« Rougner », ronchonner, rouspéter, et « rougne », personne de mauvais caractère - Bulletin municipal de Saint-Setiers, n° 7, page 9](https://www.st-setiers.fr/_files/ugd/240766_cb186b56740940f3b7f4efaa0e795a1b.pdf#page=9){ target="_blank" }

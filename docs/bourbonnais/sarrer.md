@@ -12,9 +12,13 @@ On **sarre** aussi dans le buffet les économies du ménage, les biscuits du dim
 
 ## On dit aussi
 
-Fermer, serrer, renfermer, mettre à l'abri
+Fermer, clore, serrer, enfermer, renfermer, ranger, mettre à l'abri, mettre en sûreté
+
+## Voir aussi
+
+[Jalignier](./jalignier.md), [piche](./piche.md), [nine](./nine.md), [jau](./jau.md), [giole](./giole.md), [nieu](./nieu.md), [roucher](./roucher.md)
 
 ## Pour aller plus loin
 
-* [« Sarrer » dans la *Grammaire et dictionnaire du patois bourbonnais* de Paul Duchon](https://archive.org/stream/grammaireetdicti00duchuoft/grammaireetdicti00duchuoft_djvu.txt){ target="_blank" }
-* [Formes régionales de « serrer » au sens de « fermer » - Littré](https://www.littre.org/definition/serrer){ target="_blank" }
+* [« Sarrer », fermer ou ranger dans un meuble - Grammaire et dictionnaire du patois bourbonnais de Paul Duchon](https://archive.org/stream/grammaireetdicti00duchuoft/grammaireetdicti00duchuoft_djvu.txt){ target="_blank" }
+* [Forme berrichonne « sarrer » et emplois régionaux de « serrer » - Littré](https://www.littre.org/definition/serrer){ target="_blank" }

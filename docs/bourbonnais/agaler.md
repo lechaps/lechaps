@@ -25,11 +25,13 @@ Le même mot pour la terre et pour les épaules des anciens. Un peu rêche, peut
 
 ## Voir aussi
 
-[Marre](./marre.md), [kroumir](./kroumir.md), [piouzouné](./piouzouné.md), [se taler](./se-taler.md)
+[Marre](./mare.md), [kroumir](./kroumir.md), [piouzouné](./piouzoune.md), [se taler](./se-taler.md)
 
 ## Souvenir
 
-Je revois mon grand-père avec sa marre au bout du jardin, un chapeau mangé par les années et les épaules déjà un peu rentrées dans le paysage. Il passait le dos de l'outil sur la terre fraîchement retournée en disant « Faut y agaler ça. » Et il faisait ça doucement, presque tendrement, comme s'il coiffait quelqu'un avant une photo de famille. Plus tard, j'ai compris qu'il parlait pareil des hommes. De ceux qu'un deuil, une faillite ou une femme partie avaient fini par courber, la vie possédant elle aussi une belle collection d'outils pour aplanir les bonshommes. Et puis il y avait mon autre grand-père, toujours prêt à couper court aux plaintes des autres avec sa phrase à lui. *« Oh, ch'suis p'tête agalé, avec l'âge. Après tout, Jésus-Christ a souffert… mais nous aussi, on en a enduré. »* Il disait ça avec un petit sourire en coin, comme une vérité qu'on ne discute pas. Après ça, plus personne n'osait trop se lamenter.
+Je revois mon grand-père avec sa marre au bout du jardin, un chapeau mangé par les années et les épaules déjà un peu rentrées dans le paysage. Il passait le dos de l'outil sur la terre fraîchement retournée en disant « Faut y agaler ça. » Et il faisait ça doucement, presque tendrement, comme s'il coiffait quelqu'un avant une photo de famille. Plus tard, j'ai compris qu'il parlait pareil des hommes. De ceux qu'un deuil, une faillite ou une femme partie avaient fini par courber, la vie possédant elle aussi une belle collection d'outils pour aplanir les bonshommes.
+
+Et puis il y avait mon autre grand-père, toujours prêt à couper court aux plaintes des autres avec sa phrase à lui. *« Oh, ch'suis p'tête agalé, avec l'âge. Après tout, Jésus-Christ a souffert… mais nous aussi, on en a enduré. »* Il disait ça avec un petit sourire en coin, comme une vérité qu'on ne discute pas. Après ça, plus personne n'osait trop se lamenter.
 
 ## Pour aller plus loin
 

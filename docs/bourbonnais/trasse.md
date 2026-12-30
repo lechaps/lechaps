@@ -8,14 +8,19 @@ Elle marque la limite, certes, mais une limite vivante, changeante, blanche d'au
 
 *Faut pas passer par là, y a la trasse du voisin.*
 
-> « Je vous recommande instamment de choisir un autre itinéraire, la frontière végétale de notre voisin présentant un enchevêtrement d'épines dont l'hospitalité paraît, à première vue, fort discutable. »
+> « Je vous recommande instamment d'emprunter un autre itinéraire, la frontière végétale de notre voisin disposant d'un système de défense particulièrement épineux, dont le franchissement risquerait de compromettre simultanément l'intégrité de votre pantalon et la qualité de nos relations de voisinage. »
 
 ## On dit aussi
 
-Bouchure
+Bouchure, haie, haie vive, clôture végétale
+
+## Voir aussi
+
+[Échailler](./echailler.md), [picorgnet](./picorgnet.md), [repeller](./repeller.md), [ratiboiser](./ratiboiser.md), [racta](./racta.md)
 
 ## Pour aller plus loin
 
-* [Définition de « trace » - Académie française (sens général : marque ou vestige)](https://www.dictionnaire-academie.fr/article/A9T1724){ target="_blank" }
+* [« Trace », haie, bouchure - Glossaire du parler de Diou](https://projetbabel.org/diou/diou_2016.pdf#page=97){ target="_blank" }
+* [« Trace » au sens de « haie » - Patois bourbonnais de Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« Trasse », « tresse », « trosse » et « bouchure », appellations traditionnelles de la haie - Patrimoine du Morvan](https://www.patrimoinedumorvan.org/activite-humaine/usage-du-vegetal/les-haies){ target="_blank" }
 * [Forêts et bocage bourbonnais - Paysages d'Auvergne-Rhône-Alpes](https://www.paysages.auvergne-rhone-alpes.gouv.fr/5-01-forets-et-bocage-bourbonnais-a505.html){ target="_blank" }
-* [Patois bourbonnais : mots usuels - Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }

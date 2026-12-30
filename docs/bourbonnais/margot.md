@@ -4,9 +4,9 @@ Une **margot**, c'est une pie, bien sûr, mais dite ainsi elle devient presque u
 
 Mais **prendre une margot**, c'est prendre une cuite. Une vraie, de celles qui vous font quitter le comptoir avec des projets considérables et rentrer chez vous avec le concours du portail. On part boire un verre, un seul, parole d'homme. Seulement voilà, on rencontre d'autres hommes, également sur leur premier verre et tout aussi dignes de confiance. Pendant ce temps, la pendule, cette sournoise, avance sans faire de bruit. À minuit, on refait le monde. À une heure, on s'efforce de rester dans celui-ci.
 
-Le lendemain, la **margot** jacasse encore sous le crâne, avec une ponctualité que vous n'avez jamais eue au boulot.On l'accuse volontiers de voler les objets brillants. Celle du comptoir préfère l'argent liquide, la dignité et quelques heures de mémoire.
+Le lendemain, la **margot** jacasse encore sous le crâne. On accuse volontiers celle du noyer de voler les objets brillants. Celle du comptoir préfère l'argent liquide, la dignité et quelques heures de mémoire.
 
-## Exemple
+## Exemples
 
 ### Ce qui se plume
 
@@ -22,15 +22,18 @@ Le lendemain, la **margot** jacasse encore sous le crâne, avec une ponctualité
 
 ## On dit aussi
 
-1. Pie
-2. Cuite, biture, beuverie, se soûler, en prendre une bonne
+1. Pie, pie bavarde, oyasse, [jasse](./jasse.md)
+2. Cuite, biture, mufflée, murge, soulographie, prendre une bonne charge
+
+## Voir aussi
+
+[Gonfle](./gonfle.md), [dégueniller](./degueniller.md), [dévorer](./devorer.md), [imbranlable](./imbranlable.md), [corgnole](./corgnole.md)
 
 ## Pour aller plus loin
 
+* [« Margot », pie et excès de boisson - Petit Recueil du parler de Diou, Roger Gilliet, page 69](https://projetbabel.org/diou/diou_2016.pdf#page=69){ target="_blank" }
 * [Mention de « margot », ancien nom d'oiseau - Académie française, étymologie de « margotter »](https://www.dictionnaire-academie.fr/article/A9M1093){ target="_blank" }
-* [Définition de « margot » - CNRTL](https://www.cnrtl.fr/lexicographie/margot){ target="_blank" }
+* [Définition et étymologie de « margot » - CNRTL](https://www.cnrtl.fr/lexicographie/margot){ target="_blank" }
 * [Définition de « margot » - Wiktionnaire](https://fr.wiktionary.org/wiki/margot){ target="_blank" }
-* [Définition de « margot » - Littré](https://www.littre.org/definition/margot){ target="_blank" }
-* [Histoire du nom d'oiseau « margot » - Université de Sherbrooke](https://nfom.recherche.usherbrooke.ca/margau-margot.html){ target="_blank" }
-* [« Prendre une margot », « tenir une margot » : s'enivrer, être ivre — Bob, dictionnaire d'argot, avec une attestation de 1965](https://www.languefrancaise.net/Bob/32664){ target="_blank" }
-* [« Margot » — Le Jean-foutre et la Marie-salope, de Maurice Gillet : « prendre une margot » dans le Lyonnais et « avoir la margot » dans le Massif central (PDF)](https://www.languefrancaise.net/dev6/uploads/Argot/G/Gillet2013/youblisher.com-591393-Le_jean_foutre_et_la_marie_salope_2013.pdf){ target="_blank" }
+* [« Prendre une margot », « tenir une margot », s'enivrer, être ivre - Bob, dictionnaire d'argot](https://www.languefrancaise.net/Bob/32664){ target="_blank" }
+* [« Margot », usages du Lyonnais et du Massif central - Le Jean-foutre et la Marie-salope, Maurice Gillet](https://www.languefrancaise.net/dev6/uploads/Argot/G/Gillet2013/youblisher.com-591393-Le_jean_foutre_et_la_marie_salope_2013.pdf#page=289){ target="_blank" }

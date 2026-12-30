@@ -20,8 +20,10 @@ Regarde donc, vois donc, observe un peu, regarde-moi ça, tiens, regarde !
 
 ## Voir aussi
 
-[zieuter](./zieuter.md), [épicher](./épicher.md), [défigurer](./défigurer.md)
+[épicher](./epicher.md), [défigurer](./defigurer.md)
 
 ## Souvenir
 
-« Agadon ! » C'était le signal. Une sommation douce. Il fallait que je laisse là ce que j'étais en train de faire et que je regarde. Tout de suite. Il y avait dans ce mot une urgence sans inquiétude, celle des petits spectacles de la vie qui ne prennent pas la peine de vous attendre. Je tournais la tête, parfois trop tard. Alors on m'expliquait ce que je venais de manquer, ce qui, à mes yeux de gamin, constituait une consolation assez médiocre. Je ne me souviens plus très bien de tout ce qu'on m'a fait regarder. En revanche, je me souviens parfaitement de la voix qui me disait de le faire.
+« Agadon ! » C'était le signal. Une sommation douce. Il fallait que je laisse là ce que j'étais en train de faire et que je regarde. Tout de suite. Il y avait dans ce mot une urgence sans inquiétude, celle des petits spectacles de la vie qui ne prennent pas la peine de vous attendre. Je tournais la tête, parfois trop tard.
+
+Alors on m'expliquait ce que je venais de manquer, ce qui, à mes yeux de gamin, constituait une consolation assez médiocre. Je ne me souviens plus très bien de tout ce qu'on m'a fait regarder. En revanche, je me souviens parfaitement de la voix qui me disait de le faire.

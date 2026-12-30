@@ -31,7 +31,9 @@ C'est un mot qui a du ventre et des manières franchement porcines (dit avec ten
 
 ## Souvenir
 
-Je revois encore le cantonnier, le sourire toujours prêt. Un homme d'une gentillesse rare, boute-en-train apprécié de tous, qui avait le rire facile, la plaisanterie jamais méchante et son clairon pour ajouter, quand l'envie lui en prenait, un peu de musique à la bonne humeur générale. Il appelait toujours son verre « sa bacholle », même lorsqu'il buvait dans un simple gobelet à moutarde. Mon grand-père, lui, disait « bachasse ». Deux mots pour un même usage, et voilà toute la diversité des parlers bourbonnais qui tient dans un verre ! Il me suffit aujourd'hui de prononcer ces deux mots pour retrouver deux voix, deux sourires et, quelque part au milieu, un petit verre à moutarde.
+Je revois encore le cantonnier, le sourire toujours prêt. Un homme d'une gentillesse rare, boute-en-train apprécié de tous, qui avait le rire facile, la plaisanterie jamais méchante et son clairon pour ajouter, quand l'envie lui en prenait, un peu de musique à la bonne humeur générale. Il appelait toujours son verre « sa bacholle », même lorsqu'il buvait dans un simple gobelet à moutarde. 
+
+Mon grand-père, lui, disait « bachasse ». Deux mots pour un même usage, et voilà toute la diversité des parlers bourbonnais qui tient dans un verre ! Il me suffit aujourd'hui de prononcer ces deux mots pour retrouver deux voix, deux sourires et, quelque part au milieu, un petit verre à moutarde.
 
 ## Pour aller plus loin
 

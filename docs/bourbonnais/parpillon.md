@@ -8,15 +8,18 @@ Pour aller d'un dahlia à son voisin, distant d'une vingtaine de centimètres, i
 
 *Agadon le parpillon sur les fleurs, là !*
 
-> « Veuillez considérer, je vous prie, ce délicat lépidoptère qui, dans une chorégraphie aérienne d'une remarquable désinvolture, vient d'élire domicile parmi nos fleurs, lesquelles n'avaient pourtant formulé aucune invitation officielle. »
+> « Veuillez considérer, je vous prie, ce délicat lépidoptère qui vient enfin de se poser sur cette fleur après avoir emprunté un itinéraire dont le tracé laisse supposer une méconnaissance presque militante des principes élémentaires de la géométrie euclidienne. »
 
 ## On dit aussi
 
 Papillon
 
+## Voir aussi
+
+[Lisette](./lisette.md), [mase](./mase.md), [bregot](./bregot.md)
+
 ## Pour aller plus loin
 
-* [« Parpillon » dans la Grammaire et dictionnaire du patois bourbonnais de Paul Duchon](https://studylibfr.com/doc/4308539/grammaire-et-dictionnaire-du-patois-bourbonnais){ target="_blank" }
-* [Grammaire et dictionnaire du patois bourbonnaisédition numérisée](https://openlibrary.org/books/OL13524129M){ target="_blank" }
-* [« Parpillon » dans le dictionnaire angevin Wiki-Anjou](https://www.wiki-anjou.fr/index.php/Parpillon){ target="_blank" }
-* [« Papillon » dans le Littréavec mention de la forme « parpillon »](https://www.littre.org/definition/papillon){ target="_blank" }
+* [« Parpillon », papillon - Grammaire et dictionnaire du patois bourbonnais de Paul Duchon](https://studylibfr.com/doc/4308539/grammaire-et-dictionnaire-du-patois-bourbonnais){ target="_blank" }
+* [« Parpillon » dans le parler angevin - Wiki-Anjou](https://www.wiki-anjou.fr/index.php/Parpillon){ target="_blank" }
+* [« Papillon », avec mention de la forme « parpillon » dans le Berry et à Genève - Littré](https://www.dictionnairelelittre.com/mot/papillon/){ target="_blank" }

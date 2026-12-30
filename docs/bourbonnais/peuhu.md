@@ -8,8 +8,12 @@
 
 *J'ai poussé la porte et peuhu ! Le balai m'est tombé su' la tête.*
 
-> « À peine eus-je entrouvert l'huis que l'instrument ménager, jusque-là perfidement appuyé contre le mur, s'abattit sur mon crâne avec une soudaineté digne d'un attentat domestique. »
+> « À peine eus-je entrouvert l'huis que l'instrument ménager, jusque-là perfidement dissimulé derrière le battant, s'abattit sur mon crâne avec une soudaineté et une précision qui permettent difficilement d'écarter l'hypothèse d'un attentat domestique prémédité. »
 
 ## On dit aussi
 
-Pan, paf, boum
+Pan, paf, boum, bing, vlan, badaboum, patatras
+
+## Voir aussi
+
+[Mournifle](./mournifle.md), [bigne](./bigne.md), [taloche](./taloche.md), [margoulette](./margoulette.md), [s'éboueller](./s-eboueller.md)

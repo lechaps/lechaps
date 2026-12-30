@@ -22,6 +22,6 @@ Le temps se gâte, ça menace, ça tourne à l'orage, ça se couvre, le temps se
 
 ## Souvenir
 
-## Souvenir
+Cet après-midi-là, nous étions au jardin, mon grand-père et moi. Le soleil donnait toujours, mais la lumière avait pris cette drôle de couleur jaune qui précède les gros orages. Mon grand-père s'est redressé lentement, dans un craquement de reins, et a regardé du côté des bois. « Houuuu… ça bergniace. Laisse tomber, on rentre. » On avait tout juste traversé la cour que les premières grosses gouttes mitraillaient les tôles du hangar.
 
-Cet après-midi-là, nous étions au jardin, mon grand-père et moi. Le soleil donnait toujours, mais la lumière avait pris cette drôle de couleur jaune qui précède les gros orages. Mon grand-père s'est redressé lentement, dans un craquement de reins, et a regardé du côté des bois. « Houuuu… ça bergniace. Laisse tomber, on rentre. » On avait tout juste traversé la cour que les premières grosses gouttes mitraillaient les tôles du hangar. Puis tout le ciel s'est mis à tomber. De la cuisine, on regardait la pleue noyer le jardin. Mon grand-père buvait son verre de rouge, avec ce sourire en coin des hommes qui avaient, une fois encore, réussi à rentrer avant le ciel. Évidemment, j'avais eu droit au mien aussi…
+Puis tout le ciel s'est mis à tomber. De la cuisine, on regardait la pleue noyer le jardin. Mon grand-père buvait son verre de rouge, avec ce sourire en coin des hommes qui avaient, une fois encore, réussi à rentrer avant le ciel. Évidemment, j'avais eu droit au mien aussi…

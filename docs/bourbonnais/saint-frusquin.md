@@ -10,15 +10,19 @@ Saint imaginaire, patron incontestable des déménagements mal préparés et des
 
 *Ah, il va encore venir avec tout son saint-frusquin.*
 
-> « Notre visiteur s'apprête une nouvelle fois à se présenter accompagné de l'intégralité de ses biens, effets, accessoires et objets diversement indispensables, transformant ainsi une modeste venue dominicale en déplacement général de population. »
+> « Notre visiteur s'apprête une nouvelle fois à se présenter accompagné de l'intégralité de ses biens, effets, accessoires et objets diversement indispensables, conférant ainsi à une modeste visite dominicale les proportions logistiques d'un exode de population. »
 
 ## On dit aussi
 
-Tout le bazar, tout le fourbi, tout l'attirail, tout son barda, [alleluia](./alleluia.md)
+Tout le bazar, tout le fourbi, tout l'attirail, tout son barda, tout le bataclan, tout son fourniment, tout son attirail, ses cliques et ses claques, [alléluia](./alleluia.md)
+
+## Voir aussi
+
+[Démarner](./demarner.md), [faire le revari](./faire-le-revari.md), [roucher](./roucher.md), [ravauderie](./ravauderie.md), [en pisse de chien](./en-pisse-de-chien.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9S0176){ target="_blank" }
-* [Définition et étymologie du CNRTL](https://www.cnrtl.fr/definition/frusquin){ target="_blank" }
-* [Définition du Wiktionnaire](https://fr.wiktionary.org/wiki/saint-frusquin){ target="_blank" }
-* [Définition du Larousse](https://www.larousse.fr/dictionnaires/francais/saint-frusquin/70565){ target="_blank" }
+* [Définition de « frusquin » et « saint-frusquin » - Académie française](https://www.dictionnaire-academie.fr/article/A9F1802){ target="_blank" }
+* [Définition et étymologie de « saint-frusquin » - CNRTL](https://www.cnrtl.fr/definition/frusquin){ target="_blank" }
+* [Définition de « saint-frusquin » - Wiktionnaire](https://fr.wiktionary.org/wiki/saint-frusquin){ target="_blank" }
+* [Définition de « saint-frusquin » - Larousse](https://www.larousse.fr/dictionnaires/francais/saint-frusquin/70565){ target="_blank" }

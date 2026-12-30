@@ -12,4 +12,8 @@ Il suffit que le char prenne une ornière pour que l'homme, pourtant peu démons
 
 ## On dit aussi
 
-Pieu de char, ridelle de char, perche de char
+Pieu de char, montant de char, perche de char
+
+## Voir aussi
+
+[Feneau](./feneau.md), [luzarne](./luzarne.md), [fête à bras](./fete-a-bras.md), [se casser la margoulette](./margoulette.md)

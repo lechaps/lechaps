@@ -8,8 +8,12 @@ Ce qui gêne ne gêne plus, ce qui dépasse ne dépasse plus, et le débat horti
 
 *J'y ai coupé le tilleul racta, ça risque plus de poser de problème.*
 
-> « J'ai procédé à une réduction si radicale de cet arbre que son feuillage, ses branches et toute velléité future de contestation ont été ramenés à leur plus simple expression. »
+> « J'ai procédé à une intervention sylvicole d'une telle radicalité que cet estimable tilleul ne présente désormais plus aucun risque pour la toiture, les lignes téléphoniques, la circulation des personnes ni, dans un avenir prévisible, pour l'ensoleillement de la propriété. »
 
 ## On dit aussi
 
-À ras, rasibus, au ras, tout ras, [ratiboiser](./ratiboiser.md)
+À ras, rasibus, tout ras, à ras de terre, à blanc, à fleur de terre
+
+## Voir aussi
+
+[Ratiboiser](./ratiboiser.md), [gouillard](./gouillard.md), [gouillette](./gouillette.md)

@@ -8,14 +8,19 @@ Quand sa silhouette passe au ras des haies, un ancien lève à peine les yeux, c
 
 ## Exemple
 
-*Agadon c'te couâlle perchée su'l pommier, on dirait qu'elle attend qu'ça tombe.*
+*Agadon c'te couâle perchée su'l pommier, on dirait qu'elle attend qu'ça tombe.*
 
 > « Observez donc ce sombre fonctionnaire des vergers, installé sur la branche avec une patience notariale, manifestement résolu à percevoir sa part dès que la pomme aura cessé de se croire immortelle. »
 
 ## On dit aussi
 
-Corbeau, corneille
+Corbeau, corniaud des champs, corneille (par assimilation populaire)
+
+## Voir aussi
+
+[Jasse](./jasse.md), [margot](./margot.md), [charruter](./charruter.md), [bregniace](./bregniace.md)
 
 ## Pour aller plus loin
 
-* [Patois bourbonnais : mots usuels - Saint-Ennemond](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [Patois bourbonnais de Saint-Ennemond : « Couale » désigne le corbeau](https://www.saint-ennemond.fr/nouv/patois-bourbonnais-mots-usuels/){ target="_blank" }
+* [« La couale et le r’nard » – Adaptation de la fable de La Fontaine en patois de Sologne bourbonnaise, association Chevagnes en Sologne Bourbonnaise](https://association-csb.fr/un-patois/){ target="_blank" }

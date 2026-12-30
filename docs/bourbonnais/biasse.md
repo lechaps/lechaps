@@ -24,9 +24,7 @@ Je me souviens de la biasse qu'on emportait à la vigne, lorsque venait le temps
 
 À l'intérieur de la timbale, les années de vin rouge avaient laissé leur empreinte, une patine sombre que les lavages ne dérangeaient plus guère. Elle était culottée, comme on disait, et sacrément. On y versait à boire, on la portait aux lèvres, et le métal ajoutait au vin cette pointe de fer, un peu âpre, qui s'attardait sur la langue. Le vin avait le goût de la timbale, la timbale celui du vin, et personne ne se souciait de savoir lequel devait quelque chose à l'autre.
 
-Je revois surtout ces moments où, entre deux gestes, quelqu'un lançait qu'il était temps de boire un coup. Les outils se taisaient, on se redressait en étirant les reins. Puis venait le geste familier : ouvrir la biasse, en sortir la bouteille, retrouver la timbale. On versait le rouge, on le sirotait, parfois en regardant les rangs qu'il restait à faire. Quelques mots s'échangeaient, une plaisanterie, une remarque sur le temps ou sur la récolte à venir. Rien de bien important, et pourtant personne ne semblait pressé de reprendre le sécateur.
-
-Trois fois rien, et la journée s'arrêtait un instant.
+Je revois surtout ces moments où, entre deux gestes, quelqu'un lançait qu'il était temps de boire un coup. Les outils se taisaient, on se redressait en étirant les reins. Puis venait le geste familier : ouvrir la biasse, en sortir la bouteille, retrouver la timbale. On versait le rouge, on le sirotait, parfois en regardant les rangs qu'il restait à faire. Quelques mots s'échangeaient, une plaisanterie, une remarque sur le temps ou sur la récolte à venir. Rien de bien important, et pourtant personne ne semblait pressé de reprendre le sécateur. Trois fois rien, et la journée s'arrêtait un instant.
 
 Aujourd'hui, la biasse est plus pleine que jamais. Elle contient encore la bouteille, la timbale au fond noirci, les rangs de vigne et ces quelques instants suspendus. Elle garde même ce qu'on n'aurait jamais songé à y mettre : le goût du vin sur le fer-blanc.
 

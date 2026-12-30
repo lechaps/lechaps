@@ -8,13 +8,17 @@ Au bout de quelques rangs, quelqu'un déclare qu'il fait chaud. Constat météor
 
 *Va ch'cher la topette, j'va au jardin.*
 
-> « Veuillez donc vous saisir de notre modeste réserve bachique ; je prendrai, quant à moi, l'instrument de culture, afin que soient simultanément assurés le travail du sol et l'entretien moral de ceux qui s'y consacrent. »
+> « Auriez-vous l'obligeance de quérir notre modeste réserve bachique, l'expérience m'ayant enseigné qu'il serait profondément injuste de consacrer toute une matinée à l'irrigation des légumes en négligeant systématiquement celle du jardinier ? »
 
 ## On dit aussi
 
-Bouteille de vin
+Petite bouteille, flacon, demi-litre de vin
+
+## Voir aussi
+
+[Barricot](./barricot.md), [topine](./topine.md), [chesseresse](./chesseresse.md)
 
 ## Pour aller plus loin
 
-* [Définition du Larousse : petite bouteille longue et étroite](https://www.larousse.fr/dictionnaires/francais/topette/78440){ target="_blank" }
-* [Définition du Wiktionnaire : flacon, bouteille et contenu, avec des exemples anciens](https://fr.wiktionary.org/wiki/topette){ target="_blank" }
+* [Définition de « topette », petite bouteille longue et étroite - Larousse](https://www.larousse.fr/dictionnaires/francais/topette/78440){ target="_blank" }
+* [Définition de « topette », récipient et contenu, avec attestations littéraires - Wiktionnaire](https://fr.wiktionary.org/wiki/topette){ target="_blank" }

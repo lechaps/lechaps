@@ -19,7 +19,7 @@ Alors, un jour, on entend : « J'peux plus arquer. » Ce n'est pas une plainte, 
 
 ## Voir aussi
 
-[Agaler](./agaler.md), [acabouéler](./acaboueler.md), [piouzouné](./piouzouné.md), [esquinter](./esquinter.md), [kroumir](./kroumir.md)
+[Agaler](./agaler.md), [acabouéler](./acaboueler.md), [piouzouné](./piouzoune.md), [esquinter](./esquinter.md), [kroumir](./kroumir.md)
 
 ## Souvenir
 

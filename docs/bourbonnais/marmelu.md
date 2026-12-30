@@ -10,8 +10,12 @@ Il faut tout de même admirer cette espèce humaine qui prétend administrer la 
 
 *J'y peine à ramasser, c'est du marmelu.*
 
-> « Je m'épuise vainement à recueillir cette multitude de fragments infinitésimaux, dont la ténuité semble avoir été spécialement conçue pour défier le balai, la pelle et, plus généralement, la patience humaine. »
+> « Je rencontre les plus sérieuses difficultés à procéder au rassemblement de ces particules infinitésimales qui, malgré l'insignifiance manifeste de leurs moyens individuels, opposent collectivement à mon entreprise de salubrité domestique une résistance dont plusieurs armées régulières auraient lieu de s'enorgueillir. »
 
 ## On dit aussi
 
-Miettes, poussière, menus débris, petits éclats, résidus, broutilles
+Miettes, poussière, menus débris, petits éclats, résidus, poussières, broutilles
+
+## Voir aussi
+
+[Fluches](./fluches.md), [gounelle](./gounelle.md), [faire le revari](./faire-le-revari.md), [en pisse de chien](./en-pisse-de-chien.md)

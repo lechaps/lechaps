@@ -8,13 +8,17 @@ C'est la politesse des gens directs. Elle met un napperon sur la franchise, mais
 
 *Tu vas pas trouver mauvais si je te dis que t'as grossi ?*
 
-> « Seriez-vous disposé à ne point prendre ombrage de l'observation purement anatomique que ma bienveillance, alliée à une regrettable absence de diplomatie, s'apprête à soumettre à votre jugement ? »
+> « Auriez-vous l'extrême obligeance de ne point prendre ombrage de cette observation que seule une affection sincère m'autorise à formuler, à savoir que votre personne, dont je me réjouis toujours de la présence, occupe désormais dans l'espace une place sensiblement plus considérable que lors de notre dernière rencontre ? »
 
 ## On dit aussi
 
-S'offenser, s'offusquer, se vexer, prendre la mouche, prendre ombrage
+S'offenser, s'offusquer, se vexer, prendre la mouche, prendre ombrage, mal prendre la chose, se formaliser
+
+## Voir aussi
+
+[Marquer bien ou mal](./marquer.md), [rougner](./rougner.md), [faire le peutou](./faire-le-peutou.md)
 
 ## Pour aller plus loin
 
-* [Définition de l'Académie française](https://www.dictionnaire-academie.fr/article/A9M1415){ target="_blank" }
-* [Définition du CNRTL](https://www.cnrtl.fr/definition/trouver){ target="_blank" }
+* [Locution « trouver mauvais que » - Académie française, article « mauvais »](https://www.dictionnaire-academie.fr/article/A9M1415){ target="_blank" }
+* [Emplois et attestations historiques de « trouver mauvais » - CNRTL](https://www.cnrtl.fr/definition/trouver){ target="_blank" }

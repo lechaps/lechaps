@@ -10,19 +10,17 @@ Quant à ceux qui prétendent que le bonheur est un long cheminement intérieur,
 
 ## Exemple
 
-*Adieu mon caneçon blanc, j'ai chopé la drouille.*
+*Adieu, mon caneçon blanc, j'ai chopé la drouille.*
 
-> « Je crains devoir faire mes adieux les plus émus à ce sous-vêtement d'une blancheur jadis irréprochable, mon organisme ayant été saisi par une insurrection gastro-intestinale d'une vigueur profondément anti-clareté. »
+> « Je me vois dans la douloureuse obligation de faire mes adieux à ce sous-vêtement d'une blancheur jusqu'alors irréprochable, les récents bouleversements de ma vie intestinale ayant considérablement compromis son avenir dans la catégorie du linge blanc. »
 
 ## On dit aussi
 
-Driller, drouiller, diarrhée, courante, chiasse
+Diarrhée, courante, chiasse, foire, cagade, va-vite, débâcle intestinale, fouirre
 
-## Pour aller plus loin
+## Voir aussi
 
-* [Définition de « drille » - Académie française (autre sens : soldat ou compagnon)](https://www.dictionnaire-academie.fr/article/A9D3261){ target="_blank" }
-* [Patois bourbonnais - Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
-* [Drouille - Bob, dictionnaire d'argot](https://www.languefrancaise.net/Bob/13701){ target="_blank" }
+[Caneçon](./canecon.md), [fouillot](./fouillot.md), [beuille](./beuille.md), [lâcher une Louise](./lacher-une-louise.md), [perlouse](./perlouse.md)
 
 ## Souvenir
 
@@ -31,3 +29,9 @@ Je revois mon grand-père se verser un verre de Coca-Cola quand son ventre faisa
 Moi, gamin, je suivais la bouteille des yeux. Il la rebouchait toujours aussitôt, même quand j'avais encore mon verre à la main et, sur la lèvre, une moustache de mousse qui témoignait du sérieux avec lequel je me soignais. Il faut dire qu'on n'avait pas connu le même Coca, lui et moi. Dans son enfance, il n'y en avait pas sur la table. Dans la mienne, il fallait le mettre en hauteur si on voulait en garder pour le lendemain.
 
 Après sa gorgée, il se reculait un peu, juste assez pour que le bord de la table ne lui appuie pas sur le ventre. Je restais près de lui. J'aurais bien voulu savoir comment il s'y prenait, au milieu de tous ces gargouillis, pour reconnaître celui qui voulait dire que ça allait mieux. À force, moi aussi, j'avais appris à tendre l'oreille. Quand je l'entendais rapprocher sa chaise, je savais que la médecine avait fini son travail et que ce qui restait dans la bouteille redevenait du Coca.
+
+## Pour aller plus loin
+
+* [« Drille », « driller » et « drouiller » – Glossaire du parler de Diou (Allier), p. 48](https://projetbabel.org/diou/diou_2016.pdf#page=48){ target="_blank" }
+* [« Driller, drouiller » – Lexique du patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
+* [« Drouille » – Bob, dictionnaire d'argot, attesté depuis 1823](https://www.languefrancaise.net/Bob/13701){ target="_blank" }

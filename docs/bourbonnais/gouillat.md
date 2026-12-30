@@ -8,14 +8,18 @@ Les jours de grande chaleur, un **gouillat** suffit à faire plage, piscine et C
 
 *J'va me baigner dans le gouillat.*
 
-> « Je me propose d'aller confier ma personne aux eaux modestes de cette dépression champêtre, dont la limpidité demeure discutable, mais dont la fraîcheur constitue, par cette chaleur, un argument d'une éloquence irréfutable. »
+> « Je me propose d'aller confier ma personne aux eaux modestes de cette dépression champêtre, dont la limpidité demeure discutable, mais dont la fraîcheur constitue, par cette chaleur, un argument d'une éloquence irréfutable, sous réserve toutefois de l'hospitalité des espèces qui m'y précèdent. »
 
 ## On dit aussi
 
-Mare, flaque, trou d'eau, pièce d'eau, [grenouillat](./gouillat.md)
+Mare, flaque, trou d'eau, pièce d'eau, gouillas, gouille, margouillat, [grenouillat](./grenouillat.md)
+
+## Voir aussi
+
+[Riau](./riau.md), [patouille](./patouille.md), [catole](./catole.md), [barbillon](./barbillon.md), [dâler](./daler.md)
 
 ## Pour aller plus loin
 
-* [Définition de « gouillat » - Wiktionnaire](https://fr.wiktionary.org/wiki/gouillat){ target="_blank" }
-* [« Gouillas » et ses variantes régionales - Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1G0053.html){ target="_blank" }
-* [« Gouillat » au sens de « flaque » - Patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
+* [Gouillat, petite mare ou flaque d'eau en Bourbonnais - Wiktionnaire](https://fr.wiktionary.org/wiki/gouillat){ target="_blank" }
+* [Gouillas ou gouillat et variantes régionales - Dictionnaire des régionalismes de France](https://drf.4h-conseil.fr/pages/D1G0053.html){ target="_blank" }
+* [Gouillat et margouillat, « flaque » - Patois bourbonnais, Syt58](https://syt58.fr/genealogie/patois.php){ target="_blank" }
